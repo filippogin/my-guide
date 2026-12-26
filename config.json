@@ -26,7 +26,8 @@
       "country": "IT",
       "tvg_id": "zonadazn1.it",
       "source_ids": ["ZONADAZN.it", "DAZN.1.it.it"],
-      "aliases": ["ZONA DAZN SERIA A 1 FHD", "ZONA DAZN SERIA A 1 HD", "IT▎ ZONA DAZN SERIA A 1 FHD", "IT▎ ZONA DAZN SERIA A 1 HD", "IT▎  ZONA DAZN SERIA A 1 FHD", "IT▎  ZONA DAZN SERIA A 1 HD", "IT ▎ ZONA DAZN SERIA A 1 FHD", "IT ▎ ZONA DAZN SERIA A 1 HD", "IT┃ ZONA DAZN SERIA A 1 FHD", "IT┃ ZONA DAZN SERIA A 1 HD", "IT| ZONA DAZN SERIA A 1 FHD", "IT| ZONA DAZN SERIA A 1 HD"]
+      "aliases": ["ZONA DAZN SERIA A 1 FHD", "ZONA DAZN SERIA A 1 HD", "IT▎ ZONA DAZN SERIA A 1 FHD", "IT▎ ZONA DAZN SERIA A 1 HD", "IT▎  ZONA DAZN SERIA A 1 FHD", "IT▎  ZONA DAZN SERIA A 1 HD", "IT ▎ ZONA DAZN SERIA A 1 FHD", "IT ▎ ZONA DAZN SERIA A 1 HD", "IT┃ ZONA DAZN SERIA A 1 FHD", "IT┃ ZONA DAZN SERIA A 1 HD", "IT| ZONA DAZN SERIA A 1 FHD", "IT| ZONA DAZN SERIA A 1 HD"],
+      "exact_names": ["IT ▎ZONA DAZN SERIA A 1 FHD", "IT ▎ZONA DAZN SERIA A 1 HD"]
     },
     {
       "name": "ZONA DAZN SERIA A 2",
@@ -34,21 +35,24 @@
       "tvg_id": "zonadazn2.it",
       "source_ids": ["ZONADAZN2.it", "DAZN.2.it.it"],
       "aliases": ["ZONA DAZN SERIA A 2 FHD", "ZONA DAZN SERIA A 2 HD", "IT▎ ZONA DAZN SERIA A 2 FHD", "IT▎ ZONA DAZN SERIA A 2 HD", "IT▎  ZONA DAZN SERIA A 2 FHD", "IT▎  ZONA DAZN SERIA A 2 HD", "IT ▎ ZONA DAZN SERIA A 2 FHD", "IT ▎ ZONA DAZN SERIA A 2 HD", "IT┃ ZONA DAZN SERIA A 2 FHD", "IT┃ ZONA DAZN SERIA A 2 HD", "IT| ZONA DAZN SERIA A 2 FHD", "IT| ZONA DAZN SERIA A 2 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎ZONA DAZN SERIA A 2 FHD", "IT ▎ZONA DAZN SERIA A 2 HD"]
     },
     {
       "name": "DAZN RALLY TV",
       "country": "UK",
       "tvg_id": "rallytv.uk",
       "source_ids": ["RallyTV.uk"],
-      "aliases": ["DAZN RALLY TV FHD", "DAZN RALLY TV HD", "IT▎ DAZN RALLY TV FHD", "IT▎ DAZN RALLY TV HD", "IT▎  DAZN RALLY TV FHD", "IT▎  DAZN RALLY TV HD", "IT ▎ DAZN RALLY TV FHD", "IT ▎ DAZN RALLY TV HD", "IT┃ DAZN RALLY TV FHD", "IT┃ DAZN RALLY TV HD", "IT| DAZN RALLY TV FHD", "IT| DAZN RALLY TV HD"]
+      "aliases": ["DAZN RALLY TV FHD", "DAZN RALLY TV HD", "IT▎ DAZN RALLY TV FHD", "IT▎ DAZN RALLY TV HD", "IT▎  DAZN RALLY TV FHD", "IT▎  DAZN RALLY TV HD", "IT ▎ DAZN RALLY TV FHD", "IT ▎ DAZN RALLY TV HD", "IT┃ DAZN RALLY TV FHD", "IT┃ DAZN RALLY TV HD", "IT| DAZN RALLY TV FHD", "IT| DAZN RALLY TV HD"],
+      "exact_names": ["IT ▎DAZN RALLY TV FHD", "IT ▎DAZN RALLY TV HD"]
     },
     {
       "name": "DAZN REDBULL",
       "country": "UK",
       "tvg_id": "redbulltv.uk",
       "source_ids": ["redbulltv.uk", "WorldOfRedBull.uk"],
-      "aliases": ["DAZN REDBULL FHD", "DAZN REDBULL HD", "IT▎ DAZN REDBULL FHD", "IT▎ DAZN REDBULL HD", "IT▎  DAZN REDBULL FHD", "IT▎  DAZN REDBULL HD", "IT ▎ DAZN REDBULL FHD", "IT ▎ DAZN REDBULL HD", "IT┃ DAZN REDBULL FHD", "IT┃ DAZN REDBULL HD", "IT| DAZN REDBULL FHD", "IT| DAZN REDBULL HD"]
+      "aliases": ["DAZN REDBULL FHD", "DAZN REDBULL HD", "IT▎ DAZN REDBULL FHD", "IT▎ DAZN REDBULL HD", "IT▎  DAZN REDBULL FHD", "IT▎  DAZN REDBULL HD", "IT ▎ DAZN REDBULL FHD", "IT ▎ DAZN REDBULL HD", "IT┃ DAZN REDBULL FHD", "IT┃ DAZN REDBULL HD", "IT| DAZN REDBULL FHD", "IT| DAZN REDBULL HD"],
+      "exact_names": ["IT ▎DAZN REDBULL FHD", "IT ▎DAZN REDBULL HD"]
     },
     {
       "name": "DAZN 1",
@@ -56,7 +60,8 @@
       "tvg_id": "dazn1.it",
       "source_ids": ["DAZN1.it"],
       "aliases": ["DAZN 1 FHD", "DAZN 1 HD", "IT▎ DAZN 1 FHD", "IT▎ DAZN 1 HD", "IT▎  DAZN 1 FHD", "IT▎  DAZN 1 HD", "IT ▎ DAZN 1 FHD", "IT ▎ DAZN 1 HD", "IT┃ DAZN 1 FHD", "IT┃ DAZN 1 HD", "IT| DAZN 1 FHD", "IT| DAZN 1 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 1 FHD", "IT ▎DAZN 1 HD"]
     },
     {
       "name": "DAZN 2",
@@ -64,7 +69,8 @@
       "tvg_id": "dazn2.it",
       "source_ids": ["DAZN2.it"],
       "aliases": ["DAZN 2 FHD", "DAZN 2 HD", "IT▎ DAZN 2 FHD", "IT▎ DAZN 2 HD", "IT▎  DAZN 2 FHD", "IT▎  DAZN 2 HD", "IT ▎ DAZN 2 FHD", "IT ▎ DAZN 2 HD", "IT┃ DAZN 2 FHD", "IT┃ DAZN 2 HD", "IT| DAZN 2 FHD", "IT| DAZN 2 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 2 FHD", "IT ▎DAZN 2 HD"]
     },
     {
       "name": "DAZN 3",
@@ -72,7 +78,8 @@
       "tvg_id": "dazn3.it",
       "source_ids": ["DAZN3.it"],
       "aliases": ["DAZN 3 FHD", "DAZN 3 HD", "IT▎ DAZN 3 FHD", "IT▎ DAZN 3 HD", "IT▎  DAZN 3 FHD", "IT▎  DAZN 3 HD", "IT ▎ DAZN 3 FHD", "IT ▎ DAZN 3 HD", "IT┃ DAZN 3 FHD", "IT┃ DAZN 3 HD", "IT| DAZN 3 FHD", "IT| DAZN 3 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 3 FHD", "IT ▎DAZN 3 HD"]
     },
     {
       "name": "DAZN 4",
@@ -80,7 +87,8 @@
       "tvg_id": "dazn4.it",
       "source_ids": ["DAZN4.it"],
       "aliases": ["DAZN 4 FHD", "DAZN 4 HD", "IT▎ DAZN 4 FHD", "IT▎ DAZN 4 HD", "IT▎  DAZN 4 FHD", "IT▎  DAZN 4 HD", "IT ▎ DAZN 4 FHD", "IT ▎ DAZN 4 HD", "IT┃ DAZN 4 FHD", "IT┃ DAZN 4 HD", "IT| DAZN 4 FHD", "IT| DAZN 4 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 4 FHD", "IT ▎DAZN 4 HD"]
     },
     {
       "name": "DAZN 5",
@@ -88,7 +96,8 @@
       "tvg_id": "dazn5.it",
       "source_ids": ["DAZN5.it"],
       "aliases": ["DAZN 5 FHD", "DAZN 5 HD", "IT▎ DAZN 5 FHD", "IT▎ DAZN 5 HD", "IT▎  DAZN 5 FHD", "IT▎  DAZN 5 HD", "IT ▎ DAZN 5 FHD", "IT ▎ DAZN 5 HD", "IT┃ DAZN 5 FHD", "IT┃ DAZN 5 HD", "IT| DAZN 5 FHD", "IT| DAZN 5 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 5 FHD", "IT ▎DAZN 5 HD"]
     },
     {
       "name": "DAZN 6",
@@ -96,7 +105,8 @@
       "tvg_id": "dazn6.it",
       "source_ids": ["DAZN6.it"],
       "aliases": ["DAZN 6 FHD", "DAZN 6 HD", "IT▎ DAZN 6 FHD", "IT▎ DAZN 6 HD", "IT▎  DAZN 6 FHD", "IT▎  DAZN 6 HD", "IT ▎ DAZN 6 FHD", "IT ▎ DAZN 6 HD", "IT┃ DAZN 6 FHD", "IT┃ DAZN 6 HD", "IT| DAZN 6 FHD", "IT| DAZN 6 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 6 FHD", "IT ▎DAZN 6 HD"]
     },
     {
       "name": "DAZN 7",
@@ -104,7 +114,8 @@
       "tvg_id": "dazn7.it",
       "source_ids": ["DAZN7.it"],
       "aliases": ["DAZN 7 FHD", "DAZN 7 HD", "IT▎ DAZN 7 FHD", "IT▎ DAZN 7 HD", "IT▎  DAZN 7 FHD", "IT▎  DAZN 7 HD", "IT ▎ DAZN 7 FHD", "IT ▎ DAZN 7 HD", "IT┃ DAZN 7 FHD", "IT┃ DAZN 7 HD", "IT| DAZN 7 FHD", "IT| DAZN 7 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 7 FHD", "IT ▎DAZN 7 HD"]
     },
     {
       "name": "DAZN 8",
@@ -112,7 +123,8 @@
       "tvg_id": "dazn8.it",
       "source_ids": ["DAZN8.it"],
       "aliases": ["DAZN 8 FHD", "DAZN 8 HD", "IT▎ DAZN 8 FHD", "IT▎ DAZN 8 HD", "IT▎  DAZN 8 FHD", "IT▎  DAZN 8 HD", "IT ▎ DAZN 8 FHD", "IT ▎ DAZN 8 HD", "IT┃ DAZN 8 FHD", "IT┃ DAZN 8 HD", "IT| DAZN 8 FHD", "IT| DAZN 8 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 8 FHD", "IT ▎DAZN 8 HD"]
     },
     {
       "name": "DAZN 9",
@@ -120,7 +132,8 @@
       "tvg_id": "dazn9.it",
       "source_ids": ["DAZN9.it"],
       "aliases": ["DAZN 9 FHD", "DAZN 9 HD", "IT▎ DAZN 9 FHD", "IT▎ DAZN 9 HD", "IT▎  DAZN 9 FHD", "IT▎  DAZN 9 HD", "IT ▎ DAZN 9 FHD", "IT ▎ DAZN 9 HD", "IT┃ DAZN 9 FHD", "IT┃ DAZN 9 HD", "IT| DAZN 9 FHD", "IT| DAZN 9 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 9 FHD", "IT ▎DAZN 9 HD"]
     },
     {
       "name": "DAZN 10",
@@ -128,7 +141,8 @@
       "tvg_id": "dazn10.it",
       "source_ids": ["DAZN10.it"],
       "aliases": ["DAZN 10 FHD", "DAZN 10 HD", "IT▎ DAZN 10 FHD", "IT▎ DAZN 10 HD", "IT▎  DAZN 10 FHD", "IT▎  DAZN 10 HD", "IT ▎ DAZN 10 FHD", "IT ▎ DAZN 10 HD", "IT┃ DAZN 10 FHD", "IT┃ DAZN 10 HD", "IT| DAZN 10 FHD", "IT| DAZN 10 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 10 FHD", "IT ▎DAZN 10 HD"]
     },
     {
       "name": "DAZN 11",
@@ -136,7 +150,8 @@
       "tvg_id": "dazn11.it",
       "source_ids": ["DAZN11.it"],
       "aliases": ["DAZN 11 FHD", "DAZN 11 HD", "IT▎ DAZN 11 FHD", "IT▎ DAZN 11 HD", "IT▎  DAZN 11 FHD", "IT▎  DAZN 11 HD", "IT ▎ DAZN 11 FHD", "IT ▎ DAZN 11 HD", "IT┃ DAZN 11 FHD", "IT┃ DAZN 11 HD", "IT| DAZN 11 FHD", "IT| DAZN 11 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 11 FHD", "IT ▎DAZN 11 HD"]
     },
     {
       "name": "DAZN 12",
@@ -144,7 +159,8 @@
       "tvg_id": "dazn12.it",
       "source_ids": ["DAZN12.it"],
       "aliases": ["DAZN 12 FHD", "DAZN 12 HD", "IT▎ DAZN 12 FHD", "IT▎ DAZN 12 HD", "IT▎  DAZN 12 FHD", "IT▎  DAZN 12 HD", "IT ▎ DAZN 12 FHD", "IT ▎ DAZN 12 HD", "IT┃ DAZN 12 FHD", "IT┃ DAZN 12 HD", "IT| DAZN 12 FHD", "IT| DAZN 12 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 12 FHD", "IT ▎DAZN 12 HD"]
     },
     {
       "name": "DAZN 13",
@@ -152,7 +168,8 @@
       "tvg_id": "dazn13.it",
       "source_ids": ["DAZN13.it"],
       "aliases": ["DAZN 13 FHD", "DAZN 13 HD", "IT▎ DAZN 13 FHD", "IT▎ DAZN 13 HD", "IT▎  DAZN 13 FHD", "IT▎  DAZN 13 HD", "IT ▎ DAZN 13 FHD", "IT ▎ DAZN 13 HD", "IT┃ DAZN 13 FHD", "IT┃ DAZN 13 HD", "IT| DAZN 13 FHD", "IT| DAZN 13 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 13 FHD", "IT ▎DAZN 13 HD"]
     },
     {
       "name": "DAZN 14",
@@ -160,7 +177,8 @@
       "tvg_id": "dazn14.it",
       "source_ids": ["DAZN14.it"],
       "aliases": ["DAZN 14 FHD", "DAZN 14 HD", "IT▎ DAZN 14 FHD", "IT▎ DAZN 14 HD", "IT▎  DAZN 14 FHD", "IT▎  DAZN 14 HD", "IT ▎ DAZN 14 FHD", "IT ▎ DAZN 14 HD", "IT┃ DAZN 14 FHD", "IT┃ DAZN 14 HD", "IT| DAZN 14 FHD", "IT| DAZN 14 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 14 FHD", "IT ▎DAZN 14 HD"]
     },
     {
       "name": "DAZN 15",
@@ -168,7 +186,8 @@
       "tvg_id": "dazn15.it",
       "source_ids": ["DAZN15.it"],
       "aliases": ["DAZN 15 FHD", "DAZN 15 HD", "IT▎ DAZN 15 FHD", "IT▎ DAZN 15 HD", "IT▎  DAZN 15 FHD", "IT▎  DAZN 15 HD", "IT ▎ DAZN 15 FHD", "IT ▎ DAZN 15 HD", "IT┃ DAZN 15 FHD", "IT┃ DAZN 15 HD", "IT| DAZN 15 FHD", "IT| DAZN 15 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 15 FHD", "IT ▎DAZN 15 HD"]
     },
     {
       "name": "DAZN 16",
@@ -176,7 +195,8 @@
       "tvg_id": "dazn16.it",
       "source_ids": ["DAZN16.it"],
       "aliases": ["DAZN 16 FHD", "DAZN 16 HD", "IT▎ DAZN 16 FHD", "IT▎ DAZN 16 HD", "IT▎  DAZN 16 FHD", "IT▎  DAZN 16 HD", "IT ▎ DAZN 16 FHD", "IT ▎ DAZN 16 HD", "IT┃ DAZN 16 FHD", "IT┃ DAZN 16 HD", "IT| DAZN 16 FHD", "IT| DAZN 16 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 16 FHD", "IT ▎DAZN 16 HD"]
     },
     {
       "name": "DAZN 17",
@@ -184,7 +204,8 @@
       "tvg_id": "dazn17.it",
       "source_ids": ["DAZN17.it"],
       "aliases": ["DAZN 17 FHD", "DAZN 17 HD", "IT▎ DAZN 17 FHD", "IT▎ DAZN 17 HD", "IT▎  DAZN 17 FHD", "IT▎  DAZN 17 HD", "IT ▎ DAZN 17 FHD", "IT ▎ DAZN 17 HD", "IT┃ DAZN 17 FHD", "IT┃ DAZN 17 HD", "IT| DAZN 17 FHD", "IT| DAZN 17 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 17 FHD", "IT ▎DAZN 17 HD"]
     },
     {
       "name": "DAZN 18",
@@ -192,7 +213,8 @@
       "tvg_id": "dazn18.it",
       "source_ids": ["DAZN18.it"],
       "aliases": ["DAZN 18 FHD", "DAZN 18 HD", "IT▎ DAZN 18 FHD", "IT▎ DAZN 18 HD", "IT▎  DAZN 18 FHD", "IT▎  DAZN 18 HD", "IT ▎ DAZN 18 FHD", "IT ▎ DAZN 18 HD", "IT┃ DAZN 18 FHD", "IT┃ DAZN 18 HD", "IT| DAZN 18 FHD", "IT| DAZN 18 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 18 FHD", "IT ▎DAZN 18 HD"]
     },
     {
       "name": "DAZN 19",
@@ -200,7 +222,8 @@
       "tvg_id": "dazn19.it",
       "source_ids": ["DAZN19.it"],
       "aliases": ["DAZN 19 FHD", "DAZN 19 HD", "IT▎ DAZN 19 FHD", "IT▎ DAZN 19 HD", "IT▎  DAZN 19 FHD", "IT▎  DAZN 19 HD", "IT ▎ DAZN 19 FHD", "IT ▎ DAZN 19 HD", "IT┃ DAZN 19 FHD", "IT┃ DAZN 19 HD", "IT| DAZN 19 FHD", "IT| DAZN 19 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 19 FHD", "IT ▎DAZN 19 HD"]
     },
     {
       "name": "DAZN 20",
@@ -208,7 +231,8 @@
       "tvg_id": "dazn20.it",
       "source_ids": ["DAZN20.it"],
       "aliases": ["DAZN 20 FHD", "DAZN 20 HD", "IT▎ DAZN 20 FHD", "IT▎ DAZN 20 HD", "IT▎  DAZN 20 FHD", "IT▎  DAZN 20 HD", "IT ▎ DAZN 20 FHD", "IT ▎ DAZN 20 HD", "IT┃ DAZN 20 FHD", "IT┃ DAZN 20 HD", "IT| DAZN 20 FHD", "IT| DAZN 20 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎DAZN 20 FHD", "IT ▎DAZN 20 HD"]
     },
     {
       "name": "SKY SPORT UNO",
@@ -229,7 +253,8 @@
       "country": "IT",
       "tvg_id": "skysportcalcio.it",
       "source_ids": ["SkySportCalcio.it", "Sky.Sport.Calcio.it"],
-      "aliases": ["SKY SERIE A FHD", "SKY SERIE A HD", "IT▎ SKY SERIE A FHD", "IT▎ SKY SERIE A HD", "IT▎  SKY SERIE A FHD", "IT▎  SKY SERIE A HD", "IT ▎ SKY SERIE A FHD", "IT ▎ SKY SERIE A HD", "IT┃ SKY SERIE A FHD", "IT┃ SKY SERIE A HD", "IT| SKY SERIE A FHD", "IT| SKY SERIE A HD"]
+      "aliases": ["SKY SERIE A FHD", "SKY SERIE A HD", "IT▎ SKY SERIE A FHD", "IT▎ SKY SERIE A HD", "IT▎  SKY SERIE A FHD", "IT▎  SKY SERIE A HD", "IT ▎ SKY SERIE A FHD", "IT ▎ SKY SERIE A HD", "IT┃ SKY SERIE A FHD", "IT┃ SKY SERIE A HD", "IT| SKY SERIE A FHD", "IT| SKY SERIE A HD"],
+      "exact_names": ["IT ▎SKY SERIE A FHD", "IT ▎SKY SERIE A HD"]
     },
     {
       "name": "SKY SPORT ARENA",
@@ -264,7 +289,8 @@
       "country": "IT",
       "tvg_id": "skysportcollection.it",
       "source_ids": ["SkySportTennis.it", "Sky.Sport.Tennis.it"],
-      "aliases": ["SKY SPORT COLLECTION FHD", "SKY SPORT COLLECTION HD", "IT▎ SKY SPORT COLLECTION FHD", "IT▎ SKY SPORT COLLECTION HD", "IT▎  SKY SPORT COLLECTION FHD", "IT▎  SKY SPORT COLLECTION HD", "IT ▎ SKY SPORT COLLECTION FHD", "IT ▎ SKY SPORT COLLECTION HD", "IT┃ SKY SPORT COLLECTION FHD", "IT┃ SKY SPORT COLLECTION HD", "IT| SKY SPORT COLLECTION FHD", "IT| SKY SPORT COLLECTION HD"]
+      "aliases": ["SKY SPORT COLLECTION FHD", "SKY SPORT COLLECTION HD", "IT▎ SKY SPORT COLLECTION FHD", "IT▎ SKY SPORT COLLECTION HD", "IT▎  SKY SPORT COLLECTION FHD", "IT▎  SKY SPORT COLLECTION HD", "IT ▎ SKY SPORT COLLECTION FHD", "IT ▎ SKY SPORT COLLECTION HD", "IT┃ SKY SPORT COLLECTION FHD", "IT┃ SKY SPORT COLLECTION HD", "IT| SKY SPORT COLLECTION FHD", "IT| SKY SPORT COLLECTION HD"],
+      "exact_names": ["IT ▎SKY SPORT COLLECTION FHD", "IT ▎SKY SPORT COLLECTION HD"]
     },
     {
       "name": "SKY SPORT F1",
@@ -307,7 +333,8 @@
       "tvg_id": "skysport251.it",
       "source_ids": ["SkySport251.it"],
       "aliases": ["SKY CALCIO 1 FHD", "SKY CALCIO 1 HD", "IT▎ SKY CALCIO 1 FHD", "IT▎ SKY CALCIO 1 HD", "IT▎  SKY CALCIO 1 FHD", "IT▎  SKY CALCIO 1 HD", "IT ▎ SKY CALCIO 1 FHD", "IT ▎ SKY CALCIO 1 HD", "IT┃ SKY CALCIO 1 FHD", "IT┃ SKY CALCIO 1 HD", "IT| SKY CALCIO 1 FHD", "IT| SKY CALCIO 1 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 1 FHD", "IT ▎SKY CALCIO 1 HD"]
     },
     {
       "name": "SKY CALCIO 2",
@@ -315,7 +342,8 @@
       "tvg_id": "skysport252.it",
       "source_ids": ["SkySport252.it"],
       "aliases": ["SKY CALCIO 2 FHD", "SKY CALCIO 2 HD", "IT▎ SKY CALCIO 2 FHD", "IT▎ SKY CALCIO 2 HD", "IT▎  SKY CALCIO 2 FHD", "IT▎  SKY CALCIO 2 HD", "IT ▎ SKY CALCIO 2 FHD", "IT ▎ SKY CALCIO 2 HD", "IT┃ SKY CALCIO 2 FHD", "IT┃ SKY CALCIO 2 HD", "IT| SKY CALCIO 2 FHD", "IT| SKY CALCIO 2 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 2 FHD", "IT ▎SKY CALCIO 2 HD"]
     },
     {
       "name": "SKY CALCIO 3",
@@ -323,7 +351,8 @@
       "tvg_id": "skysport253.it",
       "source_ids": ["SkySport253.it"],
       "aliases": ["SKY CALCIO 3 FHD", "SKY CALCIO 3 HD", "IT▎ SKY CALCIO 3 FHD", "IT▎ SKY CALCIO 3 HD", "IT▎  SKY CALCIO 3 FHD", "IT▎  SKY CALCIO 3 HD", "IT ▎ SKY CALCIO 3 FHD", "IT ▎ SKY CALCIO 3 HD", "IT┃ SKY CALCIO 3 FHD", "IT┃ SKY CALCIO 3 HD", "IT| SKY CALCIO 3 FHD", "IT| SKY CALCIO 3 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 3 FHD", "IT ▎SKY CALCIO 3 HD"]
     },
     {
       "name": "SKY CALCIO 4",
@@ -331,7 +360,8 @@
       "tvg_id": "skysport254.it",
       "source_ids": ["SkySport254.it"],
       "aliases": ["SKY CALCIO 4 FHD", "SKY CALCIO 4 HD", "IT▎ SKY CALCIO 4 FHD", "IT▎ SKY CALCIO 4 HD", "IT▎  SKY CALCIO 4 FHD", "IT▎  SKY CALCIO 4 HD", "IT ▎ SKY CALCIO 4 FHD", "IT ▎ SKY CALCIO 4 HD", "IT┃ SKY CALCIO 4 FHD", "IT┃ SKY CALCIO 4 HD", "IT| SKY CALCIO 4 FHD", "IT| SKY CALCIO 4 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 4 FHD", "IT ▎SKY CALCIO 4 HD"]
     },
     {
       "name": "SKY CALCIO 5",
@@ -339,7 +369,8 @@
       "tvg_id": "skysport255.it",
       "source_ids": ["SkySport255.it"],
       "aliases": ["SKY CALCIO 5 FHD", "SKY CALCIO 5 HD", "IT▎ SKY CALCIO 5 FHD", "IT▎ SKY CALCIO 5 HD", "IT▎  SKY CALCIO 5 FHD", "IT▎  SKY CALCIO 5 HD", "IT ▎ SKY CALCIO 5 FHD", "IT ▎ SKY CALCIO 5 HD", "IT┃ SKY CALCIO 5 FHD", "IT┃ SKY CALCIO 5 HD", "IT| SKY CALCIO 5 FHD", "IT| SKY CALCIO 5 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 5 FHD", "IT ▎SKY CALCIO 5 HD"]
     },
     {
       "name": "SKY CALCIO 6",
@@ -347,7 +378,8 @@
       "tvg_id": "skysport256.it",
       "source_ids": ["SkySport256.it"],
       "aliases": ["SKY CALCIO 6 FHD", "SKY CALCIO 6 HD", "IT▎ SKY CALCIO 6 FHD", "IT▎ SKY CALCIO 6 HD", "IT▎  SKY CALCIO 6 FHD", "IT▎  SKY CALCIO 6 HD", "IT ▎ SKY CALCIO 6 FHD", "IT ▎ SKY CALCIO 6 HD", "IT┃ SKY CALCIO 6 FHD", "IT┃ SKY CALCIO 6 HD", "IT| SKY CALCIO 6 FHD", "IT| SKY CALCIO 6 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 6 FHD", "IT ▎SKY CALCIO 6 HD"]
     },
     {
       "name": "SKY CALCIO 7",
@@ -355,7 +387,8 @@
       "tvg_id": "skysport257.it",
       "source_ids": ["SkySport257.it"],
       "aliases": ["SKY CALCIO 7 FHD", "SKY CALCIO 7 HD", "IT▎ SKY CALCIO 7 FHD", "IT▎ SKY CALCIO 7 HD", "IT▎  SKY CALCIO 7 FHD", "IT▎  SKY CALCIO 7 HD", "IT ▎ SKY CALCIO 7 FHD", "IT ▎ SKY CALCIO 7 HD", "IT┃ SKY CALCIO 7 FHD", "IT┃ SKY CALCIO 7 HD", "IT| SKY CALCIO 7 FHD", "IT| SKY CALCIO 7 HD"],
-      "matches_only": true
+      "matches_only": true,
+      "exact_names": ["IT ▎SKY CALCIO 7 FHD", "IT ▎SKY CALCIO 7 HD"]
     }
   ]
 }

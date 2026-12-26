@@ -159,6 +159,14 @@ def build(cfg, out):
             ET.SubElement(c, "display-name").text = n
         if icon:
             ET.SubElement(c, "icon", src=icon)
+        # Channels without an id in the playlist can only be linked by their exact name,
+        # and some players read just the first name of an entry. Give each name its own entry.
+        for k, exact in enumerate(w.get("exact_names", []), 1):
+            entries.append((f"{out_id}.{k}", programmes))
+            c = ET.SubElement(tv, "channel", id=f"{out_id}.{k}")
+            ET.SubElement(c, "display-name").text = exact
+            if icon:
+                ET.SubElement(c, "icon", src=icon)
     for out_id, programmes in entries:
         for start in sorted(programmes):
             p = copy.deepcopy(programmes[start])
