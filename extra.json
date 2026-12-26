@@ -1,0 +1,169 @@
+[
+  {
+    "name": "Sky Sports Main Event",
+    "country": "UK",
+    "tvg_id": "SkySportsMainEvent.uk",
+    "source_ids": ["SkySportsMainEvent.uk", "SkySpMainEvHD.uk"],
+    "aliases": ["Sky Sports Main Event HD"]
+  },
+  {
+    "name": "Sky Sports Premier League",
+    "country": "UK",
+    "tvg_id": "SkySportsPremierLeague.uk",
+    "source_ids": ["SkySportsPremierLeague.uk", "SkySp.PL.HD.uk"],
+    "aliases": ["Sky Sports Premier League HD"]
+  },
+  {
+    "name": "Sky Sports Football",
+    "country": "UK",
+    "tvg_id": "SkySportsFootball.uk",
+    "source_ids": ["SkySportsFootball.uk", "SkySp.Fball.HD.uk"],
+    "aliases": ["Sky Sports Football HD"]
+  },
+  {
+    "name": "Sky Sports +",
+    "country": "UK",
+    "tvg_id": "SkySportsPlus.uk",
+    "source_ids": ["SkySportsPlus.uk", "SkySp+HD.uk"],
+    "aliases": ["Sky Sports + HD"]
+  },
+  {
+    "name": "Sky Sports News",
+    "country": "UK",
+    "tvg_id": "SkySportsNews.uk",
+    "source_ids": ["SkySportsNews.uk", "SkySp.News.HD.uk"],
+    "aliases": ["Sky Sports News HD"]
+  },
+  {
+    "name": "Sky Sports Action",
+    "country": "UK",
+    "tvg_id": "SkySportsAction.uk",
+    "source_ids": ["SkySportsAction.uk", "SkySp.ActionHD.uk"],
+    "aliases": ["Sky Sports Action HD"]
+  },
+  {
+    "name": "Sky Sports Mix",
+    "country": "UK",
+    "tvg_id": "SkySportsMix.uk",
+    "source_ids": ["SkySportsMix.uk", "SkySp.Mix.HD.uk"],
+    "aliases": ["Sky Sports Mix HD"]
+  },
+  {
+    "name": "Sky Sports F1",
+    "country": "UK",
+    "tvg_id": "SkySportsF1.uk",
+    "source_ids": ["SkySportsF1.uk", "SkySp.F1.HD.uk"],
+    "aliases": ["Sky Sports F1 HD"]
+  },
+  {
+    "name": "Sky Sports Cricket",
+    "country": "UK",
+    "tvg_id": "SkySportsCricket.uk",
+    "source_ids": ["SkySportsCricket.uk", "SkySpCricket.HD.uk"],
+    "aliases": ["Sky Sports Cricket HD"]
+  },
+  {
+    "name": "Sky Sports Golf",
+    "country": "UK",
+    "tvg_id": "SkySportsGolf.uk",
+    "source_ids": ["SkySportsGolf.uk", "SkySp.Golf.HD.uk"],
+    "aliases": ["Sky Sports Golf HD"]
+  },
+  {
+    "name": "Sky Sports Tennis",
+    "country": "UK",
+    "tvg_id": "SkySportsTennis.uk",
+    "source_ids": ["SkySportsTennis.uk", "SkySp.Tennis.HD.uk"],
+    "aliases": ["Sky Sports Tennis HD"]
+  },
+  {
+    "name": "Sky Sports Racing",
+    "country": "UK",
+    "tvg_id": "SkySportsRacing.uk",
+    "source_ids": ["SkySportsRacing.uk", "SkySp.Racing.HD.uk"],
+    "aliases": ["Sky Sports Racing HD"]
+  },
+  {
+    "name": "TNT Sports 1",
+    "country": "UK",
+    "tvg_id": "TNTSports1.uk",
+    "aliases": ["TNT Sports 1 HD"]
+  },
+  {
+    "name": "TNT Sports 2",
+    "country": "UK",
+    "tvg_id": "TNTSports2.uk",
+    "aliases": ["TNT Sports 2 HD"]
+  },
+  {
+    "name": "TNT Sports 3",
+    "country": "UK",
+    "tvg_id": "TNTSports3.uk",
+    "aliases": ["TNT Sports 3 HD"]
+  },
+  {
+    "name": "TNT Sports 4",
+    "country": "UK",
+    "tvg_id": "TNTSports4.uk",
+    "aliases": ["TNT Sports 4 HD"]
+  },
+  {
+    "name": "TNT Sports 5",
+    "country": "UK",
+    "tvg_id": "TNTSports5.uk",
+    "aliases": ["TNT Sports 5 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports 6",
+    "country": "UK",
+    "tvg_id": "TNTSports6.uk",
+    "aliases": ["TNT Sports 6 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports 7",
+    "country": "UK",
+    "tvg_id": "TNTSports7.uk",
+    "aliases": ["TNT Sports 7 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports 8",
+    "country": "UK",
+    "tvg_id": "TNTSports8.uk",
+    "aliases": ["TNT Sports 8 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports 9",
+    "country": "UK",
+    "tvg_id": "TNTSports9.uk",
+    "aliases": ["TNT Sports 9 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports 10",
+    "country": "UK",
+    "tvg_id": "TNTSports10.uk",
+    "aliases": ["TNT Sports 10 HD"],
+    "matches_only": true
+  },
+  {
+    "name": "TNT Sports Ultimate",
+    "country": "UK",
+    "tvg_id": "TNTSportsUltimate.uk"
+  },
+  {
+    "name": "Premier Sports 1",
+    "country": "UK",
+    "tvg_id": "PremierSports1.uk",
+    "aliases": ["Premier Sports 1 HD"]
+  },
+  {
+    "name": "Premier Sports 2",
+    "country": "UK",
+    "tvg_id": "PremierSports2.uk",
+    "aliases": ["Premier Sports 2 HD"]
+  }
+]
