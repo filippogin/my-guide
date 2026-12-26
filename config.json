@@ -1,6 +1,6 @@
 {
   "days": 7,
-  "keep_past_hours": 6,
+  "keep_past_hours": 12,
   "timezone": "Europe/Rome",
   "sources": [
     {
