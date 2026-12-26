@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 QUALITY = {"hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "h264", "1080p", "720p"}
 # Entries the sources use to pad a channel that has nothing on. They are left out of the guide.
 FILLER = re.compile(r"no (game|event) today|nessun evento|next game:|signing off|channel off air"
-                    r"|programmes coming soon|this is (tnt sports \d|ultra hd)|welcome to .*box office", re.I)
+                    r"|programmes coming soon|end of transmission|no info available|no scheduled events|this is (tnt sports \d|ultra hd)|welcome to .*box office", re.I)
 
 
 def norm(name):
@@ -66,6 +66,17 @@ def elements(source):
 
 def display_names(channel):
     return [n.text.strip() for n in channel.findall("display-name") if n.text and n.text.strip()]
+
+
+def slimmed(programmes):
+    """Copy the programmes without pictures and minor details, which make up most of the file."""
+    result = {}
+    for start, p in programmes.items():
+        result[start] = p = copy.deepcopy(p)
+        for tag in ("icon", "date", "episode-num", "rating", "credits", "country"):
+            for el in p.findall(tag):
+                p.remove(el)
+    return result
 
 
 def fill_gaps(programmes, now, latest, tz):
@@ -244,6 +255,8 @@ def build(cfg, out):
         if i not in done:
             continue
         channel, programmes, _ = done[i]
+        if w.get("country") in cfg.get("slim_countries", []):
+            programmes = slimmed(programmes)
         if w.get("matches_only"):
             fill_gaps(programmes, now, latest, tz)
         icon = w.get("logo") or next((x.get("src") for x in channel.findall("icon")), None)

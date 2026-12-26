@@ -18,6 +18,18 @@
     {
       "country": "UK",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz"
+    },
+    {
+      "country": "QA",
+      "url": "https://iptv-epg.org/files/epg-qa.xml.gz"
+    },
+    {
+      "country": "SG",
+      "url": "https://iptv-epg.org/files/epg-sg.xml.gz"
+    },
+    {
+      "country": "ZA",
+      "url": "https://iptv-epg.org/files/epg-za.xml.gz"
     }
   ],
   "numbered": {
@@ -29,6 +41,12 @@
     ],
     "skip_titles": "\\(Spanish Broadcast\\)|^NFL Game Pass: (?!.*(@|RedZone))"
   },
+  "slim_countries": [
+    "UK",
+    "QA",
+    "SG",
+    "ZA"
+  ],
   "channels": [
     {
       "name": "ZONA DAZN SERIA A 1",
@@ -1193,6 +1211,879 @@
       "exact_names": [
         "IT ▎SKY CALCIO 7 FHD",
         "IT ▎SKY CALCIO 7 HD"
+      ]
+    },
+    {
+      "name": "SKY SPORTS MAIN EVENT",
+      "country": "UK",
+      "tvg_id": "skysportsmainevent.uk",
+      "source_ids": [
+        "SkySportsMainEvent.uk",
+        "SkySpMainEvHD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS MAIN EVENT FHD ◉ rec",
+        "UK ▎SKY SPORTS MAIN EVENT FHD",
+        "UK ▎SKY SPORTS MAIN EVENT 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS PREMIER LEAGUE",
+      "country": "UK",
+      "tvg_id": "skysportspremierleague.uk",
+      "source_ids": [
+        "SkySportsPremierLeague.uk",
+        "SkySp.PL.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS PREMIER LEAGUE FHD ◉ rec",
+        "UK ▎SKY SPORTS PREMIER LEAGUE FHD",
+        "UK ▎SKY SPORTS PREMIER LEAGUE HD ◉ rec",
+        "UK ▎SKY SPORTS PREMIER LEAGUE HD",
+        "UK ▎SKY SPORTS PREMIERE LEAGUE 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS FOOTBALL",
+      "country": "UK",
+      "tvg_id": "skysportsfootball.uk",
+      "source_ids": [
+        "SkySportsFootball.uk",
+        "SkySp.Fball.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS FOOTBALL FHD ◉ rec",
+        "UK ▎SKY SPORTS FOOTBALL FHD",
+        "UK ▎SKY SPORTS FOOTBALL 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS NEWS",
+      "country": "UK",
+      "tvg_id": "skysportsnews.uk",
+      "source_ids": [
+        "SkySportsNews.uk",
+        "SkySp.News.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS NEWS FHD ◉ rec",
+        "UK ▎SKY SPORTS NEWS FHD",
+        "UK ▎SKY SPORTS NEWS 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS ACTION",
+      "country": "UK",
+      "tvg_id": "skysportsaction.uk",
+      "source_ids": [
+        "SkySportsAction.uk",
+        "SkySp.ActionHD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS ACTION FHD ◉ rec",
+        "UK ▎SKY SPORTS ACTION FHD",
+        "UK ▎SKY SPORTS ACTION 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS F1",
+      "country": "UK",
+      "tvg_id": "skysportsf1.uk",
+      "source_ids": [
+        "SkySportsF1.uk",
+        "SkySp.F1.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS F1 FHD ◉ rec",
+        "UK ▎SKY SPORTS F1 FHD",
+        "UK ▎SKY SPORTS F1 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS CRICKET",
+      "country": "UK",
+      "tvg_id": "skysportscricket.uk",
+      "source_ids": [
+        "SkySportsCricket.uk",
+        "SkySpCricket.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS CRICKET FHD ◉ rec",
+        "UK ▎SKY SPORTS CRICKET FHD",
+        "UK ▎SKY SPORTS CRICKET 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS GOLF",
+      "country": "UK",
+      "tvg_id": "skysportsgolf.uk",
+      "source_ids": [
+        "SkySportsGolf.uk",
+        "SkySp.Golf.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS GOLF FHD ◉ rec",
+        "UK ▎SKY SPORTS GOLF FHD",
+        "UK ▎SKY SPORTS GOLF 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS TENNIS",
+      "country": "UK",
+      "tvg_id": "skysportstennis.uk",
+      "source_ids": [
+        "SkySportsTennis.uk",
+        "SkySp.Tennis.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS TENNIS FHD",
+        "UK ▎SKY SPORTS TENNIS  50FPS",
+        "UK ▎SKY SPORTS TENNIS 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS RACING",
+      "country": "UK",
+      "tvg_id": "skysportsracing.uk",
+      "source_ids": [
+        "SkySportsRacing.uk",
+        "SkySp.Racing.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS RACING FHD ◉ rec",
+        "UK ▎SKY SPORTS RACING FHD",
+        "UK ▎SKY SPORTS RACING 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS MIX",
+      "country": "UK",
+      "tvg_id": "skysportsmix.uk",
+      "source_ids": [
+        "SkySportsMix.uk",
+        "SkySp.Mix.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORT MIX FHD ◉ rec",
+        "UK ▎SKY SPORT MIX FHD",
+        "UK ▎SKY SPORTS MIX HD",
+        "UK ▎SKY SPORTS MIX 50FPS"
+      ]
+    },
+    {
+      "name": "SKY SPORTS+",
+      "country": "UK",
+      "tvg_id": "skysportsplus.uk",
+      "source_ids": [
+        "SkySportsPlus.uk",
+        "SkySp+HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎SKY SPORTS+ FHD ◉ rec",
+        "UK ▎SKY SPORTS+ FHD",
+        "UK ▎SKY SPORTS+ 50FPS",
+        "UK ▎SKY SPORTS PLUS 50FPS"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 1",
+      "country": "UK",
+      "tvg_id": "tntsports1.uk",
+      "source_ids": [
+        "TNTSports1.uk",
+        "TNT.Sports.1.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎TNT SPORTS 1 FHD ◉ rec",
+        "UK ▎TNT SPORTS 1 FHD",
+        "UK ▎TNT SPORTS 1 50FPS"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 2",
+      "country": "UK",
+      "tvg_id": "tntsports2.uk",
+      "source_ids": [
+        "TNTSports2.uk",
+        "TNT.Sports.2.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎TNT SPORTS 2 FHD ◉ rec",
+        "UK ▎TNT SPORTS 2 FHD",
+        "UK ▎TNT SPORTS 2 50FPS"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 3",
+      "country": "UK",
+      "tvg_id": "tntsports3.uk",
+      "source_ids": [
+        "TNTSports3.uk",
+        "TNT.Sports.3.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎TNT SPORTS 3 FHD",
+        "UK ▎TNT SPORTS 3 50FPS"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 4",
+      "country": "UK",
+      "tvg_id": "tntsports4.uk",
+      "source_ids": [
+        "TNTSports4.uk",
+        "TNT.Sports.4.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎TNT SPORTS 4 FHD",
+        "UK ▎TNT SPORTS 4 50FPS"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 5",
+      "country": "UK",
+      "tvg_id": "tntsports5.uk",
+      "source_ids": [
+        "TNTSports5.uk",
+        "TNT.Sports.5.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 5 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 6",
+      "country": "UK",
+      "tvg_id": "tntsports6.uk",
+      "source_ids": [
+        "TNTSports6.uk",
+        "TNT.Sports.6.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 6 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 7",
+      "country": "UK",
+      "tvg_id": "tntsports7.uk",
+      "source_ids": [
+        "TNTSports7.uk",
+        "TNT.Sports.7.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 7 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 8",
+      "country": "UK",
+      "tvg_id": "tntsports8.uk",
+      "source_ids": [
+        "TNTSports8.uk",
+        "TNT.Sports.8.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 8 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 9",
+      "country": "UK",
+      "tvg_id": "tntsports9.uk",
+      "source_ids": [
+        "TNTSports9.uk",
+        "TNT.Sports.9.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 9 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS 10",
+      "country": "UK",
+      "tvg_id": "tntsports10.uk",
+      "source_ids": [
+        "TNTSports10.uk",
+        "TNT.Sports.10.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS 10 SD"
+      ]
+    },
+    {
+      "name": "TNT SPORTS ULTIMATE",
+      "country": "UK",
+      "tvg_id": "tntsportsultimate.uk",
+      "source_ids": [
+        "TNTSportsUltimate.uk",
+        "TNT.Sports.Ultimate.HD.uk"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎TNT SPORTS ULTIMATE UHD"
+      ]
+    },
+    {
+      "name": "PREMIER SPORTS 1",
+      "country": "UK",
+      "tvg_id": "premiersports1.uk",
+      "source_ids": [
+        "PremierSports1.uk",
+        "Premier.Sports.1.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎PREMIER SPORTS FHD ◉ rec",
+        "UK ▎PREMIER SPORTS FHD",
+        "UK ▎PREMIER SPORTS HD",
+        "UK ▎VIAPLAY SPORTS 1 50FPS"
+      ]
+    },
+    {
+      "name": "PREMIER SPORTS 2",
+      "country": "UK",
+      "tvg_id": "premiersports2.uk",
+      "source_ids": [
+        "PremierSports2.uk",
+        "Premier.Sports.2.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎PREMIER SPORTS 2 FHD ◉ rec",
+        "UK ▎PREMIER SPORTS 2 FHD",
+        "UK ▎VIAPLAY SPORTS 2 50FPS"
+      ]
+    },
+    {
+      "name": "LFC TV",
+      "country": "UK",
+      "tvg_id": "lfctv.uk",
+      "source_ids": [
+        "LFCTV.uk",
+        "LFCTV.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎LFC FHD ◉ rec",
+        "UK ▎LFC FHD",
+        "UK ▎LFC HD",
+        "UK ▎LFC TV SD"
+      ]
+    },
+    {
+      "name": "MUTV",
+      "country": "UK",
+      "tvg_id": "mutv.uk",
+      "source_ids": [
+        "MUTV.uk",
+        "MUTV.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎MUTV HD"
+      ]
+    },
+    {
+      "name": "RACING UK",
+      "country": "UK",
+      "tvg_id": "racingtv.uk",
+      "source_ids": [
+        "RacingTV.uk",
+        "Racing.TV.HD.uk"
+      ],
+      "exact_names": [
+        "UK ▎RACING UK FHD ◉ rec",
+        "UK ▎RACING UK FHD",
+        "UK ▎RACING UK HD"
+      ]
+    },
+    {
+      "name": "CELTIC TV",
+      "country": "UK",
+      "tvg_id": "celtictv.uk",
+      "source_ids": [
+        "Celtic.spfl"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎CELTIC TV HD (LIVE ON MATCHES)"
+      ]
+    },
+    {
+      "name": "RANGERS FC TV",
+      "country": "UK",
+      "tvg_id": "rangerstv.uk",
+      "source_ids": [
+        "Rangers.spfl"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎RANGERS FC TV HD"
+      ]
+    },
+    {
+      "name": "BBC RED BUTTON 1",
+      "country": "UK",
+      "tvg_id": "bbcredbutton1.uk",
+      "source_ids": [
+        "bbcredbutton1.uk"
+      ],
+      "exact_names": [
+        "UK ▎BBC RED BUTTON 1 HD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 1",
+      "country": "QA",
+      "tvg_id": "beinsports1.qa",
+      "source_ids": [
+        "beinsports1.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 1 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 2",
+      "country": "QA",
+      "tvg_id": "beinsports2.qa",
+      "source_ids": [
+        "beinsports2.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 2 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 3",
+      "country": "QA",
+      "tvg_id": "beinsports3.qa",
+      "source_ids": [
+        "beinsports3.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 3 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 4",
+      "country": "QA",
+      "tvg_id": "beinsports4.qa",
+      "source_ids": [
+        "beinsports4.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 4 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 5",
+      "country": "QA",
+      "tvg_id": "beinsports5.qa",
+      "source_ids": [
+        "beinsports5.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 5 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 6",
+      "country": "QA",
+      "tvg_id": "beinsports6.qa",
+      "source_ids": [
+        "beinsports6.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 6 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 7",
+      "country": "QA",
+      "tvg_id": "beinsports7.qa",
+      "source_ids": [
+        "beinsports7.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 7 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 8",
+      "country": "QA",
+      "tvg_id": "beinsports8.qa",
+      "source_ids": [
+        "beinsports8.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 8 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS 9",
+      "country": "QA",
+      "tvg_id": "beinsports9.qa",
+      "source_ids": [
+        "beinsports9.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS 9 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS ENGLISH 1",
+      "country": "QA",
+      "tvg_id": "beinsportsen1.qa",
+      "source_ids": [
+        "beinsportsen1.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS ENGLISH 1 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS ENGLISH 2",
+      "country": "QA",
+      "tvg_id": "beinsportsen2.qa",
+      "source_ids": [
+        "beinsportsen2.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS ENGLISH 2 FHD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS NEWS",
+      "country": "QA",
+      "tvg_id": "beinsportsnews.qa",
+      "source_ids": [
+        "beinsportsnews.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS NEWS HD"
+      ]
+    },
+    {
+      "name": "BEIN SPORTS GLOBAL",
+      "country": "QA",
+      "tvg_id": "beinsportsglobal.qa",
+      "source_ids": [
+        "beinsportsglobal.qa"
+      ],
+      "exact_names": [
+        "UK ▎BEIN SPORTS GLOBAL HD"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 1",
+      "country": "SG",
+      "tvg_id": "hubpremier1.sg",
+      "source_ids": [
+        "HubPremier1.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 1"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 2",
+      "country": "SG",
+      "tvg_id": "hubpremier2.sg",
+      "source_ids": [
+        "HubPremier2.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 2"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 3",
+      "country": "SG",
+      "tvg_id": "hubpremier3.sg",
+      "source_ids": [
+        "HubPremier3.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 3"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 4",
+      "country": "SG",
+      "tvg_id": "hubpremier4.sg",
+      "source_ids": [
+        "HubPremier4.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 4"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 5",
+      "country": "SG",
+      "tvg_id": "hubpremier5.sg",
+      "source_ids": [
+        "HubPremier5.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 5"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 6",
+      "country": "SG",
+      "tvg_id": "hubpremier6.sg",
+      "source_ids": [
+        "HubPremier6.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 6"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 7",
+      "country": "SG",
+      "tvg_id": "hubpremier7.sg",
+      "source_ids": [
+        "HubPremier7.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 7"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 8",
+      "country": "SG",
+      "tvg_id": "hubpremier8.sg",
+      "source_ids": [
+        "HubPremier8.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 8"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 9",
+      "country": "SG",
+      "tvg_id": "hubpremier9.sg",
+      "source_ids": [
+        "HubPremier9.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 9"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 10",
+      "country": "SG",
+      "tvg_id": "hubpremier10.sg",
+      "source_ids": [
+        "HubPremier10.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 10"
+      ]
+    },
+    {
+      "name": "HUBPREMIER 11",
+      "country": "SG",
+      "tvg_id": "hubpremier11.sg",
+      "source_ids": [
+        "HubPremier11.sg"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "UK ▎HUBPREMIER 11"
+      ]
+    },
+    {
+      "name": "SUPERSPORT KICKOFF",
+      "country": "ZA",
+      "tvg_id": "supersportkickoff.za",
+      "source_ids": [
+        "supersportkickoff.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT KICKOFF HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT AFRICA",
+      "country": "ZA",
+      "tvg_id": "supersportafrica.za",
+      "source_ids": [
+        "supersportafrica.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT AFRICA HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT FOOTBALL PLUS",
+      "country": "ZA",
+      "tvg_id": "supersportfootballplus.za",
+      "source_ids": [
+        "supersportfootballplus.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT FOOTBALL PLUS HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT PREMIER LEAGUE",
+      "country": "ZA",
+      "tvg_id": "supersportpremierleague.za",
+      "source_ids": [
+        "SuperSportPremierLeague.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT PREMIER LEAGUE HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT LA LIGA",
+      "country": "ZA",
+      "tvg_id": "supersportlaliga.za",
+      "source_ids": [
+        "SuperSportLaLiga.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT LA LIGA HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT FOOTBALL",
+      "country": "ZA",
+      "tvg_id": "supersportfootball.za",
+      "source_ids": [
+        "SuperSportFootball.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT FOOTBALL HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT TENNIS",
+      "country": "ZA",
+      "tvg_id": "supersporttennis.za",
+      "source_ids": [
+        "SuperSportTennis.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT TENNIS HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT RUGBY",
+      "country": "ZA",
+      "tvg_id": "supersportrugby.za",
+      "source_ids": [
+        "SuperSportRugby.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT RUGBY HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT CRICKET",
+      "country": "ZA",
+      "tvg_id": "supersportcricket.za",
+      "source_ids": [
+        "SuperSportCricket.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT CRICKET HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT GOLF",
+      "country": "ZA",
+      "tvg_id": "supersportgolf.za",
+      "source_ids": [
+        "SuperSportGolf.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT GOLF HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT MOTORSPORT",
+      "country": "ZA",
+      "tvg_id": "supersportmotorsport.za",
+      "source_ids": [
+        "SuperSportMotorsport.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT MOTORSPORT HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT BLITZ",
+      "country": "ZA",
+      "tvg_id": "supersportblitz.za",
+      "source_ids": [
+        "SuperSportBlitz.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT BLITZ HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT MAXIMO 1",
+      "country": "ZA",
+      "tvg_id": "supersportmaximo1.za",
+      "source_ids": [
+        "SuperSportMaximo1.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT MAXIMO 1"
+      ]
+    },
+    {
+      "name": "SUPERSPORT ACTION",
+      "country": "ZA",
+      "tvg_id": "supersportaction.za",
+      "source_ids": [
+        "SuperSportAction.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT ACTION HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT PSL",
+      "country": "ZA",
+      "tvg_id": "supersportpsl.za",
+      "source_ids": [
+        "SuperSportPSL.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT PSL HD"
+      ]
+    },
+    {
+      "name": "SUPERSPORT GRANDSTAND",
+      "country": "ZA",
+      "tvg_id": "supersportgrandstand.za",
+      "source_ids": [
+        "SuperSportGrandstand.za"
+      ],
+      "exact_names": [
+        "UK ▎SUPERSPORT GRANDSTAND HD"
       ]
     }
   ]
