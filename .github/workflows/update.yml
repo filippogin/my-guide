@@ -1,10 +1,10 @@
 name: Update
 on:
   schedule:
-    - cron: "17 3,9,15,19 * * *"
+    - cron: "17 3,15 * * *"
   workflow_dispatch:
   push:
-    paths: [config.json, build.py]
+    paths: [config.json, build.py, events.json]
 permissions:
   contents: write
 concurrency: update
@@ -18,6 +18,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public events.json
+          git add public
           git diff --cached --quiet || git commit -m "Update"
           git push

@@ -2,6 +2,7 @@
 """Build a personal TV guide (XMLTV) holding only the channels you watch.
 
   python3 build.py                      build data.xml and data.xml.gz
+  python3 build.py events               refresh events.json, the list behind the numbered channels
   python3 build.py search "rai 1"       find a channel's name and id in the sources
   python3 build.py playlist list.m3u    print config entries for the channels in a playlist
                                             (add --group "Sport" to keep one group)
@@ -99,45 +100,59 @@ def fetch_events(cfg, date, tz):
     return result
 
 
-def numbered_events(cfg, state_path, now, tz):
-    """Return {number: {start: programme}}. Numbers follow start time, restart each morning and wrap.
+def iso(text):
+    return datetime.fromisoformat(text.replace("Z", "+00:00"))
 
-    The day's list is remembered in a file, so an event that is withdrawn later keeps its place
-    and doesn't shift the numbers after it.
-    """
-    def iso(text):
-        return datetime.fromisoformat(text.replace("Z", "+00:00"))
 
+def day_start(day, cfg, tz):
+    return datetime(day.year, day.month, day.day, cfg["day_starts"], tzinfo=tz)
+
+
+def current_day(cfg, now, tz):
+    return (now.astimezone(tz) - timedelta(hours=cfg["day_starts"])).date()
+
+
+def load_events(path):
     try:
-        with open(state_path, encoding="utf-8") as f:
-            state = json.load(f)
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
     except FileNotFoundError:
-        state = {}
-    first_hour = cfg["day_starts"]
-    today = (now.astimezone(tz) - timedelta(hours=first_hour)).date()
-    days, fetched = [today - timedelta(days=1), today], {}
+        return {}
 
-    def day_start(d):
-        return datetime(d.year, d.month, d.day, first_hour, tzinfo=tz)
 
-    # The next day's numbers can still change, so only show them shortly before that day starts.
-    if day_start(today + timedelta(days=1)) - now < timedelta(hours=12):
-        days.append(today + timedelta(days=1))
-    numbers, keep = {}, {}
-    for day in days:
-        listing = {}
-        if day >= today:
-            for d in (day, day + timedelta(days=1)):
-                if d not in fetched:
-                    fetched[d] = fetch_events(cfg, d, tz)
-                for e in fetched[d]:
-                    if day_start(day) <= iso(e["start"]) < day_start(day + timedelta(days=1)):
-                        listing.setdefault(e["id"], e)
-        merged = {e["id"]: e for e in state.get(day.isoformat(), [])}
-        merged.update(listing)
-        events = sorted(merged.values(), key=lambda e: e["start"])
-        if day <= today:
-            keep[day.isoformat()] = events
+def refresh_events(cfg, path):
+    """Download the event lists for today and the next two days into events.json.
+
+    An event withdrawn after its day began stays listed, so the numbers after it don't shift.
+    """
+    ev, tz = cfg["numbered"], ZoneInfo(cfg.get("timezone", "Europe/Rome"))
+    today = current_day(ev, datetime.now(timezone.utc), tz)
+    old = load_events(path)
+    fetched = [e for n in range(4) for e in fetch_events(ev, today + timedelta(days=n), tz)]
+    yesterday = (today - timedelta(days=1)).isoformat()
+    result = {yesterday: old[yesterday]} if yesterday in old else {}
+    for n in range(3):
+        day = today + timedelta(days=n)
+        first, last = day_start(day, ev, tz), day_start(day + timedelta(days=1), ev, tz)
+        listing = {e["id"]: e for e in old.get(day.isoformat(), [])} if n == 0 else {}
+        listing.update((e["id"], e) for e in fetched if first <= iso(e["start"]) < last)
+        result[day.isoformat()] = sorted(listing.values(), key=lambda e: e["start"])
+        print(day, len(result[day.isoformat()]), "events")
+    if not result[today.isoformat()] and not result[(today + timedelta(days=1)).isoformat()]:
+        sys.exit("ERROR: no events found. The previous list was left as it was.")
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(result, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+    os.replace(path + ".tmp", path)
+
+
+def numbered_events(cfg, path, now, tz):
+    """Return {number: {start: programme}}. Numbers follow start time, restart each morning and wrap."""
+    numbers = {}
+    for day, events in load_events(path).items():
+        # Later days can still change, so only show the next one shortly before it starts.
+        if day_start(datetime.fromisoformat(day).date(), cfg, tz) - now > timedelta(hours=12):
+            continue
         for k, e in enumerate(events):
             start = iso(e["start"])
             stop = iso(e["end"]) if e.get("end") else start + timedelta(hours=3)
@@ -150,9 +165,6 @@ def numbered_events(cfg, state_path, now, tz):
         for a, b in zip(starts, starts[1:]):
             if parse_time(programmes[a].get("stop")) > b:
                 programmes[a].set("stop", f"{b:%Y%m%d%H%M%S %z}")
-    with open(state_path + ".tmp", "w", encoding="utf-8") as f:
-        json.dump(keep, f, indent=1, ensure_ascii=False)
-    os.replace(state_path + ".tmp", state_path)
     return numbers
 
 
@@ -311,19 +323,21 @@ def playlist(path, group):
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", nargs="?", choices=["build", "search", "playlist"], default="build")
+    p.add_argument("command", nargs="?", choices=["build", "events", "search", "playlist"], default="build")
     p.add_argument("value", nargs="?")
     p.add_argument("--group")
     p.add_argument("--config", default=os.path.join(here, "config.json"))
     p.add_argument("--out", default=os.path.join(here, "public"))
     a = p.parse_args()
-    if a.command != "build" and not a.value:
+    if a.command in ("search", "playlist") and not a.value:
         p.error(f"{a.command} needs a value")
     if a.command == "playlist":
         return playlist(a.value, a.group)
     with open(a.config, encoding="utf-8") as f:
         cfg = json.load(f)
     cfg["state_path"] = os.path.join(os.path.dirname(os.path.abspath(a.config)), "events.json")
+    if a.command == "events":
+        return refresh_events(cfg, cfg["state_path"])
     search(cfg, a.value) if a.command == "search" else build(cfg, a.out)
 
 
