@@ -82,6 +82,80 @@ def fill_gaps(programmes, now, latest, tz):
         programmes[start] = el
 
 
+def fetch_events(cfg, date, tz):
+    offset = int(datetime(date.year, date.month, date.day, 12, tzinfo=tz).utcoffset().total_seconds() // 60)
+    url = cfg["url"].format(date=date.isoformat(), offset=offset)
+    result = []
+    for t in json.load(open_source(url)).get("Tiles") or []:
+        title = t.get("Title") or ""
+        competition = (t.get("Competition") or {}).get("Title") or ""
+        # These never get a number: always-on channels, multi-screen views, low-tier feeds,
+        # second-language copies and studio shows.
+        if (t.get("IsLinear") or t.get("IsMultiView") or t.get("FrameContract") in cfg.get("skip_contracts", [])
+                or re.search(cfg.get("skip_titles", "$^"), f"{competition}: {title}")):
+            continue
+        result.append({"id": t.get("EventId") or t["Id"], "start": t["Start"], "end": t.get("End"),
+                       "title": title.replace(" | ", ": "), "info": competition})
+    return result
+
+
+def numbered_events(cfg, state_path, now, tz):
+    """Return {number: {start: programme}}. Numbers follow start time, restart each morning and wrap.
+
+    The day's list is remembered in a file, so an event that is withdrawn later keeps its place
+    and doesn't shift the numbers after it.
+    """
+    def iso(text):
+        return datetime.fromisoformat(text.replace("Z", "+00:00"))
+
+    try:
+        with open(state_path, encoding="utf-8") as f:
+            state = json.load(f)
+    except FileNotFoundError:
+        state = {}
+    first_hour = cfg["day_starts"]
+    today = (now.astimezone(tz) - timedelta(hours=first_hour)).date()
+    days, fetched = [today - timedelta(days=1), today], {}
+
+    def day_start(d):
+        return datetime(d.year, d.month, d.day, first_hour, tzinfo=tz)
+
+    # The next day's numbers can still change, so only show them shortly before that day starts.
+    if day_start(today + timedelta(days=1)) - now < timedelta(hours=12):
+        days.append(today + timedelta(days=1))
+    numbers, keep = {}, {}
+    for day in days:
+        listing = {}
+        if day >= today:
+            for d in (day, day + timedelta(days=1)):
+                if d not in fetched:
+                    fetched[d] = fetch_events(cfg, d, tz)
+                for e in fetched[d]:
+                    if day_start(day) <= iso(e["start"]) < day_start(day + timedelta(days=1)):
+                        listing.setdefault(e["id"], e)
+        merged = {e["id"]: e for e in state.get(day.isoformat(), [])}
+        merged.update(listing)
+        events = sorted(merged.values(), key=lambda e: e["start"])
+        if day <= today:
+            keep[day.isoformat()] = events
+        for k, e in enumerate(events):
+            start = iso(e["start"])
+            stop = iso(e["end"]) if e.get("end") else start + timedelta(hours=3)
+            el = ET.Element("programme", start=f"{start:%Y%m%d%H%M%S %z}", stop=f"{stop:%Y%m%d%H%M%S %z}")
+            ET.SubElement(el, "title").text = e["title"]
+            ET.SubElement(el, "desc").text = e["info"]
+            numbers.setdefault(k % cfg["count"] + 1, {})[start] = el
+    for programmes in numbers.values():
+        starts = sorted(programmes)
+        for a, b in zip(starts, starts[1:]):
+            if parse_time(programmes[a].get("stop")) > b:
+                programmes[a].set("stop", f"{b:%Y%m%d%H%M%S %z}")
+    with open(state_path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(keep, f, indent=1, ensure_ascii=False)
+    os.replace(state_path + ".tmp", state_path)
+    return numbers
+
+
 def build(cfg, out):
     now = datetime.now(timezone.utc)
     earliest = now - timedelta(hours=cfg.get("keep_past_hours", 6))
@@ -131,6 +205,18 @@ def build(cfg, out):
             for i in matched[cid]:
                 if i not in done:
                     done[i] = (chan[cid], progs[cid], source)
+
+    if cfg.get("numbered"):
+        try:
+            numbers = numbered_events(cfg["numbered"], cfg["state_path"], now, tz)
+        except (OSError, ValueError, KeyError) as e:
+            print(f"WARNING: skipped the numbered events: {e!r}", file=sys.stderr)
+            numbers = {}
+        for i, w in enumerate(wanted):
+            programmes = {s: p for s, p in numbers.get(w.get("number"), {}).items()
+                          if parse_time(p.get("stop")) > earliest}
+            if programmes:
+                done[i] = (listed.get(i, ET.Element("channel", id=w["tvg_id"])), programmes, "events")
 
     with_programmes = len(done)
     if not done:
@@ -237,6 +323,7 @@ def main():
         return playlist(a.value, a.group)
     with open(a.config, encoding="utf-8") as f:
         cfg = json.load(f)
+    cfg["state_path"] = os.path.join(os.path.dirname(os.path.abspath(a.config)), "events.json")
     search(cfg, a.value) if a.command == "search" else build(cfg, a.out)
 
 

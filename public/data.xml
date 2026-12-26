@@ -3557,14 +3557,6 @@
     <category lang="it">Sports</category>
     <category lang="it">Calcio</category>
   </programme>
-  <programme start="20261226033400 +0000" stop="20261226050300 +0000" channel="rallytv.uk">
-    <title lang="en">SS20 Full Stage Replay - Croatia Rally 2026</title>
-    <desc lang="en">SS20 Full Stage Replay - Croatia Rally 2026.</desc>
-  </programme>
-  <programme start="20261226050300 +0000" stop="20261226051500 +0000" channel="rallytv.uk">
-    <title lang="en">Top 10 craziest moments of the 2026 WRC season</title>
-    <desc lang="en">From crashes to triumphs, and from helping spectators to last-minute heartbreaks - we look back at the top 10 craziest moments of the 2026 WRC season.</desc>
-  </programme>
   <programme start="20261226051500 +0000" stop="20261226064300 +0000" channel="rallytv.uk">
     <title lang="en">SS22 Full Stage Replay - ueno Rally del Paraguay 2026</title>
     <desc lang="en">SS22 Full Stage Replay - ueno Rally del Paraguay 2026.</desc>
@@ -4405,14 +4397,6 @@
     <title lang="en">Full Event Highlights - Rallye Monte-Carlo 2022</title>
     <desc lang="en">Full Event Highlights - Rallye Monte-Carlo 2022.</desc>
   </programme>
-  <programme start="20261226033400 +0000" stop="20261226050300 +0000" channel="rallytv.uk.1">
-    <title lang="en">SS20 Full Stage Replay - Croatia Rally 2026</title>
-    <desc lang="en">SS20 Full Stage Replay - Croatia Rally 2026.</desc>
-  </programme>
-  <programme start="20261226050300 +0000" stop="20261226051500 +0000" channel="rallytv.uk.1">
-    <title lang="en">Top 10 craziest moments of the 2026 WRC season</title>
-    <desc lang="en">From crashes to triumphs, and from helping spectators to last-minute heartbreaks - we look back at the top 10 craziest moments of the 2026 WRC season.</desc>
-  </programme>
   <programme start="20261226051500 +0000" stop="20261226064300 +0000" channel="rallytv.uk.1">
     <title lang="en">SS22 Full Stage Replay - ueno Rally del Paraguay 2026</title>
     <desc lang="en">SS22 Full Stage Replay - ueno Rally del Paraguay 2026.</desc>
@@ -5252,14 +5236,6 @@
   <programme start="20270101231400 +0000" stop="20270102000600 +0000" channel="rallytv.uk.1">
     <title lang="en">Full Event Highlights - Rallye Monte-Carlo 2022</title>
     <desc lang="en">Full Event Highlights - Rallye Monte-Carlo 2022.</desc>
-  </programme>
-  <programme start="20261226033400 +0000" stop="20261226050300 +0000" channel="rallytv.uk.2">
-    <title lang="en">SS20 Full Stage Replay - Croatia Rally 2026</title>
-    <desc lang="en">SS20 Full Stage Replay - Croatia Rally 2026.</desc>
-  </programme>
-  <programme start="20261226050300 +0000" stop="20261226051500 +0000" channel="rallytv.uk.2">
-    <title lang="en">Top 10 craziest moments of the 2026 WRC season</title>
-    <desc lang="en">From crashes to triumphs, and from helping spectators to last-minute heartbreaks - we look back at the top 10 craziest moments of the 2026 WRC season.</desc>
   </programme>
   <programme start="20261226051500 +0000" stop="20261226064300 +0000" channel="rallytv.uk.2">
     <title lang="en">SS22 Full Stage Replay - ueno Rally del Paraguay 2026</title>
@@ -16439,6 +16415,1542 @@
     <category lang="en">Extreme</category>
     <icon src="https://iptv-epg.org/images/KPWrxrbCH5ZH7KQ401l7eechUwlt1HAZs5B_9Tp-ZTJKpK9C6cQutZ2VK55NR7DhTTKwj7qJgESqkoyeJWRCOnTNAorJFXBAGHPVFm4KqGk" />
   </programme>
+  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="dazn1.it">
+    <title>Merkezefendi Belediyesi Denizli Basket - Fenerbahçe</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226161500 +0000" stop="20261226184500 +0000" channel="dazn1.it">
+    <title>Avellino - Juve Stabia</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226184500 +0000" stop="20261227093000 +0000" channel="dazn1.it">
+    <title>Next: LaLiga Futures Gran Canaria: Giorno 1, Sessione 1 (Sun 27 Dec, 10:30)</title>
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227123000 +0000" channel="dazn1.it">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 1</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227160000 +0000" channel="dazn1.it">
+    <title>Next: Erreci Busto Arsizio - Wash4Green Monviso Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn1.it">
+    <title>Erreci Busto Arsizio - Wash4Green Monviso Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn1.it">
+    <title>Buccaneers @ Falcons</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="dazn1.it.1">
+    <title>Merkezefendi Belediyesi Denizli Basket - Fenerbahçe</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226161500 +0000" stop="20261226184500 +0000" channel="dazn1.it.1">
+    <title>Avellino - Juve Stabia</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226184500 +0000" stop="20261227093000 +0000" channel="dazn1.it.1">
+    <title>Next: LaLiga Futures Gran Canaria: Giorno 1, Sessione 1 (Sun 27 Dec, 10:30)</title>
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227123000 +0000" channel="dazn1.it.1">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 1</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227160000 +0000" channel="dazn1.it.1">
+    <title>Next: Erreci Busto Arsizio - Wash4Green Monviso Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn1.it.1">
+    <title>Erreci Busto Arsizio - Wash4Green Monviso Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn1.it.1">
+    <title>Buccaneers @ Falcons</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="dazn1.it.2">
+    <title>Merkezefendi Belediyesi Denizli Basket - Fenerbahçe</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226161500 +0000" stop="20261226184500 +0000" channel="dazn1.it.2">
+    <title>Avellino - Juve Stabia</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226184500 +0000" stop="20261227093000 +0000" channel="dazn1.it.2">
+    <title>Next: LaLiga Futures Gran Canaria: Giorno 1, Sessione 1 (Sun 27 Dec, 10:30)</title>
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227123000 +0000" channel="dazn1.it.2">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 1</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227160000 +0000" channel="dazn1.it.2">
+    <title>Next: Erreci Busto Arsizio - Wash4Green Monviso Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn1.it.2">
+    <title>Erreci Busto Arsizio - Wash4Green Monviso Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn1.it.2">
+    <title>Buccaneers @ Falcons</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226121000 +0000" stop="20261226163000 +0000" channel="dazn2.it">
+    <title>RWS 81st Anniversary: Superfight Night</title>
+    <desc>Rajadamnern World Series</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn2.it">
+    <title>Essence Hotels Fano - Consar Ravenna</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn2.it">
+    <title>Next: Joventut - Manresa (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn2.it">
+    <title>Joventut - Manresa</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn2.it">
+    <title>Next: Itas Trentino Volley - Nuvolì Altafratte Padova (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn2.it">
+    <title>Itas Trentino Volley - Nuvolì Altafratte Padova</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn2.it">
+    <title>RedZone - Week 16</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226121000 +0000" stop="20261226163000 +0000" channel="dazn2.it.1">
+    <title>RWS 81st Anniversary: Superfight Night</title>
+    <desc>Rajadamnern World Series</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn2.it.1">
+    <title>Essence Hotels Fano - Consar Ravenna</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn2.it.1">
+    <title>Next: Joventut - Manresa (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn2.it.1">
+    <title>Joventut - Manresa</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn2.it.1">
+    <title>Next: Itas Trentino Volley - Nuvolì Altafratte Padova (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn2.it.1">
+    <title>Itas Trentino Volley - Nuvolì Altafratte Padova</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn2.it.1">
+    <title>RedZone - Week 16</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226121000 +0000" stop="20261226163000 +0000" channel="dazn2.it.2">
+    <title>RWS 81st Anniversary: Superfight Night</title>
+    <desc>Rajadamnern World Series</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn2.it.2">
+    <title>Essence Hotels Fano - Consar Ravenna</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn2.it.2">
+    <title>Next: Joventut - Manresa (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn2.it.2">
+    <title>Joventut - Manresa</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn2.it.2">
+    <title>Next: Itas Trentino Volley - Nuvolì Altafratte Padova (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn2.it.2">
+    <title>Itas Trentino Volley - Nuvolì Altafratte Padova</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn2.it.2">
+    <title>RedZone - Week 16</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226142944 +0000" channel="dazn3.it">
+    <title>Club Brugge - Sporting Charleroi</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn3.it">
+    <title>Strasbourg - Nancy</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn3.it">
+    <title>Next: Baskonia - Breogán (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn3.it">
+    <title>Baskonia - Breogán</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn3.it">
+    <title>Next: Bartoccini +energia Perugia - Ferraro SMI Roma Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn3.it">
+    <title>Bartoccini +energia Perugia - Ferraro SMI Roma Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn3.it">
+    <title>Carolina Panthers @ Pittsburgh Steelers</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226142944 +0000" channel="dazn3.it.1">
+    <title>Club Brugge - Sporting Charleroi</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn3.it.1">
+    <title>Strasbourg - Nancy</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn3.it.1">
+    <title>Next: Baskonia - Breogán (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn3.it.1">
+    <title>Baskonia - Breogán</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn3.it.1">
+    <title>Next: Bartoccini +energia Perugia - Ferraro SMI Roma Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn3.it.1">
+    <title>Bartoccini +energia Perugia - Ferraro SMI Roma Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn3.it.1">
+    <title>Carolina Panthers @ Pittsburgh Steelers</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226142944 +0000" channel="dazn3.it.2">
+    <title>Club Brugge - Sporting Charleroi</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="dazn3.it.2">
+    <title>Strasbourg - Nancy</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261227110000 +0000" channel="dazn3.it.2">
+    <title>Next: Baskonia - Breogán (Sun 27 Dec, 12:00)</title>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227140000 +0000" channel="dazn3.it.2">
+    <title>Baskonia - Breogán</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn3.it.2">
+    <title>Next: Bartoccini +energia Perugia - Ferraro SMI Roma Volley (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn3.it.2">
+    <title>Bartoccini +energia Perugia - Ferraro SMI Roma Volley</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn3.it.2">
+    <title>Carolina Panthers @ Pittsburgh Steelers</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn4.it">
+    <title>Aldershot - Woking</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="dazn4.it">
+    <title>Igor Gorgonzola Novara - Numia Vero Volley Milano</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261227113000 +0000" channel="dazn4.it">
+    <title>Next: Modena - Palermo (Sun 27 Dec, 12:30)</title>
+  </programme>
+  <programme start="20261227113000 +0000" stop="20261227143000 +0000" channel="dazn4.it">
+    <title>Modena - Palermo</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="dazn4.it">
+    <title>Next: Panbiscò Leonessa Altamura - Narconon Volley Melendugno (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn4.it">
+    <title>Panbiscò Leonessa Altamura - Narconon Volley Melendugno</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn4.it">
+    <title>JV Gioia Del Colle - Rinascita Lagonegro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn4.it.1">
+    <title>Aldershot - Woking</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="dazn4.it.1">
+    <title>Igor Gorgonzola Novara - Numia Vero Volley Milano</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261227113000 +0000" channel="dazn4.it.1">
+    <title>Next: Modena - Palermo (Sun 27 Dec, 12:30)</title>
+  </programme>
+  <programme start="20261227113000 +0000" stop="20261227143000 +0000" channel="dazn4.it.1">
+    <title>Modena - Palermo</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="dazn4.it.1">
+    <title>Next: Panbiscò Leonessa Altamura - Narconon Volley Melendugno (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn4.it.1">
+    <title>Panbiscò Leonessa Altamura - Narconon Volley Melendugno</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn4.it.1">
+    <title>JV Gioia Del Colle - Rinascita Lagonegro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn4.it.2">
+    <title>Aldershot - Woking</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="dazn4.it.2">
+    <title>Igor Gorgonzola Novara - Numia Vero Volley Milano</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261227113000 +0000" channel="dazn4.it.2">
+    <title>Next: Modena - Palermo (Sun 27 Dec, 12:30)</title>
+  </programme>
+  <programme start="20261227113000 +0000" stop="20261227143000 +0000" channel="dazn4.it.2">
+    <title>Modena - Palermo</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="dazn4.it.2">
+    <title>Next: Panbiscò Leonessa Altamura - Narconon Volley Melendugno (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn4.it.2">
+    <title>Panbiscò Leonessa Altamura - Narconon Volley Melendugno</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn4.it.2">
+    <title>JV Gioia Del Colle - Rinascita Lagonegro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn5.it">
+    <title>Eastleigh - Worthing</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="dazn5.it">
+    <title>Pinstripe Bowl: Virginia vs. Northwestern</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227120000 +0000" channel="dazn5.it">
+    <title>Next: Tenerife - Bilbao (Sun 27 Dec, 13:00)</title>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="dazn5.it">
+    <title>Tenerife - Bilbao</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="dazn5.it">
+    <title>Next: Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn5.it">
+    <title>Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn5.it">
+    <title>NFL Redzone: Settimana 16</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn5.it.1">
+    <title>Eastleigh - Worthing</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="dazn5.it.1">
+    <title>Pinstripe Bowl: Virginia vs. Northwestern</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227120000 +0000" channel="dazn5.it.1">
+    <title>Next: Tenerife - Bilbao (Sun 27 Dec, 13:00)</title>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="dazn5.it.1">
+    <title>Tenerife - Bilbao</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="dazn5.it.1">
+    <title>Next: Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn5.it.1">
+    <title>Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn5.it.1">
+    <title>NFL Redzone: Settimana 16</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226150000 +0000" channel="dazn5.it.2">
+    <title>Eastleigh - Worthing</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="dazn5.it.2">
+    <title>Pinstripe Bowl: Virginia vs. Northwestern</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227120000 +0000" channel="dazn5.it.2">
+    <title>Next: Tenerife - Bilbao (Sun 27 Dec, 13:00)</title>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="dazn5.it.2">
+    <title>Tenerife - Bilbao</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="dazn5.it.2">
+    <title>Next: Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn5.it.2">
+    <title>Tenaglia Altino Avastese Volley - Olio Pantaleo Volley Fasano</title>
+    <desc>LVF A2 Fineco</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn5.it.2">
+    <title>NFL Redzone: Settimana 16</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226153000 +0000" channel="dazn6.it">
+    <title>Galatasaray - Türk Telekom</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn6.it">
+    <title>Chorale Roanne - Élan Chalon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn6.it">
+    <title>Next: World Darts Championship - Giorno 14, Sessione 1 (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn6.it">
+    <title>World Darts Championship - Giorno 14, Sessione 1</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn6.it">
+    <title>Next: Leicester Riders - Newcastle Eagles (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn6.it">
+    <title>Leicester Riders - Newcastle Eagles</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn6.it">
+    <title>Domotek Reggio Calabria - Sviluppo Sud Palmi</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226153000 +0000" channel="dazn6.it.1">
+    <title>Galatasaray - Türk Telekom</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn6.it.1">
+    <title>Chorale Roanne - Élan Chalon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn6.it.1">
+    <title>Next: World Darts Championship - Giorno 14, Sessione 1 (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn6.it.1">
+    <title>World Darts Championship - Giorno 14, Sessione 1</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn6.it.1">
+    <title>Next: Leicester Riders - Newcastle Eagles (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn6.it.1">
+    <title>Leicester Riders - Newcastle Eagles</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn6.it.1">
+    <title>Domotek Reggio Calabria - Sviluppo Sud Palmi</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226153000 +0000" channel="dazn6.it.2">
+    <title>Galatasaray - Türk Telekom</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn6.it.2">
+    <title>Chorale Roanne - Élan Chalon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn6.it.2">
+    <title>Next: World Darts Championship - Giorno 14, Sessione 1 (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn6.it.2">
+    <title>World Darts Championship - Giorno 14, Sessione 1</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn6.it.2">
+    <title>Next: Leicester Riders - Newcastle Eagles (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn6.it.2">
+    <title>Leicester Riders - Newcastle Eagles</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn6.it.2">
+    <title>Domotek Reggio Calabria - Sviluppo Sud Palmi</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226153000 +0000" channel="dazn7.it">
+    <title>Ebbsfleet vs. Dagenham &amp; Redbridge</title>
+    <desc>Enterprise National League North &amp; South</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn7.it">
+    <title>Paris - Saint Quentin</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn7.it">
+    <title>Next: Anderlecht - Sint-Truiden (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn7.it">
+    <title>Anderlecht - Sint-Truiden</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn7.it">
+    <title>Next: Andorra - Força Lleida (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn7.it">
+    <title>Andorra - Força Lleida</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn7.it">
+    <title>Obradoiro - UCAM Murcia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226153000 +0000" channel="dazn7.it.1">
+    <title>Ebbsfleet vs. Dagenham &amp; Redbridge</title>
+    <desc>Enterprise National League North &amp; South</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn7.it.1">
+    <title>Paris - Saint Quentin</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn7.it.1">
+    <title>Next: Anderlecht - Sint-Truiden (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn7.it.1">
+    <title>Anderlecht - Sint-Truiden</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn7.it.1">
+    <title>Next: Andorra - Força Lleida (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn7.it.1">
+    <title>Andorra - Força Lleida</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn7.it.1">
+    <title>Obradoiro - UCAM Murcia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226153000 +0000" channel="dazn7.it.2">
+    <title>Ebbsfleet vs. Dagenham &amp; Redbridge</title>
+    <desc>Enterprise National League North &amp; South</desc>
+  </programme>
+  <programme start="20261226173000 +0000" stop="20261226203000 +0000" channel="dazn7.it.2">
+    <title>Paris - Saint Quentin</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261227123000 +0000" channel="dazn7.it.2">
+    <title>Next: Anderlecht - Sint-Truiden (Sun 27 Dec, 13:30)</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227153000 +0000" channel="dazn7.it.2">
+    <title>Anderlecht - Sint-Truiden</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="dazn7.it.2">
+    <title>Next: Andorra - Força Lleida (Sun 27 Dec, 17:00)</title>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn7.it.2">
+    <title>Andorra - Força Lleida</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn7.it.2">
+    <title>Obradoiro - UCAM Murcia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226131000 +0000" stop="20261226180000 +0000" channel="dazn8.it">
+    <title>JCSA Cup</title>
+    <desc>Riyadh Season Horse Racing</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="dazn8.it">
+    <title>Gas Sales Bluenergy Piacenza - Itas Trentino</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261227140000 +0000" channel="dazn8.it">
+    <title>Next: Zona Serie BKT (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn8.it">
+    <title>Zona Serie BKT</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn8.it">
+    <title>Liverpool - Caledonia Gladiators</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn8.it">
+    <title>Girona - Valencia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226131000 +0000" stop="20261226180000 +0000" channel="dazn8.it.1">
+    <title>JCSA Cup</title>
+    <desc>Riyadh Season Horse Racing</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="dazn8.it.1">
+    <title>Gas Sales Bluenergy Piacenza - Itas Trentino</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261227140000 +0000" channel="dazn8.it.1">
+    <title>Next: Zona Serie BKT (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn8.it.1">
+    <title>Zona Serie BKT</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn8.it.1">
+    <title>Liverpool - Caledonia Gladiators</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn8.it.1">
+    <title>Girona - Valencia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226131000 +0000" stop="20261226180000 +0000" channel="dazn8.it.2">
+    <title>JCSA Cup</title>
+    <desc>Riyadh Season Horse Racing</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="dazn8.it.2">
+    <title>Gas Sales Bluenergy Piacenza - Itas Trentino</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261227140000 +0000" channel="dazn8.it.2">
+    <title>Next: Zona Serie BKT (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn8.it.2">
+    <title>Zona Serie BKT</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="dazn8.it.2">
+    <title>Liverpool - Caledonia Gladiators</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dazn8.it.2">
+    <title>Girona - Valencia</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn9.it">
+    <title>Barrow vs. Fylde</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn9.it">
+    <title>Next: ChorusLife Volley Bergamo - Laica Cioccolato Uyba (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn9.it">
+    <title>ChorusLife Volley Bergamo - Laica Cioccolato Uyba</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn9.it">
+    <title>Next: Südtirol - Carrarese (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn9.it">
+    <title>Südtirol - Carrarese</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="dazn9.it">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 2</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227213000 +0000" channel="dazn9.it">
+    <title>Sampdoria - Hellas Verona</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn9.it.1">
+    <title>Barrow vs. Fylde</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn9.it.1">
+    <title>Next: ChorusLife Volley Bergamo - Laica Cioccolato Uyba (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn9.it.1">
+    <title>ChorusLife Volley Bergamo - Laica Cioccolato Uyba</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn9.it.1">
+    <title>Next: Südtirol - Carrarese (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn9.it.1">
+    <title>Südtirol - Carrarese</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="dazn9.it.1">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 2</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227213000 +0000" channel="dazn9.it.1">
+    <title>Sampdoria - Hellas Verona</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn9.it.2">
+    <title>Barrow vs. Fylde</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn9.it.2">
+    <title>Next: ChorusLife Volley Bergamo - Laica Cioccolato Uyba (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn9.it.2">
+    <title>ChorusLife Volley Bergamo - Laica Cioccolato Uyba</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn9.it.2">
+    <title>Next: Südtirol - Carrarese (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="dazn9.it.2">
+    <title>Südtirol - Carrarese</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="dazn9.it.2">
+    <title>LaLiga Futures Gran Canaria: Giorno 1, Sessione 2</title>
+    <desc>LALIGA FC FUTURES</desc>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227213000 +0000" channel="dazn9.it.2">
+    <title>Sampdoria - Hellas Verona</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226174137 +0000" channel="dazn10.it">
+    <title>Cbf Balducci Hr Macerata - Omag Consolini Volley 1907</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn10.it">
+    <title>Next: Fenway Bowl: James Madison vs. Pittsburgh (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn10.it">
+    <title>Fenway Bowl: James Madison vs. Pittsburgh</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn10.it">
+    <title>Next: Arezzo - L.R. Vicenza (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227161500 +0000" channel="dazn10.it">
+    <title>Arezzo - L.R. Vicenza</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227161500 +0000" stop="20261227190000 +0000" channel="dazn10.it">
+    <title>Cesena - Pisa</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227220000 +0000" channel="dazn10.it">
+    <title>World Darts Championship - Giorno 14, Sessione 2</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226174137 +0000" channel="dazn10.it.1">
+    <title>Cbf Balducci Hr Macerata - Omag Consolini Volley 1907</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn10.it.1">
+    <title>Next: Fenway Bowl: James Madison vs. Pittsburgh (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn10.it.1">
+    <title>Fenway Bowl: James Madison vs. Pittsburgh</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn10.it.1">
+    <title>Next: Arezzo - L.R. Vicenza (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227161500 +0000" channel="dazn10.it.1">
+    <title>Arezzo - L.R. Vicenza</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227161500 +0000" stop="20261227190000 +0000" channel="dazn10.it.1">
+    <title>Cesena - Pisa</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227220000 +0000" channel="dazn10.it.1">
+    <title>World Darts Championship - Giorno 14, Sessione 2</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226174137 +0000" channel="dazn10.it.2">
+    <title>Cbf Balducci Hr Macerata - Omag Consolini Volley 1907</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="dazn10.it.2">
+    <title>Next: Fenway Bowl: James Madison vs. Pittsburgh (Sat 26 Dec, 20:00)</title>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226220000 +0000" channel="dazn10.it.2">
+    <title>Fenway Bowl: James Madison vs. Pittsburgh</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261227140000 +0000" channel="dazn10.it.2">
+    <title>Next: Arezzo - L.R. Vicenza (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227161500 +0000" channel="dazn10.it.2">
+    <title>Arezzo - L.R. Vicenza</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227161500 +0000" stop="20261227190000 +0000" channel="dazn10.it.2">
+    <title>Cesena - Pisa</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227220000 +0000" channel="dazn10.it.2">
+    <title>World Darts Championship - Giorno 14, Sessione 2</title>
+    <desc>Paddy Power World Darts Championship</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn11.it">
+    <title>Harrogate vs. FC Halifax Town</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="dazn11.it">
+    <title>Next: ASVEL vs. Dijon (Sat 26 Dec, 20:30)</title>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261226223000 +0000" channel="dazn11.it">
+    <title>ASVEL vs. Dijon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227140000 +0000" channel="dazn11.it">
+    <title>Next: Catanzaro - Empoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227163000 +0000" channel="dazn11.it">
+    <title>Catanzaro - Empoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227193000 +0000" channel="dazn11.it">
+    <title>Consoli Sferc Brescia - Conad Reggio Emilia</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="dazn11.it">
+    <title>Next: Barcelona - Real Madrid (Sun 27 Dec, 21:00)</title>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227230000 +0000" channel="dazn11.it">
+    <title>Barcelona - Real Madrid</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn11.it.1">
+    <title>Harrogate vs. FC Halifax Town</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="dazn11.it.1">
+    <title>Next: ASVEL vs. Dijon (Sat 26 Dec, 20:30)</title>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261226223000 +0000" channel="dazn11.it.1">
+    <title>ASVEL vs. Dijon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227140000 +0000" channel="dazn11.it.1">
+    <title>Next: Catanzaro - Empoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227163000 +0000" channel="dazn11.it.1">
+    <title>Catanzaro - Empoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227193000 +0000" channel="dazn11.it.1">
+    <title>Consoli Sferc Brescia - Conad Reggio Emilia</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="dazn11.it.1">
+    <title>Next: Barcelona - Real Madrid (Sun 27 Dec, 21:00)</title>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227230000 +0000" channel="dazn11.it.1">
+    <title>Barcelona - Real Madrid</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn11.it.2">
+    <title>Harrogate vs. FC Halifax Town</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="dazn11.it.2">
+    <title>Next: ASVEL vs. Dijon (Sat 26 Dec, 20:30)</title>
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261226223000 +0000" channel="dazn11.it.2">
+    <title>ASVEL vs. Dijon</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227140000 +0000" channel="dazn11.it.2">
+    <title>Next: Catanzaro - Empoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227163000 +0000" channel="dazn11.it.2">
+    <title>Catanzaro - Empoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227193000 +0000" channel="dazn11.it.2">
+    <title>Consoli Sferc Brescia - Conad Reggio Emilia</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="dazn11.it.2">
+    <title>Next: Barcelona - Real Madrid (Sun 27 Dec, 21:00)</title>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227230000 +0000" channel="dazn11.it.2">
+    <title>Barcelona - Real Madrid</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn12.it">
+    <title>Gateshead vs. Carlisle</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn12.it">
+    <title>Next: After Hours: Ep. 11 (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn12.it">
+    <title>After Hours: Ep. 11</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn12.it">
+    <title>Next: Virtus Entella - Benevento (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn12.it">
+    <title>Virtus Entella - Benevento</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn12.it">
+    <title>Reale Mutua Fenera Chieri '76 - Granda Volley Cuneo</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227200500 +0000" channel="dazn12.it">
+    <title>Next: Stade Toulousain - RC Toulon (Sun 27 Dec, 21:05)</title>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261227230500 +0000" channel="dazn12.it">
+    <title>Stade Toulousain - RC Toulon</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn12.it.1">
+    <title>Gateshead vs. Carlisle</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn12.it.1">
+    <title>Next: After Hours: Ep. 11 (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn12.it.1">
+    <title>After Hours: Ep. 11</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn12.it.1">
+    <title>Next: Virtus Entella - Benevento (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn12.it.1">
+    <title>Virtus Entella - Benevento</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn12.it.1">
+    <title>Reale Mutua Fenera Chieri '76 - Granda Volley Cuneo</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227200500 +0000" channel="dazn12.it.1">
+    <title>Next: Stade Toulousain - RC Toulon (Sun 27 Dec, 21:05)</title>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261227230500 +0000" channel="dazn12.it.1">
+    <title>Stade Toulousain - RC Toulon</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn12.it.2">
+    <title>Gateshead vs. Carlisle</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn12.it.2">
+    <title>Next: After Hours: Ep. 11 (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn12.it.2">
+    <title>After Hours: Ep. 11</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn12.it.2">
+    <title>Next: Virtus Entella - Benevento (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn12.it.2">
+    <title>Virtus Entella - Benevento</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn12.it.2">
+    <title>Reale Mutua Fenera Chieri '76 - Granda Volley Cuneo</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227200500 +0000" channel="dazn12.it.2">
+    <title>Next: Stade Toulousain - RC Toulon (Sun 27 Dec, 21:05)</title>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261227230500 +0000" channel="dazn12.it.2">
+    <title>Stade Toulousain - RC Toulon</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn13.it">
+    <title>Kidderminster vs. Forest Green</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn13.it">
+    <title>Next: Mayo Bowl: Illinois vs. North Carolina (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn13.it">
+    <title>Mayo Bowl: Illinois vs. North Carolina</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn13.it">
+    <title>Next: Mantova - Padova (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn13.it">
+    <title>Mantova - Padova</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn13.it">
+    <title>Allianz Milano - Vero Volley Monza</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210500 +0000" channel="dazn13.it">
+    <title>Next: Titans @ Raiders (Sun 27 Dec, 22:05)</title>
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261228000500 +0000" channel="dazn13.it">
+    <title>Titans @ Raiders</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn13.it.1">
+    <title>Kidderminster vs. Forest Green</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn13.it.1">
+    <title>Next: Mayo Bowl: Illinois vs. North Carolina (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn13.it.1">
+    <title>Mayo Bowl: Illinois vs. North Carolina</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn13.it.1">
+    <title>Next: Mantova - Padova (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn13.it.1">
+    <title>Mantova - Padova</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn13.it.1">
+    <title>Allianz Milano - Vero Volley Monza</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210500 +0000" channel="dazn13.it.1">
+    <title>Next: Titans @ Raiders (Sun 27 Dec, 22:05)</title>
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261228000500 +0000" channel="dazn13.it.1">
+    <title>Titans @ Raiders</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn13.it.2">
+    <title>Kidderminster vs. Forest Green</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="dazn13.it.2">
+    <title>Next: Mayo Bowl: Illinois vs. North Carolina (Sat 26 Dec, 21:30)</title>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226233000 +0000" channel="dazn13.it.2">
+    <title>Mayo Bowl: Illinois vs. North Carolina</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227140000 +0000" channel="dazn13.it.2">
+    <title>Next: Mantova - Padova (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn13.it.2">
+    <title>Mantova - Padova</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn13.it.2">
+    <title>Allianz Milano - Vero Volley Monza</title>
+    <desc>SuperLega Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210500 +0000" channel="dazn13.it.2">
+    <title>Next: Titans @ Raiders (Sun 27 Dec, 22:05)</title>
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261228000500 +0000" channel="dazn13.it.2">
+    <title>Titans @ Raiders</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn14.it">
+    <title>Solihull Moors - Tamworth</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226213000 +0000" channel="dazn14.it">
+    <title>Next: Bengals @ Colts (Sat 26 Dec, 22:30)</title>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227003000 +0000" channel="dazn14.it">
+    <title>Bengals @ Colts</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227140000 +0000" channel="dazn14.it">
+    <title>Next: Cremonese - Ascoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn14.it">
+    <title>Cremonese - Ascoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn14.it">
+    <title>Belluno Volley - Alva Inox Porto Viro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn14.it">
+    <title>Next: 49ers @ Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn14.it">
+    <title>49ers @ Chiefs</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn14.it.1">
+    <title>Solihull Moors - Tamworth</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226213000 +0000" channel="dazn14.it.1">
+    <title>Next: Bengals @ Colts (Sat 26 Dec, 22:30)</title>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227003000 +0000" channel="dazn14.it.1">
+    <title>Bengals @ Colts</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227140000 +0000" channel="dazn14.it.1">
+    <title>Next: Cremonese - Ascoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn14.it.1">
+    <title>Cremonese - Ascoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn14.it.1">
+    <title>Belluno Volley - Alva Inox Porto Viro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn14.it.1">
+    <title>Next: 49ers @ Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn14.it.1">
+    <title>49ers @ Chiefs</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn14.it.2">
+    <title>Solihull Moors - Tamworth</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226213000 +0000" channel="dazn14.it.2">
+    <title>Next: Bengals @ Colts (Sat 26 Dec, 22:30)</title>
+  </programme>
+  <programme start="20261226213000 +0000" stop="20261227003000 +0000" channel="dazn14.it.2">
+    <title>Bengals @ Colts</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227140000 +0000" channel="dazn14.it.2">
+    <title>Next: Cremonese - Ascoli (Sun 27 Dec, 15:00)</title>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227170000 +0000" channel="dazn14.it.2">
+    <title>Cremonese - Ascoli</title>
+    <desc>Serie BKT</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn14.it.2">
+    <title>Belluno Volley - Alva Inox Porto Viro</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn14.it.2">
+    <title>Next: 49ers @ Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn14.it.2">
+    <title>49ers @ Chiefs</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn15.it">
+    <title>Boreham Wood - Wealdstone</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226223000 +0000" channel="dazn15.it">
+    <title>Next: Ventures Bowl: Marshall vs. Central Michigan (Sat 26 Dec, 23:30)</title>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227013000 +0000" channel="dazn15.it">
+    <title>Ventures Bowl: Marshall vs. Central Michigan</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227143000 +0000" channel="dazn15.it">
+    <title>Next: Il Bisonte Firenze - Savino Del Bene Scandicci (Sun 27 Dec, 15:30)</title>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227170000 +0000" channel="dazn15.it">
+    <title>Il Bisonte Firenze - Savino Del Bene Scandicci</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn15.it">
+    <title>Abba Pineto - Union Napoli</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn15.it">
+    <title>Next: San Francisco 49ers @ Kansas City Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn15.it">
+    <title>San Francisco 49ers @ Kansas City Chiefs</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn15.it.1">
+    <title>Boreham Wood - Wealdstone</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226223000 +0000" channel="dazn15.it.1">
+    <title>Next: Ventures Bowl: Marshall vs. Central Michigan (Sat 26 Dec, 23:30)</title>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227013000 +0000" channel="dazn15.it.1">
+    <title>Ventures Bowl: Marshall vs. Central Michigan</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227143000 +0000" channel="dazn15.it.1">
+    <title>Next: Il Bisonte Firenze - Savino Del Bene Scandicci (Sun 27 Dec, 15:30)</title>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227170000 +0000" channel="dazn15.it.1">
+    <title>Il Bisonte Firenze - Savino Del Bene Scandicci</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn15.it.1">
+    <title>Abba Pineto - Union Napoli</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn15.it.1">
+    <title>Next: San Francisco 49ers @ Kansas City Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn15.it.1">
+    <title>San Francisco 49ers @ Kansas City Chiefs</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn15.it.2">
+    <title>Boreham Wood - Wealdstone</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226223000 +0000" channel="dazn15.it.2">
+    <title>Next: Ventures Bowl: Marshall vs. Central Michigan (Sat 26 Dec, 23:30)</title>
+  </programme>
+  <programme start="20261226223000 +0000" stop="20261227013000 +0000" channel="dazn15.it.2">
+    <title>Ventures Bowl: Marshall vs. Central Michigan</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227143000 +0000" channel="dazn15.it.2">
+    <title>Next: Il Bisonte Firenze - Savino Del Bene Scandicci (Sun 27 Dec, 15:30)</title>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227170000 +0000" channel="dazn15.it.2">
+    <title>Il Bisonte Firenze - Savino Del Bene Scandicci</title>
+    <desc>LVF A1 Fineco</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn15.it.2">
+    <title>Abba Pineto - Union Napoli</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227212500 +0000" channel="dazn15.it.2">
+    <title>Next: San Francisco 49ers @ Kansas City Chiefs (Sun 27 Dec, 22:25)</title>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228002500 +0000" channel="dazn15.it.2">
+    <title>San Francisco 49ers @ Kansas City Chiefs</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn16.it">
+    <title>Hartlepool vs. Boston</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227003000 +0000" channel="dazn16.it">
+    <title>Next: Cactus Bowl: Minnesota vs. UCF (Sun 27 Dec, 01:30)</title>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="dazn16.it">
+    <title>Cactus Bowl: Minnesota vs. UCF</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227150000 +0000" channel="dazn16.it">
+    <title>Next: Gravelines-Dunkerque - Pau-Lacq-Orthez (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="dazn16.it">
+    <title>Gravelines-Dunkerque - Pau-Lacq-Orthez</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn16.it">
+    <title>Yuasa Battery Grottazzolina - Gruppo Fisiomed Alema Energy Macerata</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261228012000 +0000" channel="dazn16.it">
+    <title>Next: Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary) (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn16.it">
+    <title>Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary)</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn16.it.1">
+    <title>Hartlepool vs. Boston</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227003000 +0000" channel="dazn16.it.1">
+    <title>Next: Cactus Bowl: Minnesota vs. UCF (Sun 27 Dec, 01:30)</title>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="dazn16.it.1">
+    <title>Cactus Bowl: Minnesota vs. UCF</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227150000 +0000" channel="dazn16.it.1">
+    <title>Next: Gravelines-Dunkerque - Pau-Lacq-Orthez (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="dazn16.it.1">
+    <title>Gravelines-Dunkerque - Pau-Lacq-Orthez</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn16.it.1">
+    <title>Yuasa Battery Grottazzolina - Gruppo Fisiomed Alema Energy Macerata</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261228012000 +0000" channel="dazn16.it.1">
+    <title>Next: Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary) (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn16.it.1">
+    <title>Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary)</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn16.it.2">
+    <title>Hartlepool vs. Boston</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227003000 +0000" channel="dazn16.it.2">
+    <title>Next: Cactus Bowl: Minnesota vs. UCF (Sun 27 Dec, 01:30)</title>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="dazn16.it.2">
+    <title>Cactus Bowl: Minnesota vs. UCF</title>
+    <desc>NCAA Football</desc>
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227150000 +0000" channel="dazn16.it.2">
+    <title>Next: Gravelines-Dunkerque - Pau-Lacq-Orthez (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="dazn16.it.2">
+    <title>Gravelines-Dunkerque - Pau-Lacq-Orthez</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="dazn16.it.2">
+    <title>Yuasa Battery Grottazzolina - Gruppo Fisiomed Alema Energy Macerata</title>
+    <desc>Serie A2 Credem Banca</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261228012000 +0000" channel="dazn16.it.2">
+    <title>Next: Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary) (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn16.it.2">
+    <title>Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary)</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn17.it">
+    <title>Scunthorpe - Altrincham</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227010000 +0000" channel="dazn17.it">
+    <title>Next: Commanders @ Vikings (Sun 27 Dec, 02:00)</title>
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227040000 +0000" channel="dazn17.it">
+    <title>Commanders @ Vikings</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227150000 +0000" channel="dazn17.it">
+    <title>Next: Bristol Flyers - Sheffield Sharks (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170500 +0000" channel="dazn17.it">
+    <title>Bristol Flyers - Sheffield Sharks</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227170500 +0000" stop="20261227200500 +0000" channel="dazn17.it">
+    <title>Racing 92 - Stade Français Paris</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261228012000 +0000" channel="dazn17.it">
+    <title>Next: Jaguars @ Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn17.it">
+    <title>Jaguars @ Cowboys</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn17.it.1">
+    <title>Scunthorpe - Altrincham</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227010000 +0000" channel="dazn17.it.1">
+    <title>Next: Commanders @ Vikings (Sun 27 Dec, 02:00)</title>
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227040000 +0000" channel="dazn17.it.1">
+    <title>Commanders @ Vikings</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227150000 +0000" channel="dazn17.it.1">
+    <title>Next: Bristol Flyers - Sheffield Sharks (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170500 +0000" channel="dazn17.it.1">
+    <title>Bristol Flyers - Sheffield Sharks</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227170500 +0000" stop="20261227200500 +0000" channel="dazn17.it.1">
+    <title>Racing 92 - Stade Français Paris</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261228012000 +0000" channel="dazn17.it.1">
+    <title>Next: Jaguars @ Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn17.it.1">
+    <title>Jaguars @ Cowboys</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn17.it.2">
+    <title>Scunthorpe - Altrincham</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227010000 +0000" channel="dazn17.it.2">
+    <title>Next: Commanders @ Vikings (Sun 27 Dec, 02:00)</title>
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227040000 +0000" channel="dazn17.it.2">
+    <title>Commanders @ Vikings</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227150000 +0000" channel="dazn17.it.2">
+    <title>Next: Bristol Flyers - Sheffield Sharks (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170500 +0000" channel="dazn17.it.2">
+    <title>Bristol Flyers - Sheffield Sharks</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261227170500 +0000" stop="20261227200500 +0000" channel="dazn17.it.2">
+    <title>Racing 92 - Stade Français Paris</title>
+    <desc>Top 14</desc>
+  </programme>
+  <programme start="20261227200500 +0000" stop="20261228012000 +0000" channel="dazn17.it.2">
+    <title>Next: Jaguars @ Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn17.it.2">
+    <title>Jaguars @ Cowboys</title>
+    <desc>NFL Game Pass</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn18.it">
+    <title>Yeovil - Sutton</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227150000 +0000" channel="dazn18.it">
+    <title>Next: Boulazac vs. Nanterre 92 (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227173000 +0000" channel="dazn18.it">
+    <title>Boulazac vs. Nanterre 92</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn18.it">
+    <title>Gent - Anversa</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261228012000 +0000" channel="dazn18.it">
+    <title>Next: Jacksonville Jaguars @ Dallas Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn18.it">
+    <title>Jacksonville Jaguars @ Dallas Cowboys</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn18.it.1">
+    <title>Yeovil - Sutton</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227150000 +0000" channel="dazn18.it.1">
+    <title>Next: Boulazac vs. Nanterre 92 (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227173000 +0000" channel="dazn18.it.1">
+    <title>Boulazac vs. Nanterre 92</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn18.it.1">
+    <title>Gent - Anversa</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261228012000 +0000" channel="dazn18.it.1">
+    <title>Next: Jacksonville Jaguars @ Dallas Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn18.it.1">
+    <title>Jacksonville Jaguars @ Dallas Cowboys</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn18.it.2">
+    <title>Yeovil - Sutton</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227150000 +0000" channel="dazn18.it.2">
+    <title>Next: Boulazac vs. Nanterre 92 (Sun 27 Dec, 16:00)</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227173000 +0000" channel="dazn18.it.2">
+    <title>Boulazac vs. Nanterre 92</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn18.it.2">
+    <title>Gent - Anversa</title>
+    <desc>Jupiler Pro League</desc>
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261228012000 +0000" channel="dazn18.it.2">
+    <title>Next: Jacksonville Jaguars @ Dallas Cowboys (Mon 28 Dec, 02:20)</title>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228042000 +0000" channel="dazn18.it.2">
+    <title>Jacksonville Jaguars @ Dallas Cowboys</title>
+    <desc>NFL</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn19.it">
+    <title>Southend - Hornchurch</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn19.it">
+    <title>Next: CB San Pablo Burgos - Zaragoza (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn19.it">
+    <title>CB San Pablo Burgos - Zaragoza</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn19.it">
+    <title>Le Mans - Cholet</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn19.it.1">
+    <title>Southend - Hornchurch</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn19.it.1">
+    <title>Next: CB San Pablo Burgos - Zaragoza (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn19.it.1">
+    <title>CB San Pablo Burgos - Zaragoza</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn19.it.1">
+    <title>Le Mans - Cholet</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226173000 +0000" channel="dazn19.it.2">
+    <title>Southend - Hornchurch</title>
+    <desc>Enterprise National League</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn19.it.2">
+    <title>Next: CB San Pablo Burgos - Zaragoza (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn19.it.2">
+    <title>CB San Pablo Burgos - Zaragoza</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn19.it.2">
+    <title>Le Mans - Cholet</title>
+    <desc>Betclic ELITE</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn20.it">
+    <title>Beşiktaş - Manisa BB</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn20.it">
+    <title>Next: Coruña - Malaga (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn20.it">
+    <title>Coruña - Malaga</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn20.it">
+    <title>Cheshire Phoenix - Manchester Basketball</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn20.it.1">
+    <title>Beşiktaş - Manisa BB</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn20.it.1">
+    <title>Next: Coruña - Malaga (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn20.it.1">
+    <title>Coruña - Malaga</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn20.it.1">
+    <title>Cheshire Phoenix - Manchester Basketball</title>
+    <desc>Super League Basketball</desc>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dazn20.it.2">
+    <title>Beşiktaş - Manisa BB</title>
+    <desc>Türkiye BSL</desc>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261227153000 +0000" channel="dazn20.it.2">
+    <title>Next: Coruña - Malaga (Sun 27 Dec, 16:30)</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227173000 +0000" channel="dazn20.it.2">
+    <title>Coruña - Malaga</title>
+    <desc>Liga Endesa</desc>
+  </programme>
+  <programme start="20261227173000 +0000" stop="20261227203000 +0000" channel="dazn20.it.2">
+    <title>Cheshire Phoenix - Manchester Basketball</title>
+    <desc>Super League Basketball</desc>
+  </programme>
   <programme start="20261226033000 +0000" stop="20261226063000 +0000" channel="skysport1.it">
     <title lang="it">Golden State Warriors - Denver Nuggets</title>
     <desc lang="it">Dal Chase Center di San Francisco, Stati Uniti.</desc>
@@ -17307,26 +18819,6 @@
     <episode-num system="onscreen">S2026 E28</episode-num>
     <premiere />
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="skysport24.it">
-    <title lang="it">News Line</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="skysport24.it">
-    <title lang="it">News Line</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="skysport24.it">
-    <title lang="it">News Line</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="skysport24.it">
-    <title lang="it">News Line</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="skysport24.it">
     <title lang="it">News Line</title>
     <category lang="it">Sport</category>
@@ -18086,14 +19578,6 @@
     <title lang="it">News Line</title>
     <category lang="it">Sport</category>
     <category>Sports</category>
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="skysportcalcio.it">
-    <title lang="it">Paris - Inter</title>
-    <desc lang="it">Nerazzurri per la seconda Champions, dopo quella vinta nel 2010 (2-0 sul Bayern). Francesi per la prima, dopo il ko in finale contro il Bayern nel 2020 (0-1). TC: Caressa-Bergomi.</desc>
-    <date>2025</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Calcio</category>
-    <episode-num system="onscreen">S2024 E177</episode-num>
   </programme>
   <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="skysportcalcio.it">
     <title lang="it">Giampiero Boniperti: L'unica cosa che conta</title>
@@ -19318,14 +20802,6 @@
     <category lang="it">Altri</category>
     <episode-num system="onscreen">S2026 E35</episode-num>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="skysportcalcio.it.1">
-    <title lang="it">Paris - Inter</title>
-    <desc lang="it">Nerazzurri per la seconda Champions, dopo quella vinta nel 2010 (2-0 sul Bayern). Francesi per la prima, dopo il ko in finale contro il Bayern nel 2020 (0-1). TC: Caressa-Bergomi.</desc>
-    <date>2025</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Calcio</category>
-    <episode-num system="onscreen">S2024 E177</episode-num>
-  </programme>
   <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="skysportcalcio.it.1">
     <title lang="it">Giampiero Boniperti: L'unica cosa che conta</title>
     <desc lang="it">... che conta. - Calciatore, capitano, presidente: la storia di una leggenda della Juventus attraverso le voci dei figli e dei campioni piu' amati, tra immagini inedite e un'eredita' senza tempo.</desc>
@@ -20549,14 +22025,6 @@
     <category lang="it">Altri</category>
     <episode-num system="onscreen">S2026 E35</episode-num>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="skysportcalcio.it.2">
-    <title lang="it">Paris - Inter</title>
-    <desc lang="it">Nerazzurri per la seconda Champions, dopo quella vinta nel 2010 (2-0 sul Bayern). Francesi per la prima, dopo il ko in finale contro il Bayern nel 2020 (0-1). TC: Caressa-Bergomi.</desc>
-    <date>2025</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Calcio</category>
-    <episode-num system="onscreen">S2024 E177</episode-num>
-  </programme>
   <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="skysportcalcio.it.2">
     <title lang="it">Giampiero Boniperti: L'unica cosa che conta</title>
     <desc lang="it">... che conta. - Calciatore, capitano, presidente: la storia di una leggenda della Juventus attraverso le voci dei figli e dei campioni piu' amati, tra immagini inedite e un'eredita' senza tempo.</desc>
@@ -21779,13 +23247,6 @@
     <category lang="it">Sports</category>
     <category lang="it">Altri</category>
     <episode-num system="onscreen">S2026 E35</episode-num>
-  </programme>
-  <programme start="20261226030500 +0000" stop="20261226050000 +0000" channel="skysportarena.it">
-    <title lang="it">Rome Half Marathon</title>
-    <desc lang="it">Segui il meglio delle gare di atletica.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Atletica</category>
   </programme>
   <programme start="20261226050000 +0000" stop="20261226065500 +0000" channel="skysportarena.it">
     <title lang="it">Preliminari Napoli: 3a Giornata</title>
@@ -23295,18 +24756,6 @@
     <category lang="it">Calcio</category>
     <episode-num system="onscreen">S2026 E183</episode-num>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="skysportfootball.it">
-    <title lang="it">Season Review 2026 Motori Wec Highlights</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-    <episode-num system="onscreen">S2026 E2</episode-num>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="skysportfootball.it">
-    <title lang="it">Season Review 2026 Motori Wec Highlights</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-    <episode-num system="onscreen">S2026 E2</episode-num>
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226065500 +0000" channel="skysportfootball.it">
     <title lang="it">Wimbledon Official Film 2026</title>
     <category lang="it">Sport</category>
@@ -23782,18 +25231,6 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E3</episode-num>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="skysportmax.it">
-    <title lang="it">Season Review 2026 Motori Wec Highlights</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-    <episode-num system="onscreen">S2026 E2</episode-num>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="skysportmax.it">
-    <title lang="it">Season Review 2026 Motori Wec Highlights</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-    <episode-num system="onscreen">S2026 E2</episode-num>
-  </programme>
   <programme start="20261226060000 +0000" stop="20261226065500 +0000" channel="skysportmax.it">
     <title lang="it">Wimbledon Official Film 2026</title>
     <category lang="it">Sport</category>
@@ -24268,14 +25705,6 @@
     <category lang="it">Sport</category>
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E3</episode-num>
-  </programme>
-  <programme start="20261226021500 +0000" stop="20261226050000 +0000" channel="skysportaction.it">
-    <title lang="it">Nedbank Golf Challenge: Giorno 4</title>
-    <desc lang="it">... World Tour. - Dal Gary Player Country Club in Sudafrica.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Golf</category>
-    <episode-num system="onscreen">S2026 E12</episode-num>
   </programme>
   <programme start="20261226050000 +0000" stop="20261226080000 +0000" channel="skysportaction.it">
     <title lang="it">AfrAsia Bank Mauritius Open: Giorno 4</title>
@@ -24929,15 +26358,6 @@
     <category lang="it">Sports</category>
     <category lang="it">Golf</category>
     <episode-num system="onscreen">S2026 E120</episode-num>
-  </programme>
-  <programme start="20261226021500 +0000" stop="20261226050000 +0000" channel="skysportcollection.it">
-    <title lang="it">Sinner - Fritz</title>
-    <sub-title lang="it">Uomini, Finale: Sinner - Fritz</sub-title>
-    <desc lang="it">Jannik Sinner gioca la sua seconda finale in uno Slam sfidando l'americano Taylor Fritz per il titolo degli US Open. Tc: Pero-Pescosolido.</desc>
-    <date>2024</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Tennis</category>
-    <episode-num system="onscreen">S2024 E24</episode-num>
   </programme>
   <programme start="20261226050000 +0000" stop="20261226084500 +0000" channel="skysportcollection.it">
     <title lang="it">Sinner - Berrettini</title>
@@ -25790,15 +27210,6 @@
     <category lang="it">Tennis</category>
     <episode-num system="onscreen">S2019 E1</episode-num>
   </programme>
-  <programme start="20261226021500 +0000" stop="20261226050000 +0000" channel="skysportcollection.it.1">
-    <title lang="it">Sinner - Fritz</title>
-    <sub-title lang="it">Uomini, Finale: Sinner - Fritz</sub-title>
-    <desc lang="it">Jannik Sinner gioca la sua seconda finale in uno Slam sfidando l'americano Taylor Fritz per il titolo degli US Open. Tc: Pero-Pescosolido.</desc>
-    <date>2024</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Tennis</category>
-    <episode-num system="onscreen">S2024 E24</episode-num>
-  </programme>
   <programme start="20261226050000 +0000" stop="20261226084500 +0000" channel="skysportcollection.it.1">
     <title lang="it">Sinner - Berrettini</title>
     <desc lang="it">Jannik Sinner, n.1 del mondo, e Matteo Berrettini, finalista a Wimbledon nel 2021, si affrontano in un derby azzurro nel secondo turno sul campo Centrale (Tc: Ferrero-Rossi).</desc>
@@ -26650,15 +28061,6 @@
     <category lang="it">Tennis</category>
     <episode-num system="onscreen">S2019 E1</episode-num>
   </programme>
-  <programme start="20261226021500 +0000" stop="20261226050000 +0000" channel="skysportcollection.it.2">
-    <title lang="it">Sinner - Fritz</title>
-    <sub-title lang="it">Uomini, Finale: Sinner - Fritz</sub-title>
-    <desc lang="it">Jannik Sinner gioca la sua seconda finale in uno Slam sfidando l'americano Taylor Fritz per il titolo degli US Open. Tc: Pero-Pescosolido.</desc>
-    <date>2024</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Tennis</category>
-    <episode-num system="onscreen">S2024 E24</episode-num>
-  </programme>
   <programme start="20261226050000 +0000" stop="20261226084500 +0000" channel="skysportcollection.it.2">
     <title lang="it">Sinner - Berrettini</title>
     <desc lang="it">Jannik Sinner, n.1 del mondo, e Matteo Berrettini, finalista a Wimbledon nel 2021, si affrontano in un derby azzurro nel secondo turno sul campo Centrale (Tc: Ferrero-Rossi).</desc>
@@ -27509,22 +28911,6 @@
     <category lang="it">Sports</category>
     <category lang="it">Tennis</category>
     <episode-num system="onscreen">S2019 E1</episode-num>
-  </programme>
-  <programme start="20261226035500 +0000" stop="20261226050000 +0000" channel="skysportf1.it">
-    <title lang="it">GP San Paolo: Gara</title>
-    <desc lang="it">Gara numero 20 della stagione: Kimi Antonelli dopo il titoli piloti puo' conquistare anche il mondiale costruttori con la Mercedes. Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Motori</category>
-    <episode-num system="onscreen">S2026 E105</episode-num>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226055500 +0000" channel="skysportf1.it">
-    <title lang="it">GP Italia: Gara</title>
-    <desc lang="it">A Monza la gara piu' veloce dell'anno: grande attesa per i padroni di casa, le due Ferrari e il leader del mondiale Antonelli. Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Motori</category>
-    <episode-num system="onscreen">S2026 E75</episode-num>
   </programme>
   <programme start="20261226055500 +0000" stop="20261226062500 +0000" channel="skysportf1.it">
     <title lang="it">Kasa</title>
@@ -29294,21 +30680,6 @@
     <category lang="it">Motori</category>
     <episode-num system="onscreen">S2026 E40</episode-num>
   </programme>
-  <programme start="20261226034500 +0000" stop="20261226041000 +0000" channel="skysportmotogp.it">
-    <title lang="it">Un anno di MotoGP</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261226041000 +0000" stop="20261226050000 +0000" channel="skysportmotogp.it">
-    <title lang="it">Marquez 10</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226052500 +0000" channel="skysportmotogp.it">
-    <title lang="it">Road To Dakar 2026</title>
-    <category lang="it">Sport</category>
-    <category>Sports</category>
-  </programme>
   <programme start="20261226052500 +0000" stop="20261226063000 +0000" channel="skysportmotogp.it">
     <title lang="it">Un Anno Di Moto2 &amp; Moto3 2026</title>
     <category lang="it">Sport</category>
@@ -30692,22 +32063,6 @@
     <category>Basket</category>
     <icon src="https://iptv-epg.org/images/5P1LanSOMXPPPcZiMac5_7C0_j6F3FImmmkJUsnEuI4ZWmcIKwuEHeirMMlpyHTBR-FCyZyjU3nu9INUdZG7dfXarqPqH0fF1y8ErTL1Z4Lako6HlVq9AKqntTsOKHNYH_N7jtmM9Hc7G_c8nbOtiZjeRjHASoN5AEJhemaGwMkk5TfyIqCmP2fCXajWBKliDsndPcAcf7_quX6slU5g1AwQPnoo" />
   </programme>
-  <programme start="20261226022000 +0000" stop="20261226050000 +0000" channel="skysportmix.it">
-    <title lang="it">Dunshanbe 3a Giornata</title>
-    <desc lang="it">... Giornata 20/12/2026 World Judo Masters. - World Judo Masters.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Altri</category>
-    <episode-num system="onscreen">S2026 E3</episode-num>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226055500 +0000" channel="skysportmix.it">
-    <title lang="it">Season Review 2026</title>
-    <desc lang="it">... Championship. - Segui le gare del World Rally Championship.</desc>
-    <date>2026</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Motori</category>
-    <episode-num system="onscreen">S2026 E68</episode-num>
-  </programme>
   <programme start="20261226055500 +0000" stop="20261226062000 +0000" channel="skysportmix.it">
     <title lang="it">Walter Zenga</title>
     <desc lang="it">Reload.</desc>
@@ -31728,39 +33083,6 @@
     <category lang="it">Sports</category>
     <category lang="it">Rugby</category>
     <episode-num system="onscreen">S2026 E14</episode-num>
-  </programme>
-  <programme start="20261226034500 +0000" stop="20261226044000 +0000" channel="skysportlegend.it">
-    <title lang="it">Pete Sampras</title>
-    <desc lang="it">Pete Sampras ha vinto 14 Major, la meta' a Wimbledon, dove e' stato padrone assoluto vincendo il torneo 7 volte in 8 anni.</desc>
-    <credits>Cathy Jones
-          <actor>John McEnroe</actor>
-      <actor>Andre Agassi</actor>
-      <actor>Boris Becker</actor>
-      <actor>Billie Jean King</actor>
-      <actor>Martina Navratilova</actor>
-      <producer>Cathy Jones</producer>
-    </credits>
-    <date>2018</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Tennis</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-  </programme>
-  <programme start="20261226044000 +0000" stop="20261226050500 +0000" channel="skysportlegend.it">
-    <title lang="it">Rossi, il sogno continua</title>
-    <desc lang="it">Ivan Nesta intervista Valentino Rossi alla vigilia della tappa di Misano del GTWC.</desc>
-    <date>2025</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Motori</category>
-    <episode-num system="onscreen">E25</episode-num>
-  </programme>
-  <programme start="20261226050500 +0000" stop="20261226060500 +0000" channel="skysportlegend.it">
-    <title lang="it">Il processo di Biscardi del 27 Febbraio 1995</title>
-    <sub-title lang="it">Il Processo del 27 Febbraio 1995</sub-title>
-    <desc lang="it">... processo di Biscardi. - In questa puntata del celebre programma di Aldo Biscardi, Maurizio Mosca, Vittorio Sgarbi e Pasquale Squitieri diedero vita ad uno dei momenti 'legend' piu' divertenti di sempre in tv...</desc>
-    <date>2025</date>
-    <category lang="it">Sports</category>
-    <category lang="it">Calcio</category>
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme start="20261226060500 +0000" stop="20261226073500 +0000" channel="skysportlegend.it">
     <title lang="it">Ago</title>
@@ -33301,7 +34623,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E178</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261229174500 +0000" channel="skysport254.it">
+  <programme start="20261226180000 +0000" stop="20261229174500 +0000" channel="skysport254.it">
     <title>Next: Fenerbahce - Panathinaikos (Tue 29 Dec, 18:45)</title>
   </programme>
   <programme stop="20261229213000 +0000" start="20261229174500 +0000" channel="skysport254.it">
@@ -33326,7 +34648,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E179</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261229174500 +0000" channel="skysport254.it.1">
+  <programme start="20261226180000 +0000" stop="20261229174500 +0000" channel="skysport254.it.1">
     <title>Next: Fenerbahce - Panathinaikos (Tue 29 Dec, 18:45)</title>
   </programme>
   <programme stop="20261229213000 +0000" start="20261229174500 +0000" channel="skysport254.it.1">
@@ -33351,7 +34673,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E179</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261229174500 +0000" channel="skysport254.it.2">
+  <programme start="20261226180000 +0000" stop="20261229174500 +0000" channel="skysport254.it.2">
     <title>Next: Fenerbahce - Panathinaikos (Tue 29 Dec, 18:45)</title>
   </programme>
   <programme stop="20261229213000 +0000" start="20261229174500 +0000" channel="skysport254.it.2">
@@ -33376,7 +34698,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E179</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230190000 +0000" channel="skysport255.it">
+  <programme start="20261226180000 +0000" stop="20261230190000 +0000" channel="skysport255.it">
     <title>Next: Crystal P. - Bournemouth (Wed 30 Dec, 20:00)</title>
   </programme>
   <programme stop="20261230230000 +0000" start="20261230190000 +0000" channel="skysport255.it">
@@ -33389,7 +34711,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E180</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230190000 +0000" channel="skysport255.it.1">
+  <programme start="20261226180000 +0000" stop="20261230190000 +0000" channel="skysport255.it.1">
     <title>Next: Crystal P. - Bournemouth (Wed 30 Dec, 20:00)</title>
   </programme>
   <programme stop="20261230230000 +0000" start="20261230190000 +0000" channel="skysport255.it.1">
@@ -33402,7 +34724,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E180</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230190000 +0000" channel="skysport255.it.2">
+  <programme start="20261226180000 +0000" stop="20261230190000 +0000" channel="skysport255.it.2">
     <title>Next: Crystal P. - Bournemouth (Wed 30 Dec, 20:00)</title>
   </programme>
   <programme stop="20261230230000 +0000" start="20261230190000 +0000" channel="skysport255.it.2">
@@ -33415,7 +34737,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E180</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230200000 +0000" channel="skysport256.it">
+  <programme start="20261226180000 +0000" stop="20261230200000 +0000" channel="skysport256.it">
     <title>Next: Ipswich - Chelsea (Wed 30 Dec, 21:00)</title>
   </programme>
   <programme stop="20261230233000 +0000" start="20261230200000 +0000" channel="skysport256.it">
@@ -33428,7 +34750,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E182</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230200000 +0000" channel="skysport256.it.1">
+  <programme start="20261226180000 +0000" stop="20261230200000 +0000" channel="skysport256.it.1">
     <title>Next: Ipswich - Chelsea (Wed 30 Dec, 21:00)</title>
   </programme>
   <programme stop="20261230233000 +0000" start="20261230200000 +0000" channel="skysport256.it.1">
@@ -33441,7 +34763,7 @@
     <category>Sports</category>
     <episode-num system="onscreen">S2026 E182</episode-num>
   </programme>
-  <programme start="20261226160000 +0000" stop="20261230200000 +0000" channel="skysport256.it.2">
+  <programme start="20261226180000 +0000" stop="20261230200000 +0000" channel="skysport256.it.2">
     <title>Next: Ipswich - Chelsea (Wed 30 Dec, 21:00)</title>
   </programme>
   <programme stop="20261230233000 +0000" start="20261230200000 +0000" channel="skysport256.it.2">
