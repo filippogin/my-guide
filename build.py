@@ -149,18 +149,16 @@ def build(cfg, out):
         if w.get("matches_only"):
             fill_gaps(programmes, now, latest, tz)
         icon = w.get("logo") or next((x.get("src") for x in channel.findall("icon")), None)
-        main_id = w.get("tvg_id") or channel.get("id")
-        # Some players compare ids exactly, so offer the lowercase spelling as well.
-        for out_id in dict.fromkeys([main_id, main_id.lower()]):
-            if out_id in used:
-                continue
-            used.add(out_id)
-            entries.append((out_id, programmes))
-            c = ET.SubElement(tv, "channel", id=out_id)
-            for n in dict.fromkeys([w["name"], *w.get("aliases", [])]):
-                ET.SubElement(c, "display-name").text = n
-            if icon:
-                ET.SubElement(c, "icon", src=icon)
+        out_id = w.get("tvg_id") or channel.get("id")
+        if out_id in used:
+            continue
+        used.add(out_id)
+        entries.append((out_id, programmes))
+        c = ET.SubElement(tv, "channel", id=out_id)
+        for n in dict.fromkeys([w["name"], *w.get("aliases", [])]):
+            ET.SubElement(c, "display-name").text = n
+        if icon:
+            ET.SubElement(c, "icon", src=icon)
     for out_id, programmes in entries:
         for start in sorted(programmes):
             p = copy.deepcopy(programmes[start])
