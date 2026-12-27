@@ -30,6 +30,14 @@
     {
       "country": "ZA",
       "url": "https://iptv-epg.org/files/epg-za.xml.gz"
+    },
+    {
+      "country": "DE",
+      "url": "https://iptv-epg.org/files/epg-de.xml.gz"
+    },
+    {
+      "country": "DE",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"
     }
   ],
   "numbered": {
@@ -45,7 +53,8 @@
     "UK",
     "QA",
     "SG",
-    "ZA"
+    "ZA",
+    "DE"
   ],
   "channels": [
     {
@@ -1571,7 +1580,8 @@
         "UK ▎LFC FHD ◉ rec",
         "UK ▎LFC FHD",
         "UK ▎LFC HD",
-        "UK ▎LFC TV SD"
+        "UK ▎LFC TV SD",
+        "DE ▎DAZN LFC TV HD"
       ]
     },
     {
@@ -2084,6 +2094,432 @@
       ],
       "exact_names": [
         "UK ▎SUPERSPORT GRANDSTAND HD"
+      ]
+    },
+    {
+      "name": "DAZN 1",
+      "country": "DE",
+      "tvg_id": "dazn1.de",
+      "source_ids": [
+        "DAZN1.de",
+        "DAZN.1.de"
+      ],
+      "subtitle_in_title": true,
+      "exact_names": [
+        "DE ▎DAZN 1 HD",
+        "DE ▎DAZN 1 HD 4ᴋ",
+        "DE ▎DAZN 1 HD 4к",
+        "DE ▎DAZN 1 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "DAZN 2",
+      "country": "DE",
+      "tvg_id": "dazn2.de",
+      "source_ids": [
+        "DAZN2.de",
+        "DAZN.2.de"
+      ],
+      "subtitle_in_title": true,
+      "exact_names": [
+        "DE ▎DAZN 2 HD",
+        "DE ▎DAZN 2 HD 4ᴋ",
+        "DE ▎DAZN 2 HD 4к",
+        "DE ▎DAZN 2 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT NEWS",
+      "country": "DE",
+      "tvg_id": "skysportnews.de",
+      "source_ids": [
+        "SkySportNews.de",
+        "Sky.Sport.News.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT NEWS HD",
+        "DE ▎SKY SPORT NEWS HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT NEWS HD 4к ◉ rec",
+        "DE ▎SKY SPORT NEWS HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT F1",
+      "country": "DE",
+      "tvg_id": "skysportf1.de",
+      "source_ids": [
+        "SkySportF1.de",
+        "Sky.Sport.F1.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT F1 HD",
+        "DE ▎SKY SPORT F1 HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT F1 HD 4к ◉ rec",
+        "DE ▎SKY SPORT F1 HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT TOP EVENT",
+      "country": "DE",
+      "tvg_id": "skysporttopevent.de",
+      "source_ids": [
+        "SkySportTopEvent.de",
+        "Sky.Sport.Top.Event.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT TOP EVENT HD",
+        "DE ▎SKY SPORT TOP EVENT HD 4ᴋ",
+        "DE ▎SKY SPORT TOP EVENT HD 4к",
+        "DE ▎SKY SPORT TOP EVENT HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT PREMIER LEAGUE",
+      "country": "DE",
+      "tvg_id": "skysportpremierleague.de",
+      "source_ids": [
+        "SkySportPremierLeague.de",
+        "Sky.Sport.Premier.League.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT PREMIER LEAGUE HD",
+        "DE ▎SKY SPORT PREMIER LEAGUE HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT PREMIER LEAGUE HD 4к ◉ rec",
+        "DE ▎SKY SPORT PREMIER LEAGUE HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT MIX",
+      "country": "DE",
+      "tvg_id": "skysportmix.de",
+      "source_ids": [
+        "SkySportMix.de",
+        "Sky.Sport.Mix.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT MIX HD",
+        "DE ▎SKY SPORT MIX HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT MIX HD 4к ◉ rec",
+        "DE ▎SKY SPORT MIX HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT GOLF",
+      "country": "DE",
+      "tvg_id": "skysportgolf.de",
+      "source_ids": [
+        "SkySportGolf.de",
+        "Sky.Sport.Golf.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT GOLF HD",
+        "DE ▎SKY SPORT GOLF HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT GOLF HD 4к ◉ rec",
+        "DE ▎SKY SPORT GOLF HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT TENNIS",
+      "country": "DE",
+      "tvg_id": "skysporttennis.de",
+      "source_ids": [
+        "SkySportTennis.de",
+        "Sky.Sport.Tennis.de"
+      ],
+      "exact_names": [
+        "DE ▎SKY SPORT TENNIS HD",
+        "DE ▎SKY SPORT TENNIS HD 4ᴋ ◉ rec",
+        "DE ▎SKY SPORT TENNIS HD 4к ◉ rec",
+        "DE ▎SKY SPORT TENNIS HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SKY SPORT 1",
+      "country": "DE",
+      "tvg_id": "skysport1.de",
+      "source_ids": [
+        "SkySport1.de",
+        "Sky.Sport.1.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 1 HD",
+        "DE ▎SKY SPORT 1 HD 4ᴋ",
+        "DE ▎SKY SPORT 1 HD 4к",
+        "DE ▎SKY SPORT 1 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 2",
+      "country": "DE",
+      "tvg_id": "skysport2.de",
+      "source_ids": [
+        "SkySport2.de",
+        "Sky.Sport.2.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 2 HD",
+        "DE ▎SKY SPORT 2 HD 4ᴋ",
+        "DE ▎SKY SPORT 2 HD 4к",
+        "DE ▎SKY SPORT 2 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 3",
+      "country": "DE",
+      "tvg_id": "skysport3.de",
+      "source_ids": [
+        "SkySport3.de",
+        "Sky.Sport.3.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 3 HD",
+        "DE ▎SKY SPORT 3 HD 4ᴋ",
+        "DE ▎SKY SPORT 3 HD 4к",
+        "DE ▎SKY SPORT 3 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 4",
+      "country": "DE",
+      "tvg_id": "skysport4.de",
+      "source_ids": [
+        "SkySport4.de",
+        "Sky.Sport.4.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 4 HD",
+        "DE ▎SKY SPORT 4 HD 4ᴋ",
+        "DE ▎SKY SPORT 4 HD 4к",
+        "DE ▎SKY SPORT 4 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 5",
+      "country": "DE",
+      "tvg_id": "skysport5.de",
+      "source_ids": [
+        "SkySport5.de",
+        "Sky.Sport.5.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 5 HD",
+        "DE ▎SKY SPORT 5 HD 4ᴋ",
+        "DE ▎SKY SPORT 5 HD 4к",
+        "DE ▎SKY SPORT 5 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 6",
+      "country": "DE",
+      "tvg_id": "skysport6.de",
+      "source_ids": [
+        "SkySport6.de",
+        "Sky.Sport.6.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 6 HD",
+        "DE ▎SKY SPORT 6 HD 4ᴋ",
+        "DE ▎SKY SPORT 6 HD 4к",
+        "DE ▎SKY SPORT 6 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 7",
+      "country": "DE",
+      "tvg_id": "skysport7.de",
+      "source_ids": [
+        "SkySport7.de",
+        "Sky.Sport.7.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 7 HD",
+        "DE ▎SKY SPORT 7 HD 4ᴋ",
+        "DE ▎SKY SPORT 7 HD 4к",
+        "DE ▎SKY SPORT 7 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 8",
+      "country": "DE",
+      "tvg_id": "skysport8.de",
+      "source_ids": [
+        "SkySport8.de",
+        "Sky.Sport.8.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 8 HD",
+        "DE ▎SKY SPORT 8 HD 4ᴋ",
+        "DE ▎SKY SPORT 8 HD 4к",
+        "DE ▎SKY SPORT 8 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 9",
+      "country": "DE",
+      "tvg_id": "skysport9.de",
+      "source_ids": [
+        "SkySport9.de",
+        "Sky.Sport.9.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 9 HD",
+        "DE ▎SKY SPORT 9 HD 4ᴋ",
+        "DE ▎SKY SPORT 9 HD 4к",
+        "DE ▎SKY SPORT 9 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SKY SPORT 10",
+      "country": "DE",
+      "tvg_id": "skysport10.de",
+      "source_ids": [
+        "SkySport10.de",
+        "Sky.Sport.10.de"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "DE ▎SKY SPORT 10 HD",
+        "DE ▎SKY SPORT 10 HD 4ᴋ",
+        "DE ▎SKY SPORT 10 HD 4к",
+        "DE ▎SKY SPORT 10 HD 4ĸ"
+      ]
+    },
+    {
+      "name": "SPORT DIGITAL FUSSBALL",
+      "country": "DE",
+      "tvg_id": "sportdigitalfussball.de",
+      "source_ids": [
+        "SPORTDIGITALFUSSBALL.de",
+        "sportdigital.Fussball.de"
+      ],
+      "exact_names": [
+        "DE ▎SPORT DIGITAL FUSSBALL HD"
+      ]
+    },
+    {
+      "name": "EUROSPORT 1",
+      "country": "DE",
+      "tvg_id": "eurosport1.de",
+      "source_ids": [
+        "Eurosport1.de",
+        "Eurosport.1.de"
+      ],
+      "exact_names": [
+        "DE ▎EUROSPORT 1 HD",
+        "DE ▎EUROSPORT 1 HD 4ᴋ ◉ rec",
+        "DE ▎EUROSPORT 1 HD 4к ◉ rec",
+        "DE ▎EUROSPORT 1 HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "EUROSPORT 2",
+      "country": "DE",
+      "tvg_id": "eurosport2.de",
+      "source_ids": [
+        "Eurosport2.de",
+        "Eurosport.2.de"
+      ],
+      "exact_names": [
+        "DE ▎EUROSPORT 2 HD",
+        "DE ▎EUROSPORT 2 HD 4ᴋ ◉ rec",
+        "DE ▎EUROSPORT 2 HD 4к ◉ rec",
+        "DE ▎EUROSPORT 2 HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SPORT1",
+      "country": "DE",
+      "tvg_id": "sport1.de",
+      "source_ids": [
+        "SPORT1.de"
+      ],
+      "exact_names": [
+        "DE ▎SPORT1 HD",
+        "DE ▎SPORT1 HD 4ᴋ ◉ rec",
+        "DE ▎SPORT1 HD 4к ◉ rec",
+        "DE ▎SPORT1 HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "SPORT1+",
+      "country": "DE",
+      "tvg_id": "sport1+.de",
+      "source_ids": [
+        "SPORT1+.de"
+      ],
+      "exact_names": [
+        "DE ▎SPORT1+ HD",
+        "DE ▎SPORT1+ HD 4ᴋ ◉ rec",
+        "DE ▎SPORT1+ HD 4к ◉ rec",
+        "DE ▎SPORT1+ HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "ESPORTS1",
+      "country": "DE",
+      "tvg_id": "esports1.de",
+      "source_ids": [
+        "eSPORTS1.de"
+      ],
+      "exact_names": [
+        "DE ▎ESPORTS1 HD",
+        "DE ▎ESPORTS1 HD 4ᴋ ◉ rec",
+        "DE ▎ESPORTS1 HD 4к ◉ rec",
+        "DE ▎ESPORTS1 HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "EDGE SPORT",
+      "country": "DE",
+      "tvg_id": "edgesport.de",
+      "source_ids": [
+        "EDGESport.de"
+      ],
+      "exact_names": [
+        "DE ▎EDGE SPORT HD",
+        "DE ▎EDGE SPORT HD 4ᴋ",
+        "DE ▎EDGE SPORT HD 4к",
+        "DE ▎EDGE SPORT HD 4ĸ"
+      ]
+    },
+    {
+      "name": "MOTORVISION",
+      "country": "DE",
+      "tvg_id": "motorvision.de",
+      "source_ids": [
+        "MOTORVISIONTV.de",
+        "motorvisionplus.de"
+      ],
+      "exact_names": [
+        "DE ▎MOTORVISON HD",
+        "DE ▎MOTORVISION HD",
+        "DE ▎MOTORVISION HD 4ᴋ ◉ rec",
+        "DE ▎MOTORVISION HD 4к ◉ rec",
+        "DE ▎MOTORVISION HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "AUTO MOTOR SPORT",
+      "country": "DE",
+      "tvg_id": "automotorsport.de",
+      "source_ids": [
+        "automotorundsport.de",
+        "Auto.Motor.Sport.de"
+      ],
+      "exact_names": [
+        "DE ▎AUTO MOTOR SPORT HD",
+        "DE ▎AUTO MOTOR SPORT CHANNEL HD 4ᴋ ◉ rec",
+        "DE ▎AUTO MOTOR SPORT CHANNEL HD 4к ◉ rec",
+        "DE ▎AUTO MOTOR SPORT CHANNEL HD 4ĸ ◉ rec"
       ]
     }
   ]
