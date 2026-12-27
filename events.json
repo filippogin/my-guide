@@ -1,5 +1,4 @@
 {
- "2026-12-25": [],
  "2026-12-26": [
   {
    "id": "1fvd5ddgagzge1joseiup9kf0z",
@@ -314,7 +313,7 @@
   {
    "id": "1dkle4ig3z6qi1402mi4v9vegw",
    "start": "2026-12-27T09:30:00Z",
-   "end": null,
+   "end": "2026-12-27T13:45:00Z",
    "title": "LaLiga Futures Gran Canaria: Giorno 1, Sessione 1",
    "info": "LALIGA FC FUTURES"
   },
@@ -984,6 +983,253 @@
    "end": null,
    "title": "New York Giants @ Detroit Lions",
    "info": "NFL"
+  }
+ ],
+ "2026-12-29": [
+  {
+   "id": "1kvylytwrw6vf1x2t3ad05ik54",
+   "start": "2026-12-29T03:00:00Z",
+   "end": null,
+   "title": "Cornell @ Washington",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "10x33ctjukv2e1i6a4v6fr6kfh",
+   "start": "2026-12-29T08:45:00Z",
+   "end": null,
+   "title": "Gosau: Slalom femminile, Manche 1",
+   "info": "Coppa del Mondo di Sci Alpino"
+  },
+  {
+   "id": "17jswcokx55tq1vecdw2598qjm",
+   "start": "2026-12-29T10:15:00Z",
+   "end": null,
+   "title": "Bormio: Super G maschile",
+   "info": "Coppa del Mondo di Sci Alpino"
+  },
+  {
+   "id": "of3cmbi8243r1hmpevhlacgwg",
+   "start": "2026-12-29T11:00:00Z",
+   "end": null,
+   "title": "LaLiga Futures Gran Canaria: Semifinali",
+   "info": "LALIGA FC FUTURES"
+  },
+  {
+   "id": "8fq5nijosbri1d2ju6frjuqwi",
+   "start": "2026-12-29T12:00:00Z",
+   "end": null,
+   "title": "Gosau: Slalom femminile, Manche 2",
+   "info": "Coppa del Mondo di Sci Alpino"
+  },
+  {
+   "id": "282h2vsqu03gd2rzum5hdn6pu",
+   "start": "2026-12-29T12:30:00Z",
+   "end": null,
+   "title": "World Darts Championship - Giorno 16, Sessione 1",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "647urxdlitng1dbupnvat8smn",
+   "start": "2026-12-29T17:00:00Z",
+   "end": null,
+   "title": "Virginia @ Clemson",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "a2q1q39lcqj71dkhasjt5cn7v",
+   "start": "2026-12-29T17:00:00Z",
+   "end": null,
+   "title": "Oktagon 100",
+   "info": "OKTAGON MMA"
+  },
+  {
+   "id": "kotzcwygxjaf1v8klxg0wq8ox",
+   "start": "2026-12-29T17:00:00Z",
+   "end": null,
+   "title": "Iowa @ Illinois",
+   "info": "NCAA Women's Basketball"
+  },
+  {
+   "id": "jhylpq1zawqu1e56cbfg7bkar",
+   "start": "2026-12-29T18:30:00Z",
+   "end": null,
+   "title": "LaLiga Futures Gran Canaria: Finali",
+   "info": "LALIGA FC FUTURES"
+  },
+  {
+   "id": "6evoi5eyjhx3bd1wyqv1mivlm",
+   "start": "2026-12-29T19:00:00Z",
+   "end": null,
+   "title": "World Darts Championship - Giorno 16, Sessione 2",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "16man1t47o9931g1861b9b44x2",
+   "start": "2026-12-29T19:00:00Z",
+   "end": null,
+   "title": "Birmingham Bowl: East Carolina vs. South Carolina",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "1xc3d5dbusm44vbjy42zc03kk0",
+   "start": "2026-12-29T19:00:00Z",
+   "end": null,
+   "title": "Forest Green - Solihull Moors",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "6978cotulucu0106xjdh9ml83a",
+   "start": "2026-12-29T19:30:00Z",
+   "end": null,
+   "title": "Caledonia Gladiators - Cheshire Phoenix",
+   "info": "Super League Basketball"
+  },
+  {
+   "id": "ycziqg83kmt301q4cvaxrxe8zp",
+   "start": "2026-12-29T19:30:00Z",
+   "end": null,
+   "title": "Newcastle Eagles - Surrey 89ers",
+   "info": "Super League Basketball"
+  },
+  {
+   "id": "1t9of8pwmrbo01f79vrkf9oicn",
+   "start": "2026-12-29T19:45:00Z",
+   "end": null,
+   "title": "Wealdstone - Eastleigh",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "nibhzyn4e34f0qnltgdfv7dns0",
+   "start": "2026-12-29T19:45:00Z",
+   "end": null,
+   "title": "Boston - Harrogate",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "ccwx4y3ap739zqcf4i91ln23",
+   "start": "2026-12-29T20:00:00Z",
+   "end": null,
+   "title": "Porto - CA Queluz",
+   "info": "Portuguese LPB "
+  },
+  {
+   "id": "1irw6t9l9wrty1hx37wr0pdsd1",
+   "start": "2026-12-29T20:00:00Z",
+   "end": null,
+   "title": "USC @ Wisconsin",
+   "info": "NCAA Women's Basketball"
+  },
+  {
+   "id": "pywhmjhejhu813kdlgbey6n2o",
+   "start": "2026-12-29T20:45:00Z",
+   "end": null,
+   "title": "Benfica - Sporting Lisbona",
+   "info": "Liga Portugal Betclic"
+  },
+  {
+   "id": "1p9ihfcbscuq11pknl92vpnxy1",
+   "start": "2026-12-29T21:00:00Z",
+   "end": null,
+   "title": "Póvoa - Esgueira",
+   "info": "Portuguese LPB "
+  },
+  {
+   "id": "1rmpdwqjl3t601b6yn6en77e0z",
+   "start": "2026-12-29T21:00:00Z",
+   "end": null,
+   "title": "Braga - Ovarense",
+   "info": "Portuguese LPB "
+  },
+  {
+   "id": "1amq1burs81o91tmu2nphicwn8",
+   "start": "2026-12-29T22:30:00Z",
+   "end": null,
+   "title": "Pop-Tart Bowl: Oklahoma State vs. Clemson",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "10g31vesx24b1thgba0o484yl",
+   "start": "2026-12-29T23:00:00Z",
+   "end": null,
+   "title": "Michigan State @ Michigan",
+   "info": "NCAA Women's Basketball"
+  },
+  {
+   "id": "17k39f3xkib1r1cdknwc8ghz8t",
+   "start": "2026-12-29T23:00:00Z",
+   "end": null,
+   "title": "LIU @ Florida",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1hy87tpuis0oj112mtfkzcqckb",
+   "start": "2026-12-29T23:00:00Z",
+   "end": null,
+   "title": "Syracuse @ Florida State",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "809qyi09uvvr1u7264vex4bji",
+   "start": "2026-12-29T23:00:00Z",
+   "end": null,
+   "title": "Delaware State @ Rutgers",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "9w6ewx0srkn21s8sd5tatz809",
+   "start": "2026-12-29T23:30:00Z",
+   "end": null,
+   "title": "Radford @ Maryland",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "199i2kb1ultuj1xolxenqqvwc1",
+   "start": "2026-12-30T01:00:00Z",
+   "end": null,
+   "title": "Penn @ Michigan State",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1i82erniwu3wl1dqjlcdraqvf1",
+   "start": "2026-12-30T01:00:00Z",
+   "end": null,
+   "title": "New Orleans @ Kansas",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1kmk2455e2qyv178thcjaiy4ku",
+   "start": "2026-12-30T01:00:00Z",
+   "end": null,
+   "title": "Alcorn State @ Vanderbilt",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "60sdqwiaelq114c6zez1zcy3b",
+   "start": "2026-12-30T01:00:00Z",
+   "end": null,
+   "title": "NC State @ Miami",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "xs5kp3l0iszwzh5cqvjcmiol",
+   "start": "2026-12-30T01:00:00Z",
+   "end": null,
+   "title": "Chicago State @ Northwestern",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "ltkgxc4ppw3n1th74ilauj5gk",
+   "start": "2026-12-30T01:30:00Z",
+   "end": null,
+   "title": "South Dakota @ Iowa",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "9bx5dr4arc9f17h7h4ot2qv19",
+   "start": "2026-12-30T02:00:00Z",
+   "end": null,
+   "title": "Alamo Bowl: Houston vs. Oregon",
+   "info": "NCAA Football"
   }
  ]
 }
