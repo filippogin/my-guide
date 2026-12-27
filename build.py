@@ -157,13 +157,10 @@ def refresh_events(cfg, path):
     os.replace(path + ".tmp", path)
 
 
-def numbered_events(cfg, path, now, tz):
+def numbered_events(cfg, path):
     """Return {number: {start: programme}}. Numbers follow start time, restart each morning and wrap."""
     numbers = {}
-    for day, events in load_events(path).items():
-        # Later days can still change, so only show the next one shortly before it starts.
-        if day_start(datetime.fromisoformat(day).date(), cfg, tz) - now > timedelta(hours=12):
-            continue
+    for events in load_events(path).values():
         for k, e in enumerate(events):
             start = iso(e["start"])
             stop = iso(e["end"]) if e.get("end") else start + timedelta(hours=3)
@@ -231,7 +228,7 @@ def build(cfg, out):
 
     if cfg.get("numbered"):
         try:
-            numbers = numbered_events(cfg["numbered"], cfg["state_path"], now, tz)
+            numbers = numbered_events(cfg["numbered"], cfg["state_path"])
         except (OSError, ValueError, KeyError) as e:
             print(f"WARNING: skipped the numbered events: {e!r}", file=sys.stderr)
             numbers = {}
