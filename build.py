@@ -18,13 +18,14 @@ from zoneinfo import ZoneInfo
 QUALITY = {"hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "h264", "1080p", "720p"}
 # Entries the sources use to pad a channel that has nothing on. They are left out of the guide.
 FILLER = re.compile(r"no (game|event) today|nessun evento|next game:|signing off|channel off air"
-                    r"|programmes coming soon|end of transmission|no info available|no scheduled events|this is (tnt sports \d|ultra hd)|welcome to .*box office", re.I)
+                    r"|programmes coming soon|end of transmission|no info available|no scheduled events|this is (tnt sports \d|ultra hd)|welcome to .*box office"
+                    r"|^sendepause|^es folgt|momentan kein programm|^programminformation$", re.I)
 
 
 def norm(name):
     """'IT: Rai 1 FHD' and 'Rai1' both become 'rai1'. Keeps '+', so timeshift channels stay apart."""
     text = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
-    text = re.sub(r"^\s*[\[(|]?(it|ita|uk|gb|eng)\s*[\])|:-]+\s*", "", text)
+    text = re.sub(r"^\s*[\[(|]?(it|ita|uk|gb|eng|de|ger)\s*[\])|:-]+\s*", "", text)
     words = re.findall(r"[a-z0-9+]+", text)
     return "".join(w for w in words if w not in QUALITY) or "".join(words)
 
@@ -76,6 +77,18 @@ def slimmed(programmes):
         for tag in ("icon", "date", "episode-num", "rating", "credits", "country"):
             for el in p.findall(tag):
                 p.remove(el)
+    return result
+
+
+def with_subtitles(programmes):
+    """Copy the programmes with the subtitle added to the title, for channels that name the match only there."""
+    result = {}
+    for start, p in programmes.items():
+        result[start] = p = copy.deepcopy(p)
+        title, subtitle = p.find("title"), p.find("sub-title")
+        if title is not None and subtitle is not None and subtitle.text and subtitle.text not in (title.text or ""):
+            title.text = f"{title.text}: {subtitle.text}"
+            p.remove(subtitle)
     return result
 
 
@@ -254,6 +267,8 @@ def build(cfg, out):
         channel, programmes, _ = done[i]
         if w.get("country") in cfg.get("slim_countries", []):
             programmes = slimmed(programmes)
+        if w.get("subtitle_in_title"):
+            programmes = with_subtitles(programmes)
         if w.get("matches_only"):
             fill_gaps(programmes, now, latest, tz)
         icon = w.get("logo") or next((x.get("src") for x in channel.findall("icon")), None)
