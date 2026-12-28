@@ -1,314 +1,4 @@
 {
- "2026-12-26": [
-  {
-   "id": "1fvd5ddgagzge1joseiup9kf0z",
-   "start": "2026-12-26T10:00:00Z",
-   "end": "2026-12-26T13:00:00Z",
-   "title": "Merkezefendi Belediyesi Denizli Basket - Fenerbahçe",
-   "info": "Türkiye BSL"
-  },
-  {
-   "id": "1og80il7ua347uiyvanmzvkyi",
-   "start": "2026-12-26T12:10:00Z",
-   "end": "2026-12-26T17:00:00Z",
-   "title": "RWS 81st Anniversary: Superfight Night",
-   "info": "Rajadamnern World Series"
-  },
-  {
-   "id": "1qcl2sekh8vku1x7muqnjddjcl",
-   "start": "2026-12-26T12:30:00Z",
-   "end": "2026-12-26T14:29:44Z",
-   "title": "Club Brugge - Sporting Charleroi",
-   "info": "Jupiler Pro League"
-  },
-  {
-   "id": "d94tzh0ctkzk01ji84g8ec40r8",
-   "start": "2026-12-26T12:30:00Z",
-   "end": "2026-12-26T15:00:00Z",
-   "title": "Aldershot - Woking",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "kncnzapqayvw01s0jh1v7yp4ga",
-   "start": "2026-12-26T12:30:00Z",
-   "end": "2026-12-26T15:00:00Z",
-   "title": "Eastleigh - Worthing",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1kuv3gvs7r6hg1qietl4oeeeyb",
-   "start": "2026-12-26T12:30:00Z",
-   "end": "2026-12-26T15:30:00Z",
-   "title": "Galatasaray - Türk Telekom",
-   "info": "Türkiye BSL"
-  },
-  {
-   "id": "me0oilw74fus015xxev64oesdu",
-   "start": "2026-12-26T13:00:00Z",
-   "end": "2026-12-26T15:30:00Z",
-   "title": "Ebbsfleet vs. Dagenham & Redbridge",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "1ems0hzql675y1iyoqgniqn4wr",
-   "start": "2026-12-26T13:10:00Z",
-   "end": "2026-12-26T19:10:00Z",
-   "title": "JCSA Cup",
-   "info": "Riyadh Season Horse Racing"
-  },
-  {
-   "id": "withdrawn-1",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Barrow vs. Fylde",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "wbip9prn2sjj01cmw46be8l25a",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:41:37Z",
-   "title": "Cbf Balducci Hr Macerata - Omag Consolini Volley 1907",
-   "info": "LVF A1 Fineco"
-  },
-  {
-   "id": "18zmkk3ishba7iog507qykbxo0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T18:00:00Z",
-   "title": "Harrogate vs. FC Halifax Town",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "19in5g426ja001xhofssgisjz1",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Gateshead vs. Carlisle",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1e3symq60aoi15kr3cxb6hxbk0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Kidderminster vs. Forest Green",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1fkdmqc2k4jotx48msh8wapsa0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Solihull Moors - Tamworth",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1miawc6p1empj1ulx4sj1cx6uc",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Boreham Wood - Wealdstone",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1vi5rfusb10hkdlak3u9zlb5s0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Hartlepool vs. Boston",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "878y5al5i5kc01a0k53hcnxy0j",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Scunthorpe - Altrincham",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "8xdtwuf5nfcc017frwbfhy9ye7",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Yeovil - Sutton",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "nsubq6f5vy2b08whx7mw7qjbk0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Southend - Hornchurch",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "117rk508d0eue1io9wkyalxake",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T18:00:00Z",
-   "title": "Beşiktaş - Manisa BB",
-   "info": "Türkiye BSL"
-  },
-  {
-   "id": "19st5gkjosbciajqrmg6dtroz0",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Darlington vs. Scarborough",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "1bsvcw3lmwhre1naxnz1h346z3",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Dorking vs. Horsham",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "fb3cvaf2c81u011p5tuz0dz2wa",
-   "start": "2026-12-26T15:00:00Z",
-   "end": "2026-12-26T17:30:00Z",
-   "title": "Chorley vs. Morecambe",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "1tlt3ck197sx0147bbfvjt1jjq",
-   "start": "2026-12-26T16:00:00Z",
-   "end": "2026-12-26T17:49:57Z",
-   "title": "Tinet Prata di Pordenone - Pallavolo Padova",
-   "info": "SuperLega Credem Banca"
-  },
-  {
-   "id": "baarfy9fw8kc0zpp9c5i37xqf0",
-   "start": "2026-12-26T16:00:00Z",
-   "end": "2026-12-26T17:37:39Z",
-   "title": "Prosecco Doc A.Carraro Imoco Conegliano - Cda Volley Talmassons Fvg",
-   "info": "LVF A1 Fineco"
-  },
-  {
-   "id": "108lt9fu9qmvweeod7xzwj1810",
-   "start": "2026-12-26T16:15:00Z",
-   "end": "2026-12-26T18:19:43Z",
-   "title": "Avellino - Juve Stabia",
-   "info": "Serie BKT"
-  },
-  {
-   "id": "1gy7zjo7ol7ym1stu5pkxyx2qp",
-   "start": "2026-12-26T16:30:00Z",
-   "end": "2026-12-26T19:30:00Z",
-   "title": "Essence Hotels Fano - Consar Ravenna",
-   "info": "Serie A2 Credem Banca"
-  },
-  {
-   "id": "nxsfrx2dvob2013eqb3zqgeggq",
-   "start": "2026-12-26T16:30:00Z",
-   "end": "2026-12-26T19:30:00Z",
-   "title": "Strasbourg - Nancy",
-   "info": "Betclic ELITE"
-  },
-  {
-   "id": "g5h4xp4s39wm0o2rrp3q8iswe0",
-   "start": "2026-12-26T17:00:00Z",
-   "end": "2026-12-26T19:24:00Z",
-   "title": "Igor Gorgonzola Novara - Numia Vero Volley Milano",
-   "info": "LVF A1 Fineco"
-  },
-  {
-   "id": "hlpwgu6eyrgr1ard1ja2iq2lc",
-   "start": "2026-12-26T17:00:00Z",
-   "end": "2026-12-26T20:24:43Z",
-   "title": "Pinstripe Bowl: Virginia vs. Northwestern",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "1i831kyf30he5yqdt72dnonvo0",
-   "start": "2026-12-26T17:00:00Z",
-   "end": null,
-   "title": "Acqua Sant'Anna Cuneo - Valsa Group Modena",
-   "info": "SuperLega Credem Banca"
-  },
-  {
-   "id": "1ty9wqdoilgvd14k4rtzc2txm6",
-   "start": "2026-12-26T17:00:00Z",
-   "end": null,
-   "title": "Cisterna Volley - Sir Susa Scai Perugia",
-   "info": "SuperLega Credem Banca"
-  },
-  {
-   "id": "1chg9cx3do7l21oznezy9dm1v0",
-   "start": "2026-12-26T17:30:00Z",
-   "end": "2026-12-26T20:30:00Z",
-   "title": "Chorale Roanne - Élan Chalon",
-   "info": "Betclic ELITE"
-  },
-  {
-   "id": "cw26ndzax6h90to571xnua5ec0",
-   "start": "2026-12-26T17:30:00Z",
-   "end": "2026-12-26T20:30:00Z",
-   "title": "Paris - Saint Quentin",
-   "info": "Betclic ELITE"
-  },
-  {
-   "id": "1j1jge0yxqaff1fc7t2u4ku8mh",
-   "start": "2026-12-26T18:00:00Z",
-   "end": "2026-12-26T20:40:07Z",
-   "title": "Gas Sales Bluenergy Piacenza - Itas Trentino",
-   "info": "SuperLega Credem Banca"
-  },
-  {
-   "id": "oidyzmy31yvs013ol0c98kspvw",
-   "start": "2026-12-26T19:00:00Z",
-   "end": "2026-12-26T20:32:33Z",
-   "title": "ChorusLife Volley Bergamo - Laica Cioccolato Uyba",
-   "info": "LVF A1 Fineco"
-  },
-  {
-   "id": "3dgnsgk58v1az538lt1wnk4i",
-   "start": "2026-12-26T19:00:00Z",
-   "end": "2026-12-26T22:46:39Z",
-   "title": "Fenway Bowl: James Madison vs. Pittsburgh",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "1sw2d8c71dp2e15pjtu41k4rid",
-   "start": "2026-12-26T19:30:00Z",
-   "end": "2026-12-26T22:30:00Z",
-   "title": "ASVEL v Dijon",
-   "info": "Betclic ELITE"
-  },
-  {
-   "id": "1x2feepryntwc1qnaancvu4l1r",
-   "start": "2026-12-26T20:30:00Z",
-   "end": "2026-12-26T21:45:00Z",
-   "title": "After Hours: Ep. 11",
-   "info": "SuperLega Credem Banca"
-  },
-  {
-   "id": "1gzqxbzqg01tv1tq2nz7mu34o5",
-   "start": "2026-12-26T20:30:00Z",
-   "end": "2026-12-26T23:47:25Z",
-   "title": "Mayo Bowl: Illinois vs. North Carolina",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "zs533ydo14wd0cnhyj2glh9950",
-   "start": "2026-12-26T21:30:00Z",
-   "end": "2026-12-27T01:30:00Z",
-   "title": "Bengals @ Colts",
-   "info": "NFL Game Pass"
-  },
-  {
-   "id": "r9v0xhg30dol1bnes3xol8dy4",
-   "start": "2026-12-26T22:30:00Z",
-   "end": "2026-12-27T03:00:00Z",
-   "title": "Ventures Bowl: Marshall vs. Central Michigan",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "1c0am2o0kkm7k175bwwdavlsg7",
-   "start": "2026-12-27T00:30:00Z",
-   "end": null,
-   "title": "Cactus Bowl: Minnesota vs. UCF",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "wl3tjtexdi1801gitfp30h7rrr",
-   "start": "2026-12-27T01:00:00Z",
-   "end": null,
-   "title": "Commanders @ Vikings",
-   "info": "NFL Game Pass"
-  }
- ],
  "2026-12-27": [
   {
    "id": "1dkle4ig3z6qi1402mi4v9vegw",
@@ -1230,6 +920,176 @@
    "end": null,
    "title": "Alamo Bowl: Houston vs. Oregon",
    "info": "NCAA Football"
+  }
+ ],
+ "2026-12-30": [
+  {
+   "id": "1n599ll7fa4oj1epg31qu5tf98",
+   "start": "2026-12-30T03:00:00Z",
+   "end": null,
+   "title": "Samford @ Alabama",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "p3t3nxet6lia1p65bkpx87m99",
+   "start": "2026-12-30T03:00:00Z",
+   "end": null,
+   "title": "San Diego State @ UCLA",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "5fmjum8up8xyqisxi64wbkdge",
+   "start": "2026-12-30T12:30:00Z",
+   "end": null,
+   "title": "World Darts Championship - Giorno 17, Sessione 1",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "xyg6k8n74bx91vx43tgfw4kpk",
+   "start": "2026-12-30T16:30:00Z",
+   "end": null,
+   "title": "Gator Bowl: Louisville vs. Auburn",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "4wvmmyhkppk201kfsyxl3fia5c",
+   "start": "2026-12-30T17:00:00Z",
+   "end": null,
+   "title": "Bilbao - Força Lleida",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "bk1nmg0m66m601r4t4wppollhd",
+   "start": "2026-12-30T17:00:00Z",
+   "end": null,
+   "title": "Breogán - Coruña",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "e6uawxg6ud9e115y491hbnvo8",
+   "start": "2026-12-30T17:00:00Z",
+   "end": null,
+   "title": "Toledo @ Michigan",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1tkn95vcy81zcrtv9ewt115k20",
+   "start": "2026-12-30T18:30:00Z",
+   "end": null,
+   "title": "Girona - Andorra",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "ccemni85nf9ezfwt5eu9lub89",
+   "start": "2026-12-30T19:00:00Z",
+   "end": null,
+   "title": "World Darts Championship - Giorno 17, Sessione 2",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "8v2ut1l8cja51axj6hymrrkcd",
+   "start": "2026-12-30T19:00:00Z",
+   "end": null,
+   "title": "New Haven @ Nebraska",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "ajpod29ugf3c162y49as97l1w",
+   "start": "2026-12-30T19:00:00Z",
+   "end": null,
+   "title": "Stanford @ Notre Dame",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1dn02q6uo4yav1b7uyq6ixrwur",
+   "start": "2026-12-30T19:30:00Z",
+   "end": null,
+   "title": "Sporting - Benfica",
+   "info": "Portuguese LPB "
+  },
+  {
+   "id": "10gyv3vl8v3ll1fvreuxbrhmpb",
+   "start": "2026-12-30T20:00:00Z",
+   "end": null,
+   "title": "Music City Bowl: Penn State vs. Kentucky",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "11ladr7vtemndbvg08rkerv3i0",
+   "start": "2026-12-30T20:00:00Z",
+   "end": null,
+   "title": "Malaga - Obradoiro",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "1dh1h6wbplup8vgaermzofzfq0",
+   "start": "2026-12-30T20:00:00Z",
+   "end": null,
+   "title": "UCAM Murcia - Joventut",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "1kxrk451vnmqf1duzsvkbhjs0u",
+   "start": "2026-12-30T21:00:00Z",
+   "end": null,
+   "title": "Oliveirense - Portimonense",
+   "info": "Portuguese LPB "
+  },
+  {
+   "id": "14s8xcahyxi1j1ncv1j117v9wy",
+   "start": "2026-12-30T21:00:00Z",
+   "end": null,
+   "title": "Oregon @ Ohio State",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "cx7ankt88krz1hy2s25zt8i6g",
+   "start": "2026-12-30T21:00:00Z",
+   "end": null,
+   "title": "California @ North Carolina",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "bvjvjk80q39g1xgcgsbziqu4t",
+   "start": "2026-12-30T23:00:00Z",
+   "end": null,
+   "title": "USC @ Purdue",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "lo479912s2a313d1028ewhv4x",
+   "start": "2026-12-30T23:00:00Z",
+   "end": null,
+   "title": "St. John's @ Providence",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1jtilc2t8u89z1tvxda14pefya",
+   "start": "2026-12-31T00:30:00Z",
+   "end": null,
+   "title": "CFP Quarterfinal - Fiesta Bowl: Miami vs. Utah",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "4csw9fxt116s1in0hva4jwiwe",
+   "start": "2026-12-31T00:30:00Z",
+   "end": null,
+   "title": "Duke @ Georgia Tech",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "118zwyiwtcj1bzein5h2y86qz",
+   "start": "2026-12-31T01:00:00Z",
+   "end": null,
+   "title": "Xavier @ Georgetown",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "pxbpsm723nasze95xq7q3sea",
+   "start": "2026-12-31T01:00:00Z",
+   "end": null,
+   "title": "Colorado State @ Wisconsin",
+   "info": "NCAA Men's Basketball"
   }
  ]
 }
