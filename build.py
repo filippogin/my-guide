@@ -189,6 +189,19 @@ def numbered_events(cfg, path):
     return numbers
 
 
+def published(path, earliest):
+    """Read the programmes of the last published guide that are still to come, by channel id."""
+    result = {}
+    try:
+        for el in elements(path):
+            if el.tag == "programme" and not re.match(r"Next: ", el.findtext("title") or ""):
+                if parse_time(el.get("stop")) > earliest:
+                    result.setdefault(el.get("channel"), {})[parse_time(el.get("start"))] = copy.deepcopy(el)
+    except (OSError, ET.ParseError, EOFError) as e:
+        print(f"WARNING: could not read the last guide: {e}", file=sys.stderr)
+    return result
+
+
 def build(cfg, out):
     now = datetime.now(timezone.utc)
     earliest = now - timedelta(hours=cfg.get("keep_past_hours", 6))
@@ -197,6 +210,7 @@ def build(cfg, out):
     if not wanted:
         sys.exit("No channels in config.json yet. Add the ones you watch and run this again.")
     done, seen, listed = {}, {}, {}
+    skipped = set()
     tz = ZoneInfo(cfg.get("timezone", "Europe/Rome"))
 
     for src in cfg["sources"]:
@@ -232,12 +246,21 @@ def build(cfg, out):
                         progs.setdefault(el.get("channel"), {})[start] = copy.deepcopy(el)
         except (OSError, ET.ParseError, EOFError) as e:
             print(f"WARNING: skipped {source}: {e}", file=sys.stderr)
+            skipped.add(src["country"])
             continue
         # When several channels in a source share a name, take the one with the most programmes.
         for cid in sorted(progs, key=lambda c: -len(progs[c])):
             for i in matched[cid]:
                 if i not in done:
                     done[i] = (chan[cid], progs[cid], source)
+
+    # When a source is down, keep what the last guide already had for its channels.
+    if skipped:
+        last = published(os.path.join(out, "data.xml"), earliest)
+        for i, w in enumerate(wanted):
+            if i not in done and w.get("country") in skipped and last.get(w.get("tvg_id")):
+                channel = listed.get(i, ET.Element("channel", id=w["tvg_id"]))
+                done[i] = (channel, last[w["tvg_id"]], "last guide")
 
     if cfg.get("numbered"):
         try:
@@ -264,10 +287,10 @@ def build(cfg, out):
     for i, w in enumerate(wanted):
         if i not in done:
             continue
-        channel, programmes, _ = done[i]
+        channel, programmes, origin = done[i]
         if w.get("country") in cfg.get("slim_countries", []):
             programmes = slimmed(programmes)
-        if w.get("subtitle_in_title"):
+        if w.get("subtitle_in_title") and origin != "last guide":
             programmes = with_subtitles(programmes)
         if w.get("matches_only"):
             fill_gaps(programmes, now, latest, tz)
