@@ -19,7 +19,7 @@ QUALITY = {"hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "h264", "1080p"
 # Entries the sources use to pad a channel that has nothing on. They are left out of the guide.
 FILLER = re.compile(r"no (game|event) today|nessun evento|next game:|signing off|channel off air"
                     r"|programmes coming soon|end of transmission|no info available|no scheduled events|this is (tnt sports \d|ultra hd)|welcome to .*box office"
-                    r"|^sendepause|^es folgt|momentan kein programm|^programminformation$", re.I)
+                    r"|^sendepause|^es folgt|momentan kein programm|^programminformation$|^dazn laliga 2$", re.I)
 
 
 def norm(name):
