@@ -38,6 +38,30 @@
     {
       "country": "DE",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"
+    },
+    {
+      "country": "ES",
+      "url": "https://iptv-epg.org/files/epg-es.xml.gz"
+    },
+    {
+      "country": "ES",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"
+    },
+    {
+      "country": "NL",
+      "url": "https://iptv-epg.org/files/epg-nl.xml.gz"
+    },
+    {
+      "country": "NL",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz"
+    },
+    {
+      "country": "US",
+      "url": "https://iptv-epg.org/files/epg-us.xml.gz"
+    },
+    {
+      "country": "US",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
     }
   ],
   "numbered": {
@@ -54,7 +78,10 @@
     "QA",
     "SG",
     "ZA",
-    "DE"
+    "DE",
+    "ES",
+    "NL",
+    "US"
   ],
   "channels": [
     {
@@ -2520,6 +2547,530 @@
         "DE ▎AUTO MOTOR SPORT CHANNEL HD 4ᴋ ◉ rec",
         "DE ▎AUTO MOTOR SPORT CHANNEL HD 4к ◉ rec",
         "DE ▎AUTO MOTOR SPORT CHANNEL HD 4ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "ES DAZN LALIGA 2",
+      "country": "ES",
+      "tvg_id": "daznlaliga2.es",
+      "source_ids": [
+        "DAZNLaLiga2.es",
+        "DAZN.LaLiga.2.es"
+      ],
+      "matches_only": true,
+      "exact_names": [
+        "ES ▎DAZN LALIGA 2 FHD",
+        "ES ▎DAZN LALIGA 2 FHD MULTI",
+        "ES ▎DAZN LALIGA 2 FHD [MULTI]",
+        "ES ▎DAZN LALIGA 2 FHD (MULTI)"
+      ]
+    },
+    {
+      "name": "NL ESPN",
+      "country": "NL",
+      "tvg_id": "espnuhd.nl",
+      "source_ids": [
+        "ESPNUHD.nl",
+        "ESPN.nl"
+      ],
+      "exact_names": [
+        "NL ▎ESPN UHD 8ᴋ",
+        "NL ▎ESPN UHD 8к",
+        "NL ▎ESPN UHD 8ĸ"
+      ]
+    },
+    {
+      "name": "NL ESPN 1",
+      "country": "NL",
+      "tvg_id": "espn.nl",
+      "source_ids": [
+        "ESPN.nl"
+      ],
+      "exact_names": [
+        "NL ▎ESPN 1 HD 8ᴋ ◉ rec",
+        "NL ▎ESPN 1 HD 8к ◉ rec",
+        "NL ▎ESPN 1 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ESPN 2",
+      "country": "NL",
+      "tvg_id": "espn2.nl",
+      "source_ids": [
+        "ESPN2.nl",
+        "ESPN.2.nl"
+      ],
+      "exact_names": [
+        "NL ▎ESPN 2 HD 8ᴋ ◉ rec",
+        "NL ▎ESPN 2 HD 8к ◉ rec",
+        "NL ▎ESPN 2 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ESPN 3",
+      "country": "NL",
+      "tvg_id": "espn3.nl",
+      "source_ids": [
+        "ESPN3.nl",
+        "ESPN.3.nl"
+      ],
+      "exact_names": [
+        "NL ▎ESPN 3 HD 8ᴋ ◉ rec",
+        "NL ▎ESPN 3 HD 8к ◉ rec",
+        "NL ▎ESPN 3 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ESPN 4",
+      "country": "NL",
+      "tvg_id": "espn4.nl",
+      "source_ids": [
+        "ESPN4.nl",
+        "ESPN.4.nl"
+      ],
+      "exact_names": [
+        "NL ▎ESPN 4 HD 8ᴋ ◉ rec",
+        "NL ▎ESPN 4 HD 8к ◉ rec",
+        "NL ▎ESPN 4 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT",
+      "country": "NL",
+      "tvg_id": "ziggosport.nl",
+      "source_ids": [
+        "ZiggoSport.nl",
+        "Ziggo.Sport.1.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT 2",
+      "country": "NL",
+      "tvg_id": "ziggosport2.nl",
+      "source_ids": [
+        "ZiggoSport2.nl",
+        "Ziggo.Sport.2.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT 2 HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT 2 HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT 2 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT 3",
+      "country": "NL",
+      "tvg_id": "ziggosport3.nl",
+      "source_ids": [
+        "ZiggoSport3.nl",
+        "Ziggo.Sport.3.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT 3 HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT 3 HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT 3 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT 4",
+      "country": "NL",
+      "tvg_id": "ziggosport4.nl",
+      "source_ids": [
+        "ZiggoSport4.nl",
+        "Ziggo.Sport.4.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT 4 HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT 4 HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT 4 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT 5",
+      "country": "NL",
+      "tvg_id": "ziggosport5.nl",
+      "source_ids": [
+        "ZiggoSport5.nl",
+        "Ziggo.Sport.5.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT 5 HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT 5 HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT 5 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL ZIGGO SPORT 6",
+      "country": "NL",
+      "tvg_id": "ziggosport6.nl",
+      "source_ids": [
+        "ZiggoSport6.nl",
+        "Ziggo.Sport.6.nl"
+      ],
+      "exact_names": [
+        "NL ▎ZIGGO SPORT 6 HD 8ᴋ ◉ rec",
+        "NL ▎ZIGGO SPORT 6 HD 8к ◉ rec",
+        "NL ▎ZIGGO SPORT 6 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL EUROSPORT 1",
+      "country": "NL",
+      "tvg_id": "eurosport1.nl",
+      "source_ids": [
+        "Eurosport1.nl",
+        "Eurosport.1.nl"
+      ],
+      "exact_names": [
+        "NL ▎EUROSPORT 1 HD 8ᴋ ◉ rec",
+        "NL ▎EUROSPORT 1 HD 8к ◉ rec",
+        "NL ▎EUROSPORT 1 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL EUROSPORT 2",
+      "country": "NL",
+      "tvg_id": "eurosport2.nl",
+      "source_ids": [
+        "Eurosport2.nl",
+        "Eurosport.2.nl"
+      ],
+      "exact_names": [
+        "NL ▎EUROSPORT 2 HD 8ᴋ ◉ rec",
+        "NL ▎EUROSPORT 2 HD 8к ◉ rec",
+        "NL ▎EUROSPORT 2 HD 8ĸ ◉ rec"
+      ]
+    },
+    {
+      "name": "NL REDBULL TV",
+      "country": "UK",
+      "tvg_id": "redbulltv.nl",
+      "source_ids": [
+        "WorldOfRedBull.uk"
+      ],
+      "exact_names": [
+        "NL ▎REDBULL TV HD 8ᴋ",
+        "NL ▎REDBULL TV HD 8к",
+        "NL ▎REDBULL TV HD 8ĸ"
+      ]
+    },
+    {
+      "name": "US NECN",
+      "country": "US",
+      "tvg_id": "necn.us",
+      "source_ids": [
+        "NECN.us",
+        "NECN.New.England.Cable.News.us2"
+      ],
+      "exact_names": [
+        "US ▎NECN HD"
+      ]
+    },
+    {
+      "name": "US NESN",
+      "country": "US",
+      "tvg_id": "nesn.us",
+      "source_ids": [
+        "NESN.us"
+      ],
+      "exact_names": [
+        "US ▎NESN HD"
+      ]
+    },
+    {
+      "name": "US CBS SPORT GOLAZO",
+      "country": "US",
+      "tvg_id": "cbssportsgolazonetwork.us",
+      "source_ids": [
+        "CBSSportsGolazoNetwork.us",
+        "CBS.Sports.Golazo.Network.us2"
+      ],
+      "exact_names": [
+        "US ▎CBS SPORT GOLAZO"
+      ]
+    },
+    {
+      "name": "US GAME SHOW NETWORK",
+      "country": "US",
+      "tvg_id": "gameshownetwork.us",
+      "source_ids": [
+        "GameShowNetwork.us",
+        "Game.Show.Network.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎GAME SHOW NETWORK HD"
+      ]
+    },
+    {
+      "name": "US SPORTSMAN CHANNEL",
+      "country": "US",
+      "tvg_id": "sportsmanchannel.us",
+      "source_ids": [
+        "SportsmanChannel.us",
+        "Sportsman.Channel.us2"
+      ],
+      "exact_names": [
+        "US ▎SPORTSMAN CHANNEL HD"
+      ]
+    },
+    {
+      "name": "US GINX ESPORTS TV",
+      "country": "UK",
+      "tvg_id": "ginxesportstv.us",
+      "source_ids": [
+        "GINXeSportsTV.uk"
+      ],
+      "exact_names": [
+        "US ▎GINX ESPORTS TV HD"
+      ]
+    },
+    {
+      "name": "US NFL REDZONE",
+      "country": "US",
+      "tvg_id": "nflredzone.us",
+      "source_ids": [
+        "NFLRedZone.us",
+        "NFL.RedZone.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎NFL REDZONE HD"
+      ]
+    },
+    {
+      "name": "US UNIVISION TUDN",
+      "country": "US",
+      "tvg_id": "tudn.us",
+      "source_ids": [
+        "TUDN.us",
+        "TUDN.us2"
+      ],
+      "exact_names": [
+        "US ▎UNIVISION TUDN"
+      ]
+    },
+    {
+      "name": "US BEIN SPORTS EN ESPANOL",
+      "country": "US",
+      "tvg_id": "beinsportsenespanol.us",
+      "source_ids": [
+        "beINSportsEnEspanol.us",
+        "beIN.Sports.En.Español.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎BEIN SPORTS EN ESPANOL HD"
+      ]
+    },
+    {
+      "name": "US NBC SPORTS CALIFORNIA",
+      "country": "US",
+      "tvg_id": "nbcsportscalifornia.us",
+      "source_ids": [
+        "NBCSportsCalifornia.us",
+        "NBC.Sports.California.SAT.us2"
+      ],
+      "exact_names": [
+        "US ▎NBC SPORTS HD [CALIFORNIA]",
+        "US ▎NBC SPORTS HD [CALIFORNIA] MULTI",
+        "US ▎NBC SPORTS HD [CALIFORNIA] [MULTI]",
+        "US ▎NBC SPORTS HD [CALIFORNIA] (MULTI)"
+      ]
+    },
+    {
+      "name": "US NBC SPORTS PHILLY",
+      "country": "US",
+      "tvg_id": "nbcsportsphiladelphia.us",
+      "source_ids": [
+        "NBCSportsPhiladelphia.us",
+        "NBC.Sports.Philadelphia.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎NBC SPORTS HD [PHILLY]"
+      ]
+    },
+    {
+      "name": "US NBC SPORTS PHILLY PLUS",
+      "country": "US",
+      "tvg_id": "nbcsportsphiladelphiaplus.us",
+      "source_ids": [
+        "NBCSportsPhiladelphiaPlus.us",
+        "NBC.Sports.Philadelphia.Plus.us2"
+      ],
+      "exact_names": [
+        "US ▎NBC SPORTS HD [PHILLY PLUS]"
+      ]
+    },
+    {
+      "name": "US TVG NETWORK",
+      "country": "US",
+      "tvg_id": "fandueltv.us",
+      "source_ids": [
+        "FanDuelTV.us"
+      ],
+      "exact_names": [
+        "US ▎TVG NETWORK HD"
+      ]
+    },
+    {
+      "name": "US MLB STRIKEZONE",
+      "country": "US",
+      "tvg_id": "mlbstrikezone.us",
+      "source_ids": [
+        "MLBStrikeZone.us",
+        "MLB.Network.Strike.Zone.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎MLB STRIKEZONE HD"
+      ]
+    },
+    {
+      "name": "US MSG",
+      "country": "US",
+      "tvg_id": "msgzone1.us",
+      "source_ids": [
+        "MSGZone1.us",
+        "MSG.Zone.1.us2"
+      ],
+      "exact_names": [
+        "US ▎MSG HD"
+      ]
+    },
+    {
+      "name": "US MSG PLUS",
+      "country": "US",
+      "tvg_id": "msgsnzone1.us",
+      "source_ids": [
+        "MSGSNZone1.us",
+        "MSG.Sportsnet.Zone.1.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎MSG PLUS HD"
+      ]
+    },
+    {
+      "name": "US MSG 2 PLUS",
+      "country": "US",
+      "tvg_id": "msgsn2zone1.us",
+      "source_ids": [
+        "MSGSN2Zone1.us",
+        "MSG.Sportsnet.2.Zone.1.us2"
+      ],
+      "exact_names": [
+        "US ▎MSG 2 PLUS HD"
+      ]
+    },
+    {
+      "name": "US WORLD FISHING NETWORK",
+      "country": "US",
+      "tvg_id": "worldfishingnetwork.us",
+      "source_ids": [
+        "WorldFishingNetwork.us",
+        "World.Fishing.Network.HD.(US).us2"
+      ],
+      "exact_names": [
+        "US ▎WORLD FISHING NETWORK HD"
+      ]
+    },
+    {
+      "name": "US NBA TV",
+      "country": "US",
+      "tvg_id": "nbatv.us",
+      "source_ids": [
+        "NBAtv.us",
+        "NBA.TV.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎NBA TV HD"
+      ]
+    },
+    {
+      "name": "US MOTORTREND",
+      "country": "US",
+      "tvg_id": "motortrend.us",
+      "source_ids": [
+        "MOTORTREND.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎MOTORTREND HD"
+      ]
+    },
+    {
+      "name": "US MARQUEE SPORTS NETWORK",
+      "country": "US",
+      "tvg_id": "marqueesports.us",
+      "source_ids": [
+        "MarqueeSports.us",
+        "Marquee.Sports.Network.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎MARQUEE SPORTS NETWORK HD"
+      ]
+    },
+    {
+      "name": "US VSIN",
+      "country": "US",
+      "tvg_id": "vsin.us",
+      "source_ids": [
+        "VSIN.us",
+        "VSIN.Vegas.Sports.and.Information.Network.us2"
+      ],
+      "exact_names": [
+        "US ▎VSIN HD"
+      ]
+    },
+    {
+      "name": "US AT&T SPORTSNET SOUTHWEST",
+      "country": "US",
+      "tvg_id": "spacecityhomenetwork.us",
+      "source_ids": [
+        "SpaceCityHomeNetwork.us",
+        "Space.City.Home.Network.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎AT&T SPORTSNET HD [SOUTHWEST]"
+      ]
+    },
+    {
+      "name": "US AT&T SPORTSNET PITTSBURGH",
+      "country": "US",
+      "tvg_id": "sportsnetpittsburgh.us",
+      "source_ids": [
+        "SportsNetPittsburgh.us",
+        "SportsNet.Pittsburgh.HD.us2"
+      ],
+      "exact_names": [
+        "US ▎AT&T SPORTSNET [PITTSBURGH]"
+      ]
+    },
+    {
+      "name": "US TENNIS CHANNEL",
+      "country": "US",
+      "tvg_id": "tennischannel.us",
+      "source_ids": [
+        "TennisChannel.us",
+        "Tennis.Channel.HD.us2"
+      ],
+      "exact_names": [
+        "TENNIS CHANNEL HD:",
+        "TENNIS CHANNEL HD"
+      ]
+    },
+    {
+      "name": "US TENNIS TV",
+      "country": "US",
+      "tvg_id": "tennistv247.us",
+      "source_ids": [
+        "TennisTV247.us"
+      ],
+      "exact_names": [
+        "TENNIS TV 00:",
+        "TENNIS TV 00: MULTI",
+        "TENNIS TV 00: [MULTI]",
+        "TENNIS TV 00"
       ]
     }
   ]
