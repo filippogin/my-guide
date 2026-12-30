@@ -1,202 +1,4 @@
 {
- "2026-12-28": [
-  {
-   "id": "1cr4shd5vc0101mprhe3f9udyc",
-   "start": "2026-12-28T08:45:00Z",
-   "end": null,
-   "title": "Gosau: Slalom gigante femminile, Manche 1",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "utmsd5e2iy7x1hd1disfbgo6r",
-   "start": "2026-12-28T09:30:00Z",
-   "end": null,
-   "title": "LaLiga Futures Gran Canaria: Giorno 2",
-   "info": "LALIGA FC FUTURES"
-  },
-  {
-   "id": "ocoslj62vyj717ut2kasz9ly9",
-   "start": "2026-12-28T10:15:00Z",
-   "end": null,
-   "title": "Bormio: Discesa libera maschile",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "1soj4p20pwlpt13wcn7vya09bu",
-   "start": "2026-12-28T12:00:00Z",
-   "end": null,
-   "title": "Gosau: Slalom gigante femminile, Manche 2",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "30lluord5u535xh6x51j4cm3i",
-   "start": "2026-12-28T12:30:00Z",
-   "end": null,
-   "title": "World Darts Championship - Giorno 15, Sessione 1",
-   "info": "Paddy Power World Darts Championship"
-  },
-  {
-   "id": "12jdhd9cw7sa71fn4vd4qum5jt",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Sutton - Southend",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "13u1hd1q5anbh1cvhygdb0tp44",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Carlisle United - Hartlepool United",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1d5a5vxwegkz418wezq9165v3f",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "FC Halifax Town vs. Scunthorpe",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1g49risbqhbheb5jrg8xclnw60",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Fylde - Gateshead",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1gy9yovd0g3wq1112b6gnr4556",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Globe Soccer Awards",
-   "info": "Globe Soccer Awards"
-  },
-  {
-   "id": "1h6j95k677aq6nx3on3o9remg0",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Altrincham - Barrow",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1rogr2rstdfj61fyiwparvj73g",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Hornchurch v Boreham Wood",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "dx3rka3rrugq0f2xr6j8oytof0",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Woking - Yeovil",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "s66ibvzj9x3z01i8fjathzh701",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Tamworth - Kidderminster",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "vfrrgaypkc6s0ftm8rwj135hf0",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Worthing - Aldershot",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "1yy60s2w2i6y01xb1zzfu0peiw",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Southport vs. Chester",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "jjndu0ckpha50rr0cfwtyq3hn0",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Dagenham & Redbridge vs. Maidstone",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "rnzos247srnb0b8k5ktdyoy1u0",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Weston-super-Mare vs. Truro",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "yf4knm3wsabu015ccllb6i7gvb",
-   "start": "2026-12-28T15:00:00Z",
-   "end": null,
-   "title": "Merthyr vs. Brackley",
-   "info": "Enterprise National League North & South"
-  },
-  {
-   "id": "1t3lg0ht8cm0e16z2y86n04j87",
-   "start": "2026-12-28T17:30:00Z",
-   "end": null,
-   "title": "Élan Chalon - ASVEL",
-   "info": "Betclic ELITE"
-  },
-  {
-   "id": "ne2zmgftr73318jlvd9k4620h",
-   "start": "2026-12-28T17:30:00Z",
-   "end": null,
-   "title": "LaLiga Futures Gran Canaria: Quarti di finale",
-   "info": "LALIGA FC FUTURES"
-  },
-  {
-   "id": "en9qau1e51f5osfy88oowyetc",
-   "start": "2026-12-28T19:00:00Z",
-   "end": null,
-   "title": "World Darts Championship - Giorno 15, Sessione 2",
-   "info": "Paddy Power World Darts Championship"
-  },
-  {
-   "id": "1usas4o7yi6611k6br3ns90asa",
-   "start": "2026-12-28T19:00:00Z",
-   "end": null,
-   "title": "Military Bowl: Army vs. Virginia Tech",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "s7tg71bwadhe0edmpj0zykpgj0",
-   "start": "2026-12-28T20:45:00Z",
-   "end": null,
-   "title": "Porto - Nacional",
-   "info": "Liga Portugal Betclic"
-  },
-  {
-   "id": "1nait457ng3da1ra759awbcmuh",
-   "start": "2026-12-29T00:00:00Z",
-   "end": null,
-   "title": "Gardner-Webb @ Kentucky",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "kbob5nskon8r10r95t0ib5x9l",
-   "start": "2026-12-29T01:00:00Z",
-   "end": null,
-   "title": "Field Pass with The Pat McAfee Show: Giants @ Lions",
-   "info": "NFL Game Pass"
-  },
-  {
-   "id": "26lth9wuado6011gjq2wseyhut",
-   "start": "2026-12-29T01:15:00Z",
-   "end": null,
-   "title": "Giants @ Lions",
-   "info": "NFL Game Pass"
-  },
-  {
-   "id": "1po0m5qzmsy121cc3yhty3c05m",
-   "start": "2026-12-29T01:15:00Z",
-   "end": null,
-   "title": "New York Giants @ Detroit Lions",
-   "info": "NFL"
-  }
- ],
  "2026-12-29": [
   {
    "id": "1kvylytwrw6vf1x2t3ad05ik54",
@@ -481,11 +283,46 @@
    "info": "NCAA Men's Basketball"
   },
   {
+   "id": "1hl56ow39bfjuzx66q54qzfib",
+   "start": "2026-12-30T07:00:00Z",
+   "end": null,
+   "title": "Buongiorno Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1s2delelnj7k1f8u77z5z4c9n",
+   "start": "2026-12-30T08:00:00Z",
+   "end": null,
+   "title": "Focus Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1g4les9fjsyoa1v1hhzj271jn2",
+   "start": "2026-12-30T12:00:00Z",
+   "end": null,
+   "title": "Obiettivo sulla Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
    "id": "5fmjum8up8xyqisxi64wbkdge",
    "start": "2026-12-30T12:30:00Z",
    "end": null,
    "title": "World Darts Championship - Giorno 17, Sessione 1",
    "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "15snlwmfm414e1b3qr85asve03",
+   "start": "2026-12-30T14:00:00Z",
+   "end": null,
+   "title": "Social Corner",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1ubw47kgulccz17ilfet3nhua2",
+   "start": "2026-12-30T16:00:00Z",
+   "end": null,
+   "title": "Serie A News",
+   "info": "Radio TV Serie A"
   },
   {
    "id": "xyg6k8n74bx91vx43tgfw4kpk",
@@ -514,6 +351,13 @@
    "end": null,
    "title": "Toledo @ Michigan",
    "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "l24g67xrtt4w1e2xcsjnosnwh",
+   "start": "2026-12-30T17:00:00Z",
+   "end": null,
+   "title": "News Dai Campi Della Serie A",
+   "info": "Radio TV Serie A"
   },
   {
    "id": "1tkn95vcy81zcrtv9ewt115k20",
@@ -637,6 +481,41 @@
  ],
  "2026-12-31": [
   {
+   "id": "ay655m5gpko1191tk1qvs6uk",
+   "start": "2026-12-31T07:00:00Z",
+   "end": null,
+   "title": "Buongiorno Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1dukddgop1ao611zbufbyapmd2",
+   "start": "2026-12-31T08:00:00Z",
+   "end": null,
+   "title": "Focus Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1kps9le6nfvdx1jey802umwcwn",
+   "start": "2026-12-31T12:00:00Z",
+   "end": null,
+   "title": "Obiettivo sulla Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "1pu7jzuehwn613hg42c6q28ic",
+   "start": "2026-12-31T14:00:00Z",
+   "end": null,
+   "title": "Social Corner",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "12czuybzaay7p19bcygryciy63",
+   "start": "2026-12-31T16:00:00Z",
+   "end": null,
+   "title": "Serie A News",
+   "info": "Radio TV Serie A"
+  },
+  {
    "id": "po4er9cj8fe3020rva5c0tieu0",
    "start": "2026-12-31T16:00:00Z",
    "end": null,
@@ -656,6 +535,13 @@
    "end": null,
    "title": "Las Vegas Bowl: USC vs. Ole Miss",
    "info": "NCAA Football"
+  },
+  {
+   "id": "3n4axhjk0ay31rxlvv9982eno",
+   "start": "2026-12-31T22:00:00Z",
+   "end": null,
+   "title": "UConn @ Xavier",
+   "info": "NCAA Women's Basketball"
   },
   {
    "id": "k8j4pfxa3pvm101rak7o5g23f",
@@ -698,6 +584,50 @@
    "end": null,
    "title": "Baltimora Ravens @ Cincinnati Bengals",
    "info": "NFL"
+  }
+ ],
+ "2027-01-01": [
+  {
+   "id": "egjiv9dp0kp350n0khf1xi5ho",
+   "start": "2027-01-01T12:30:00Z",
+   "end": null,
+   "title": "World Darts Championship: Quarti di finale, Sessione 1",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "e29rrsjyrnni01jcnjoy14c1rl",
+   "start": "2027-01-01T16:00:00Z",
+   "end": null,
+   "title": "Leicester Riders - Liverpool",
+   "info": "Super League Basketball"
+  },
+  {
+   "id": "1amjqopuz6aq41070iwnm9f180",
+   "start": "2027-01-01T17:00:00Z",
+   "end": null,
+   "title": "CFP Quarterfinal - Cotton Bowl: Iowa vs. Notre Dame",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "eljfq0bjq4nkpjigpwtjqgpcb",
+   "start": "2027-01-01T19:00:00Z",
+   "end": null,
+   "title": "World Darts Championship: Quarti di finale, Sessione 2",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "fizk3vli149a1wcjo0zx5962a",
+   "start": "2027-01-01T21:00:00Z",
+   "end": null,
+   "title": "CFP Quarterfinal - Peach Bowl: BYU vs. Georgia",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "9vlak7wpqsxqzpgcpmubcsxk",
+   "start": "2027-01-02T01:00:00Z",
+   "end": null,
+   "title": "CFP Quarterfinal - Rose Bowl: Texas vs. Wake Forest",
+   "info": "NCAA Football"
   }
  ]
 }
