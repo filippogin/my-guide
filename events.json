@@ -1,272 +1,4 @@
 {
- "2026-12-29": [
-  {
-   "id": "1kvylytwrw6vf1x2t3ad05ik54",
-   "start": "2026-12-29T03:00:00Z",
-   "end": null,
-   "title": "Cornell @ Washington",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "gf6o9idnbez71ut5zwmzajgom",
-   "start": "2026-12-29T07:00:00Z",
-   "end": null,
-   "title": "Buongiorno Serie A",
-   "info": "Radio TV Serie A"
-  },
-  {
-   "id": "2muejl0rmsz31kslfksiidmns",
-   "start": "2026-12-29T08:00:00Z",
-   "end": null,
-   "title": "Focus Serie A",
-   "info": "Radio TV Serie A"
-  },
-  {
-   "id": "10x33ctjukv2e1i6a4v6fr6kfh",
-   "start": "2026-12-29T08:45:00Z",
-   "end": null,
-   "title": "Gosau: Slalom femminile, Manche 1",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "17jswcokx55tq1vecdw2598qjm",
-   "start": "2026-12-29T10:15:00Z",
-   "end": null,
-   "title": "Bormio: Super G maschile",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "of3cmbi8243r1hmpevhlacgwg",
-   "start": "2026-12-29T11:00:00Z",
-   "end": null,
-   "title": "LaLiga Futures Gran Canaria: Semifinali",
-   "info": "LALIGA FC FUTURES"
-  },
-  {
-   "id": "8fq5nijosbri1d2ju6frjuqwi",
-   "start": "2026-12-29T12:00:00Z",
-   "end": null,
-   "title": "Gosau: Slalom femminile, Manche 2",
-   "info": "Coppa del Mondo di Sci Alpino"
-  },
-  {
-   "id": "1nt2qwx772gcx114kq8ao25gsk",
-   "start": "2026-12-29T12:00:00Z",
-   "end": null,
-   "title": "Obiettivo sulla Serie A",
-   "info": "Radio TV Serie A"
-  },
-  {
-   "id": "282h2vsqu03gd2rzum5hdn6pu",
-   "start": "2026-12-29T12:30:00Z",
-   "end": null,
-   "title": "World Darts Championship - Giorno 16, Sessione 1",
-   "info": "Paddy Power World Darts Championship"
-  },
-  {
-   "id": "647urxdlitng1dbupnvat8smn",
-   "start": "2026-12-29T17:00:00Z",
-   "end": null,
-   "title": "Virginia @ Clemson",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "a2q1q39lcqj71dkhasjt5cn7v",
-   "start": "2026-12-29T17:00:00Z",
-   "end": null,
-   "title": "Oktagon 100",
-   "info": "OKTAGON MMA"
-  },
-  {
-   "id": "kotzcwygxjaf1v8klxg0wq8ox",
-   "start": "2026-12-29T17:00:00Z",
-   "end": null,
-   "title": "Iowa @ Illinois",
-   "info": "NCAA Women's Basketball"
-  },
-  {
-   "id": "jhylpq1zawqu1e56cbfg7bkar",
-   "start": "2026-12-29T18:30:00Z",
-   "end": null,
-   "title": "LaLiga Futures Gran Canaria: Finali",
-   "info": "LALIGA FC FUTURES"
-  },
-  {
-   "id": "6evoi5eyjhx3bd1wyqv1mivlm",
-   "start": "2026-12-29T19:00:00Z",
-   "end": null,
-   "title": "World Darts Championship - Giorno 16, Sessione 2",
-   "info": "Paddy Power World Darts Championship"
-  },
-  {
-   "id": "16man1t47o9931g1861b9b44x2",
-   "start": "2026-12-29T19:00:00Z",
-   "end": null,
-   "title": "Birmingham Bowl: East Carolina vs. South Carolina",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "1xc3d5dbusm44vbjy42zc03kk0",
-   "start": "2026-12-29T19:00:00Z",
-   "end": null,
-   "title": "Forest Green - Solihull Moors",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "6978cotulucu0106xjdh9ml83a",
-   "start": "2026-12-29T19:30:00Z",
-   "end": null,
-   "title": "Caledonia Gladiators - Cheshire Phoenix",
-   "info": "Super League Basketball"
-  },
-  {
-   "id": "ycziqg83kmt301q4cvaxrxe8zp",
-   "start": "2026-12-29T19:30:00Z",
-   "end": null,
-   "title": "Newcastle Eagles - Surrey 89ers",
-   "info": "Super League Basketball"
-  },
-  {
-   "id": "1t9of8pwmrbo01f79vrkf9oicn",
-   "start": "2026-12-29T19:45:00Z",
-   "end": null,
-   "title": "Wealdstone - Eastleigh",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "nibhzyn4e34f0qnltgdfv7dns0",
-   "start": "2026-12-29T19:45:00Z",
-   "end": null,
-   "title": "Boston - Harrogate",
-   "info": "Enterprise National League"
-  },
-  {
-   "id": "ccwx4y3ap739zqcf4i91ln23",
-   "start": "2026-12-29T20:00:00Z",
-   "end": null,
-   "title": "Porto - CA Queluz",
-   "info": "Portuguese LPB "
-  },
-  {
-   "id": "1irw6t9l9wrty1hx37wr0pdsd1",
-   "start": "2026-12-29T20:00:00Z",
-   "end": null,
-   "title": "USC @ Wisconsin",
-   "info": "NCAA Women's Basketball"
-  },
-  {
-   "id": "pywhmjhejhu813kdlgbey6n2o",
-   "start": "2026-12-29T20:45:00Z",
-   "end": null,
-   "title": "Benfica - Sporting Lisbona",
-   "info": "Liga Portugal Betclic"
-  },
-  {
-   "id": "1p9ihfcbscuq11pknl92vpnxy1",
-   "start": "2026-12-29T21:00:00Z",
-   "end": null,
-   "title": "Póvoa - Esgueira",
-   "info": "Portuguese LPB "
-  },
-  {
-   "id": "1rmpdwqjl3t601b6yn6en77e0z",
-   "start": "2026-12-29T21:00:00Z",
-   "end": null,
-   "title": "Braga - Ovarense",
-   "info": "Portuguese LPB "
-  },
-  {
-   "id": "1amq1burs81o91tmu2nphicwn8",
-   "start": "2026-12-29T22:30:00Z",
-   "end": null,
-   "title": "Pop-Tart Bowl: Oklahoma State vs. Clemson",
-   "info": "NCAA Football"
-  },
-  {
-   "id": "10g31vesx24b1thgba0o484yl",
-   "start": "2026-12-29T23:00:00Z",
-   "end": null,
-   "title": "Michigan State @ Michigan",
-   "info": "NCAA Women's Basketball"
-  },
-  {
-   "id": "17k39f3xkib1r1cdknwc8ghz8t",
-   "start": "2026-12-29T23:00:00Z",
-   "end": null,
-   "title": "LIU @ Florida",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "1hy87tpuis0oj112mtfkzcqckb",
-   "start": "2026-12-29T23:00:00Z",
-   "end": null,
-   "title": "Syracuse @ Florida State",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "809qyi09uvvr1u7264vex4bji",
-   "start": "2026-12-29T23:00:00Z",
-   "end": null,
-   "title": "Delaware State @ Rutgers",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "9w6ewx0srkn21s8sd5tatz809",
-   "start": "2026-12-29T23:30:00Z",
-   "end": null,
-   "title": "Radford @ Maryland",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "199i2kb1ultuj1xolxenqqvwc1",
-   "start": "2026-12-30T01:00:00Z",
-   "end": null,
-   "title": "Penn @ Michigan State",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "1i82erniwu3wl1dqjlcdraqvf1",
-   "start": "2026-12-30T01:00:00Z",
-   "end": null,
-   "title": "New Orleans @ Kansas",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "1kmk2455e2qyv178thcjaiy4ku",
-   "start": "2026-12-30T01:00:00Z",
-   "end": null,
-   "title": "Alcorn State @ Vanderbilt",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "60sdqwiaelq114c6zez1zcy3b",
-   "start": "2026-12-30T01:00:00Z",
-   "end": null,
-   "title": "NC State @ Miami",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "xs5kp3l0iszwzh5cqvjcmiol",
-   "start": "2026-12-30T01:00:00Z",
-   "end": null,
-   "title": "Chicago State @ Northwestern",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "ltkgxc4ppw3n1th74ilauj5gk",
-   "start": "2026-12-30T01:30:00Z",
-   "end": null,
-   "title": "South Dakota @ Iowa",
-   "info": "NCAA Men's Basketball"
-  },
-  {
-   "id": "9bx5dr4arc9f17h7h4ot2qv19",
-   "start": "2026-12-30T02:00:00Z",
-   "end": null,
-   "title": "Alamo Bowl: Houston vs. Oregon",
-   "info": "NCAA Football"
-  }
- ],
  "2026-12-30": [
   {
    "id": "1n599ll7fa4oj1epg31qu5tf98",
@@ -595,6 +327,13 @@
    "info": "Paddy Power World Darts Championship"
   },
   {
+   "id": "16wg7dlagr1b51756twb8dauxl",
+   "start": "2027-01-01T12:30:00Z",
+   "end": null,
+   "title": "Mishref bin Shannan Cup",
+   "info": "Riyadh Season Horse Racing"
+  },
+  {
    "id": "e29rrsjyrnni01jcnjoy14c1rl",
    "start": "2027-01-01T16:00:00Z",
    "end": null,
@@ -628,6 +367,456 @@
    "end": null,
    "title": "CFP Quarterfinal - Rose Bowl: Texas vs. Wake Forest",
    "info": "NCAA Football"
+  }
+ ],
+ "2027-01-02": [
+  {
+   "id": "1jnv5iq90cegu1690usobm3zld",
+   "start": "2027-01-02T07:00:00Z",
+   "end": null,
+   "title": "Buongiorno Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "ssyhlqvhtx6l1bszpwzehzakb",
+   "start": "2027-01-02T08:00:00Z",
+   "end": null,
+   "title": "Focus Serie A",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "gbcdp7meko5d1sh6f3eiuynbl",
+   "start": "2027-01-02T08:45:00Z",
+   "end": null,
+   "title": "Kranjska Gora: Slalom gigante maschile, Manche 1",
+   "info": "Coppa del Mondo di Sci Alpino"
+  },
+  {
+   "id": "xbrc4jijgyev1jnmvtxo4la9y",
+   "start": "2027-01-02T10:15:00Z",
+   "end": null,
+   "title": "Pokljuka: Sprint maschile",
+   "info": "Coppa del Mondo di Biathlon"
+  },
+  {
+   "id": "amxechdz62g11417nxqbj3uot",
+   "start": "2027-01-02T11:00:00Z",
+   "end": null,
+   "title": "Serie A Live",
+   "info": "Radio TV Serie A"
+  },
+  {
+   "id": "s6x3qrsz19bz0gg5l0pyn1sd60",
+   "start": "2027-01-02T11:30:00Z",
+   "end": null,
+   "title": "Cagliari - Genoa",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "9l98diqqhavc1fjc7wixqexbl",
+   "start": "2027-01-02T11:45:00Z",
+   "end": null,
+   "title": "Kranjska Gora: Slalom gigante maschile, Manche 2",
+   "info": "Coppa del Mondo di Sci Alpino"
+  },
+  {
+   "id": "1qcoa7jc46fsh1kb14btlyc6jn",
+   "start": "2027-01-02T12:10:00Z",
+   "end": null,
+   "title": "RWS: Thananchai vs. Ferreira",
+   "info": "Rajadamnern World Series"
+  },
+  {
+   "id": "1by545dnresk51owf25us2oc7o",
+   "start": "2027-01-02T12:30:00Z",
+   "end": null,
+   "title": "Ministry of Sports Cup",
+   "info": "Riyadh Season Horse Racing"
+  },
+  {
+   "id": "zq0wgggymjdg0sx3qo3b8o7hj0",
+   "start": "2027-01-02T12:30:00Z",
+   "end": null,
+   "title": "Fenerbahçe - Galatasaray",
+   "info": "Türkiye BSL"
+  },
+  {
+   "id": "11xn85bsu3wfzgk4xzotxub040",
+   "start": "2027-01-02T13:00:00Z",
+   "end": null,
+   "title": "Rayo Vallecano - Atletico Madrid",
+   "info": "LALIGA EA SPORTS"
+  },
+  {
+   "id": "2r7xwfvjn8581x4nlhuir5afi",
+   "start": "2027-01-02T13:00:00Z",
+   "end": null,
+   "title": "Pokljuka: Sprint femminile",
+   "info": "Coppa del Mondo di Biathlon"
+  },
+  {
+   "id": "nl3ghuv879r701pzv7opng07oy",
+   "start": "2027-01-02T13:00:00Z",
+   "end": null,
+   "title": "Wealdstone - Aldershot",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "15k8747uou9kv1sifkwl529sn9",
+   "start": "2027-01-02T14:00:00Z",
+   "end": null,
+   "title": "Zona Serie A Enilive: FIO-LAZ, TOR-VEN",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "1tizrncupp8do1id88839seilp",
+   "start": "2027-01-02T14:00:00Z",
+   "end": null,
+   "title": "Torino - Venezia",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "40glsaee3e5i0f8o2g89606da0",
+   "start": "2027-01-02T14:00:00Z",
+   "end": null,
+   "title": "Fiorentina - Lazio",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "126wcddu40owhbica5onzqz230",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Worthing vs. Kidderminster",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "12s62mw6lqcw016zvap7189q44",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Fylde - Boreham Wood",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "17nv59v97h7yctnuqkrwa6awm0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Carlisle - Solihull Moors",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "1b8xh2iqd4vcq186qpswswe076",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Tamworth - Gateshead",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "1ik8x9lmkgyg5mnnygjswp2wz0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Türk Telekom - Bahçeşehir Koleji",
+   "info": "Türkiye BSL"
+  },
+  {
+   "id": "1mz9x75u8np3s5m6xeiaxw9yg0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Dagenham & Redbridge vs. Chelmsford",
+   "info": "Enterprise National League North & South"
+  },
+  {
+   "id": "3vlq2216j6w70qm34ai2dln6v0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Forest Green - Barrow",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "6ds4hj6qunuj01obmym0lszwvs",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Woking vs. Scunthorpe",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "f4c7q0mxmk0x0j9uyq0dbuu170",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "FC Halifax Town - Southend",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "hr2dwhkzare40rju7qkh0x9wy0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Boston - Eastleigh",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "kzfh8dre615c0nkli6o4gu4ov0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Altrincham - Yeovil",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "xwztdtbgqumo0wayb4412anv00",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Hornchurch - Hartlepool",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "z8xis6ww2q630e0pszd0fpsbq0",
+   "start": "2027-01-02T15:00:00Z",
+   "end": null,
+   "title": "Sutton - Harrogate",
+   "info": "Enterprise National League"
+  },
+  {
+   "id": "y8osncm0tn1i1f72ovk5hppv8",
+   "start": "2027-01-02T15:15:00Z",
+   "end": null,
+   "title": "Levante - Valencia",
+   "info": "LALIGA EA SPORTS"
+  },
+  {
+   "id": "dsspomsq6gal01prj5l7emw8z0",
+   "start": "2027-01-02T15:35:00Z",
+   "end": null,
+   "title": "Union Bordeaux-Bègles - USAP",
+   "info": "Top 14"
+  },
+  {
+   "id": "32898nn5jmsf01m7st2fk8icm2",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Roma - Frosinone",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "1vi7hatill0urcgavoazeviht0",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Sviluppo Sud Palmi - Rinascita Lagonegro",
+   "info": "Serie A2 Credem Banca"
+  },
+  {
+   "id": "xlv28muk0sk71obwsl4dj9s5z",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Citrus Bowl: Oklahoma vs. Wisconsin",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "1aln3vnva7kh31elfut0fj9pgp",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Purdue @ Rutgers",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1nsn8afga62uv1vtndhmlztq9c",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Iowa @ Ohio State",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1q3hrhimq9k1s1j38xcepvkgyk",
+   "start": "2027-01-02T17:00:00Z",
+   "end": null,
+   "title": "Obradoiro - Valencia",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "1vhu5au9jlxp51fa9lah56kbyz",
+   "start": "2027-01-02T17:30:00Z",
+   "end": null,
+   "title": "Real Sociedad - Osasuna",
+   "info": "LALIGA EA SPORTS"
+  },
+  {
+   "id": "10qvqq55ckqfx14dujrz8l9gag",
+   "start": "2027-01-02T18:00:00Z",
+   "end": null,
+   "title": "London Lions - Sheffield Sharks",
+   "info": "Super League Basketball"
+  },
+  {
+   "id": "lgkc2fdt0h5v02lpcfqsnyh6m0",
+   "start": "2027-01-02T18:00:00Z",
+   "end": null,
+   "title": "Surrey 89ers - Cheshire Phoenix",
+   "info": "Super League Basketball"
+  },
+  {
+   "id": "1bkbdebn2l9qm581ixbk1d6e00",
+   "start": "2027-01-02T18:30:00Z",
+   "end": null,
+   "title": "Malaga - Bilbao",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "1mfqk8wkp6dmjj6mbxswbcph80",
+   "start": "2027-01-02T19:00:00Z",
+   "end": null,
+   "title": "Union Napoli - Consar Ravenna",
+   "info": "Serie A2 Credem Banca"
+  },
+  {
+   "id": "f9ekn5ur0nu117fghwyi2qst5",
+   "start": "2027-01-02T19:00:00Z",
+   "end": null,
+   "title": "Michigan @ Washington",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "lj0kn885lc7818vv0jl11rg65",
+   "start": "2027-01-02T19:00:00Z",
+   "end": null,
+   "title": "Indiana @ USC",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "o2gkzt3noz1f1onmpwrah4kcv",
+   "start": "2027-01-02T19:00:00Z",
+   "end": null,
+   "title": "Penn State @ Oregon",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "19vlpmqgrtleu1sc9mmkca3ocl",
+   "start": "2027-01-02T19:30:00Z",
+   "end": null,
+   "title": "Sir Susa Scai Perugia - Allianz Milano",
+   "info": "SuperLega Credem Banca"
+  },
+  {
+   "id": "d8zswpjkfrq7ysqd5rmmmib61",
+   "start": "2027-01-02T19:30:00Z",
+   "end": null,
+   "title": "World Darts Championship: Semifinali",
+   "info": "Paddy Power World Darts Championship"
+  },
+  {
+   "id": "175p0c5fsbw5so9t1avgv0fuj0",
+   "start": "2027-01-02T19:45:00Z",
+   "end": null,
+   "title": "Monza - Milan",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "1udcvwizw5q5v1hmw2xbzoqx4j",
+   "start": "2027-01-02T20:00:00Z",
+   "end": null,
+   "title": "Espanyol - Barcellona",
+   "info": "LALIGA EA SPORTS"
+  },
+  {
+   "id": "1obw8kgb7yhqp13m269kmxiwgh",
+   "start": "2027-01-02T20:00:00Z",
+   "end": null,
+   "title": "Real Madrid - Tenerife",
+   "info": "Liga Endesa"
+  },
+  {
+   "id": "1kcg47kl6q7xefcbeuqgzncyv0",
+   "start": "2027-01-02T20:30:00Z",
+   "end": null,
+   "title": "Sporting Lisbona - Santa Clara",
+   "info": "Liga Portugal Betclic"
+  },
+  {
+   "id": "1rryzwmc87bqt12sgqaci2iwpa",
+   "start": "2027-01-02T20:30:00Z",
+   "end": null,
+   "title": "First Responder Bowl: Memphis vs. Louisiana Tech",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "qwkwi7ud4qy11o4r50sitzn9m",
+   "start": "2027-01-02T20:45:00Z",
+   "end": null,
+   "title": "Nebraska @ Michigan State",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "16e6rssujkhlc18c92ozim2i1v",
+   "start": "2027-01-02T21:30:00Z",
+   "end": null,
+   "title": "Commanders @ Jaguars",
+   "info": "NFL Game Pass"
+  },
+  {
+   "id": "1vnt5wkv8swry1ntgudn3k5hy9",
+   "start": "2027-01-02T21:30:00Z",
+   "end": null,
+   "title": "Commanders @ Jaguars (U.S., French, German, Japanese, Portuguese Game Commentary Available)",
+   "info": "NFL Game Pass"
+  },
+  {
+   "id": "lcwwcrpqjyqe15tbsvmn9tqo5",
+   "start": "2027-01-02T21:48:00Z",
+   "end": null,
+   "title": "Vamos! Il sabato della Serie A",
+   "info": "Serie A Enilive"
+  },
+  {
+   "id": "1galme2lwxstl127h482ytgl3e",
+   "start": "2027-01-02T23:00:00Z",
+   "end": null,
+   "title": "Maryland @ UCLA",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1wznpvad3sarv1xmljcq9i0heu",
+   "start": "2027-01-02T23:00:00Z",
+   "end": null,
+   "title": "Indiana @ Minnesota",
+   "info": "NCAA Women's Basketball"
+  },
+  {
+   "id": "w8jzke6i8q7n1mx92ds2ryqwe",
+   "start": "2027-01-03T00:30:00Z",
+   "end": null,
+   "title": "Liberty Bowl: Iowa State vs. LSU",
+   "info": "NCAA Football"
+  },
+  {
+   "id": "sjfri4o91kf80eauynuce4q4d0",
+   "start": "2027-01-03T01:00:00Z",
+   "end": null,
+   "title": "Chiefs @ Chargers",
+   "info": "NFL Game Pass"
+  },
+  {
+   "id": "16fhhnrj73ro51eiuuvhda8urm",
+   "start": "2027-01-03T01:00:00Z",
+   "end": null,
+   "title": "Nebraska @ UCLA",
+   "info": "NCAA Women's Basketball"
+  },
+  {
+   "id": "1fhfaj7yu3f7x19iamf8uun1k6",
+   "start": "2027-01-03T01:00:00Z",
+   "end": null,
+   "title": "Wisconsin @ Illinois",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "1o8sqcpxzuwcg1eelxpuyl85f4",
+   "start": "2027-01-03T01:00:00Z",
+   "end": null,
+   "title": "UTEP @ New Mexico",
+   "info": "NCAA Men's Basketball"
+  },
+  {
+   "id": "xdiduo9hnmmh19trs9t2rkg16",
+   "start": "2027-01-03T01:00:00Z",
+   "end": null,
+   "title": "Iowa State @ Arizona",
+   "info": "NCAA Men's Basketball"
   }
  ]
 }

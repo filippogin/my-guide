@@ -38,6 +38,15 @@
     {
       "country": "DE",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"
+    },
+    {
+      "country": "QA",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
+      "shifts": [
+        -2,
+        22,
+        -26
+      ]
     }
   ],
   "numbered": {
@@ -1650,7 +1659,8 @@
       "country": "QA",
       "tvg_id": "beinsports1.qa",
       "source_ids": [
-        "beinsports1.qa"
+        "beinsports1.qa",
+        "beIN_SPORTS1_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 1 FHD"
@@ -1661,7 +1671,8 @@
       "country": "QA",
       "tvg_id": "beinsports2.qa",
       "source_ids": [
-        "beinsports2.qa"
+        "beinsports2.qa",
+        "beIN_SPORTS2_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 2 FHD"
@@ -1672,7 +1683,8 @@
       "country": "QA",
       "tvg_id": "beinsports3.qa",
       "source_ids": [
-        "beinsports3.qa"
+        "beinsports3.qa",
+        "beIN_SPORTS3_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 3 FHD"
@@ -1683,7 +1695,8 @@
       "country": "QA",
       "tvg_id": "beinsports4.qa",
       "source_ids": [
-        "beinsports4.qa"
+        "beinsports4.qa",
+        "beIN_SPORTS4_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 4 FHD"
@@ -1694,7 +1707,8 @@
       "country": "QA",
       "tvg_id": "beinsports5.qa",
       "source_ids": [
-        "beinsports5.qa"
+        "beinsports5.qa",
+        "beIN_SPORTS5_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 5 FHD"
@@ -1705,7 +1719,8 @@
       "country": "QA",
       "tvg_id": "beinsports6.qa",
       "source_ids": [
-        "beinsports6.qa"
+        "beinsports6.qa",
+        "beIN_SPORTS6_DIGITAL_Mono-d-1_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 6 FHD"
@@ -1716,7 +1731,8 @@
       "country": "QA",
       "tvg_id": "beinsports7.qa",
       "source_ids": [
-        "beinsports7.qa"
+        "beinsports7.qa",
+        "beIN_SPORTS7_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 7 FHD"
@@ -1727,7 +1743,8 @@
       "country": "QA",
       "tvg_id": "beinsports8.qa",
       "source_ids": [
-        "beinsports8.qa"
+        "beinsports8.qa",
+        "logos-_beINSPORTS8_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 8 FHD"
@@ -1738,7 +1755,8 @@
       "country": "QA",
       "tvg_id": "beinsports9.qa",
       "source_ids": [
-        "beinsports9.qa"
+        "beinsports9.qa",
+        "logos-_beINSPORTS9_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS 9 FHD"
@@ -1749,7 +1767,8 @@
       "country": "QA",
       "tvg_id": "beinsportsen1.qa",
       "source_ids": [
-        "beinsportsen1.qa"
+        "beinsportsen1.qa",
+        "beIN_SPORTS1_ENGLISH_Digital_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS ENGLISH 1 FHD"
@@ -1760,7 +1779,8 @@
       "country": "QA",
       "tvg_id": "beinsportsen2.qa",
       "source_ids": [
-        "beinsportsen2.qa"
+        "beinsportsen2.qa",
+        "beIN_SPORTS2_ENGLISH_Digital_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS ENGLISH 2 FHD"
@@ -1771,7 +1791,8 @@
       "country": "QA",
       "tvg_id": "beinsportsnews.qa",
       "source_ids": [
-        "beinsportsnews.qa"
+        "beinsportsnews.qa",
+        "NEWS_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS NEWS HD"
@@ -1782,7 +1803,8 @@
       "country": "QA",
       "tvg_id": "beinsportsglobal.qa",
       "source_ids": [
-        "beinsportsglobal.qa"
+        "beinsportsglobal.qa",
+        "bein_SPORTS_FTA_DIGITAL_Mono_AR.bein"
       ],
       "exact_names": [
         "UK ▎BEIN SPORTS GLOBAL HD"

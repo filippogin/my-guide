@@ -202,6 +202,52 @@ def published(path, earliest):
     return result
 
 
+COMMON = set("city united town live real club football league premier highlights match mini".split())
+
+
+def sides(text):
+    """The telling words of both teams in 'A vs B', 'A v B' or 'A - B', or None."""
+    m = re.match(r"(?:.*: )?(.+?) (?:vs?\.?|-) (.+)", text or "")
+    if m:
+        a, b = ({w for w in re.findall(r"[^\W\d_]{4,}", x.lower()) if w not in COMMON} for x in m.groups())
+        return (a, b) if a and b else None
+
+
+def short(title):
+    return re.sub(r"\W+", "", re.sub(r"\(.*?\)| - .*", "", title or "").lower())[:26]
+
+
+def right_shift(programmes, hours, fixtures, last):
+    """Find how many hours a source is off, for sources that get the time or even the day wrong.
+
+    Every entry votes for a shift when it lands on the same title in the last guide, or on the same
+    fixture on another channel. Returns None when the votes don't clearly agree.
+    """
+    known = {(short(p.findtext("title")), t) for t, p in last.items()}
+    votes = {}
+    for h in hours:
+        votes[h] = 0
+        for start, p in programmes.items():
+            at, title = start + timedelta(hours=h), p.findtext("title")
+            teams = sides(title)
+            votes[h] += (len(short(title)) > 5 and (short(title), at) in known) or bool(teams and any(
+                abs(at - t) <= timedelta(minutes=20) and teams[0] & words and teams[1] & words
+                for t, words in fixtures))
+    best, second = sorted(votes, key=votes.get, reverse=True)[:2]
+    return best if votes[best] >= 2 and votes[best] >= 3 * votes[second] else None
+
+
+def shifted(programmes, hours):
+    result = {}
+    for start, p in programmes.items():
+        p = copy.deepcopy(p)
+        for key in ("start", "stop"):
+            if parse_time(p.get(key)):
+                p.set(key, f"{parse_time(p.get(key)) + timedelta(hours=hours):%Y%m%d%H%M%S %z}")
+        result[start + timedelta(hours=hours)] = p
+    return result
+
+
 def build(cfg, out):
     now = datetime.now(timezone.utc)
     earliest = now - timedelta(hours=cfg.get("keep_past_hours", 6))
@@ -211,6 +257,7 @@ def build(cfg, out):
         sys.exit("No channels in config.json yet. Add the ones you watch and run this again.")
     done, seen, listed = {}, {}, {}
     skipped = set()
+    last = published(os.path.join(out, "data.xml"), earliest)
     tz = ZoneInfo(cfg.get("timezone", "Europe/Rome"))
 
     for src in cfg["sources"]:
@@ -248,6 +295,20 @@ def build(cfg, out):
             print(f"WARNING: skipped {source}: {e}", file=sys.stderr)
             skipped.add(src["country"])
             continue
+        if src.get("shifts"):
+            fixtures = [(t, set(re.findall(r"[^\W\d_]{4,}", text.lower())) - COMMON)
+                        for _, programmes, _ in done.values() for t, p in programmes.items()
+                        for text in [f"{p.findtext('title')} {p.findtext('sub-title') or ''}"]
+                        if sides(p.findtext("title")) or sides(p.findtext("sub-title"))]
+            for cid in list(progs):
+                before = last.get(wanted[min(matched[cid])].get("tvg_id"), {})
+                hours = right_shift(progs[cid], src["shifts"], fixtures, before)
+                print(f"SHIFT    {cid}: {hours}")
+                if hours is None:
+                    del progs[cid]
+                else:
+                    progs[cid] = {t: p for t, p in shifted(progs[cid], hours).items()
+                                  if parse_time(p.get("stop")) > earliest}
         # When several channels in a source share a name, take the one with the most programmes.
         for cid in sorted(progs, key=lambda c: -len(progs[c])):
             for i in matched[cid]:
@@ -256,7 +317,6 @@ def build(cfg, out):
 
     # When a source is down, keep what the last guide already had for its channels.
     if skipped:
-        last = published(os.path.join(out, "data.xml"), earliest)
         for i, w in enumerate(wanted):
             if i not in done and w.get("country") in skipped and last.get(w.get("tvg_id")):
                 channel = listed.get(i, ET.Element("channel", id=w["tvg_id"]))
